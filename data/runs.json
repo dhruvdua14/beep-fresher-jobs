@@ -914,5 +914,30 @@
    "smartrecruiters": 952,
    "adzuna": 50
   }
+ },
+ {
+  "date": "2026-11-29",
+  "time": "20:00",
+  "fetched": 10336,
+  "india": 2941,
+  "fresher_rules": 897,
+  "exact_dupes": 113,
+  "fuzzy_dupes": 27,
+  "rejected_by_llm": 324,
+  "published": 433,
+  "newly_tagged": 0,
+  "from_cache": 757,
+  "llm_calls": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "cost_usd": 0.0,
+  "model": null,
+  "boards": 81,
+  "by_source": {
+   "greenhouse": 7316,
+   "lever": 764,
+   "ashby": 628,
+   "smartrecruiters": 952
+  }
  }
 ]
