@@ -33,7 +33,7 @@
   "greenhouse:clevertap": 0,
   "greenhouse:cloudflare": 532,
   "greenhouse:cohesity": 0,
-  "greenhouse:coinbase": 256,
+  "greenhouse:coinbase": 257,
   "greenhouse:coindcx": 0,
   "greenhouse:coinswitch": 0,
   "greenhouse:commvault": 58,
@@ -44,7 +44,7 @@
   "greenhouse:cuemath": 0,
   "greenhouse:curefit": 0,
   "greenhouse:darwinbox": 0,
-  "greenhouse:databricks": 888,
+  "greenhouse:databricks": 889,
   "greenhouse:datadog": 392,
   "greenhouse:dealshare": 0,
   "greenhouse:deel": 0,
@@ -61,7 +61,7 @@
   "greenhouse:dukaan": 0,
   "greenhouse:dunzo": 0,
   "greenhouse:eightfold": 0,
-  "greenhouse:elastic": 369,
+  "greenhouse:elastic": 376,
   "greenhouse:eloelo": 0,
   "greenhouse:even": 0,
   "greenhouse:exotel": 0,
@@ -170,7 +170,7 @@
   "greenhouse:pharmeasy": 0,
   "greenhouse:phonepe": 0,
   "greenhouse:physicswallah": 0,
-  "greenhouse:pinterest": 165,
+  "greenhouse:pinterest": 164,
   "greenhouse:plivo": 0,
   "greenhouse:plum": 0,
   "greenhouse:pocketfm": 0,
@@ -194,7 +194,7 @@
   "greenhouse:rooter": 0,
   "greenhouse:rubrik": 231,
   "greenhouse:sahaj": 0,
-  "greenhouse:samsara": 297,
+  "greenhouse:samsara": 316,
   "greenhouse:sarvam": 0,
   "greenhouse:sarvam-ai": 0,
   "greenhouse:scaler": 0,
@@ -224,7 +224,7 @@
   "greenhouse:stockgro": 0,
   "greenhouse:stripe": 771,
   "greenhouse:sugar": 0,
-  "greenhouse:sumologic": 26,
+  "greenhouse:sumologic": 25,
   "greenhouse:superjoin": 0,
   "greenhouse:swiggy": 0,
   "greenhouse:tata1mg": 0,
@@ -234,7 +234,7 @@
   "greenhouse:thoughtworks": 0,
   "greenhouse:tide": 94,
   "greenhouse:tigeranalytics": 0,
-  "greenhouse:toast": 298,
+  "greenhouse:toast": 296,
   "greenhouse:toplyne": 0,
   "greenhouse:toptal": 0,
   "greenhouse:transferwise": 0,
@@ -777,7 +777,7 @@
   "ashby:teachmint": 0,
   "ashby:tekion": 86,
   "ashby:thesouledstore": 0,
-  "ashby:thoughtworks": 31,
+  "ashby:thoughtworks": 32,
   "ashby:tide": 0,
   "ashby:tigeranalytics": 0,
   "ashby:toast": 0,
@@ -831,7 +831,7 @@
   "smartrecruiters:Experian": 44,
   "smartrecruiters:Abbott": 0,
   "smartrecruiters:Canva": 0,
-  "smartrecruiters:NielsenIQ": 81,
+  "smartrecruiters:NielsenIQ": 77,
   "smartrecruiters:PublicisGroupe": 0,
   "smartrecruiters:Sutherland": 51,
   "smartrecruiters:TaskUs": 0,
@@ -880,7 +880,7 @@
   "smartrecruiters:Turing": 0,
   "smartrecruiters:BrowserStack": 0,
   "smartrecruiters:Paytm": 0,
-  "smartrecruiters:Swiggy": 151,
+  "smartrecruiters:Swiggy": 150,
   "smartrecruiters:Zomato": 0,
   "smartrecruiters:Myntra": 0,
   "workable:razorpay": 0,
@@ -943,6 +943,10 @@
    5
   ],
   [
+   "adzuna:CloudThat",
+   5
+  ],
+  [
    "smartrecruiters:Sutherland",
    5
   ],
@@ -968,14 +972,6 @@
   ],
   [
    "adzuna:Team Pumpkin",
-   4
-  ],
-  [
-   "adzuna:CloudThat",
-   4
-  ],
-  [
-   "adzuna:nVent",
    4
   ],
   [
@@ -1023,6 +1019,10 @@
    3
   ],
   [
+   "adzuna:nVent",
+   3
+  ],
+  [
    "adzuna:Indovance Private Limited",
    3
   ],
@@ -1048,6 +1048,14 @@
   ],
   [
    "adzuna:GE HealthCare",
+   2
+  ],
+  [
+   "adzuna:Jord International",
+   2
+  ],
+  [
+   "adzuna:Bruker Corporation",
    2
   ],
   [
@@ -1191,6 +1199,22 @@
    2
   ],
   [
+   "adzuna:NTT America, Inc.",
+   1
+  ],
+  [
+   "adzuna:WSP USA",
+   1
+  ],
+  [
+   "adzuna:Digitals AI Inc",
+   1
+  ],
+  [
+   "adzuna:WSP",
+   1
+  ],
+  [
    "adzuna:Cittaa Health",
    1
   ],
@@ -1204,6 +1228,14 @@
   ],
   [
    "adzuna:ALS",
+   1
+  ],
+  [
+   "adzuna:ALFAFUJI ELEVATOR INDIA PVT LTD",
+   1
+  ],
+  [
+   "adzuna:Monsoonfish",
    1
   ],
   [
@@ -1240,6 +1272,10 @@
   ],
   [
    "adzuna:Tushar Trans Equipment Pvt. Ltd.",
+   1
+  ],
+  [
+   "adzuna:HireRight",
    1
   ],
   [
@@ -1291,6 +1327,14 @@
    1
   ],
   [
+   "adzuna:Armstrong Fluid Technology",
+   1
+  ],
+  [
+   "adzuna:Gates Corporation",
+   1
+  ],
+  [
    "adzuna:Vyas Business Consulting Private limited",
    1
   ],
@@ -1316,6 +1360,10 @@
   ],
   [
    "adzuna:Deutsche Bank",
+   1
+  ],
+  [
+   "adzuna:KG CRM Solutions",
    1
   ],
   [
@@ -1392,10 +1440,6 @@
   ],
   [
    "adzuna:Baxter",
-   1
-  ],
-  [
-   "adzuna:Bruker Corporation",
    1
   ],
   [
@@ -1767,6 +1811,10 @@
    1
   ],
   [
+   "adzuna:HERE",
+   1
+  ],
+  [
    "adzuna:Secfix",
    1
   ],
@@ -2035,10 +2083,6 @@
    1
   ],
   [
-   "adzuna:Jord International",
-   1
-  ],
-  [
    "adzuna:TTEC",
    1
   ],
@@ -2068,54 +2112,6 @@
   ],
   [
    "adzuna:Rampwin Technologies Pvt. Ltd.",
-   1
-  ],
-  [
-   "adzuna:Sansera Engineering Limited",
-   1
-  ],
-  [
-   "adzuna:Wipro",
-   1
-  ],
-  [
-   "adzuna:TechBrein India",
-   1
-  ],
-  [
-   "adzuna:Cummins",
-   1
-  ],
-  [
-   "adzuna:APPSeCONNECT",
-   1
-  ],
-  [
-   "adzuna:Kapstag Workforce Solutions Private Limited",
-   1
-  ],
-  [
-   "adzuna:Vitu Realty",
-   1
-  ],
-  [
-   "adzuna:Griffinmark Robotics",
-   1
-  ],
-  [
-   "adzuna:Edlernity",
-   1
-  ],
-  [
-   "adzuna:Heads Up For Tails",
-   1
-  ],
-  [
-   "adzuna:Moshi Moshi",
-   1
-  ],
-  [
-   "adzuna:Cyber Infrastructure",
    1
   ],
   [
