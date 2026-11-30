@@ -939,5 +939,31 @@
    "ashby": 628,
    "smartrecruiters": 952
   }
+ },
+ {
+  "date": "2026-11-30",
+  "time": "16:58",
+  "fetched": 10328,
+  "india": 2946,
+  "fresher_rules": 891,
+  "exact_dupes": 116,
+  "fuzzy_dupes": 27,
+  "rejected_by_llm": 323,
+  "published": 425,
+  "newly_tagged": 19,
+  "from_cache": 729,
+  "llm_calls": 1,
+  "input_tokens": 3543,
+  "output_tokens": 972,
+  "cost_usd": 0.002344,
+  "model": "gemini-3.1-flash-lite",
+  "boards": 81,
+  "by_source": {
+   "greenhouse": 7301,
+   "lever": 757,
+   "ashby": 626,
+   "smartrecruiters": 961,
+   "adzuna": 50
+  }
  }
 ]

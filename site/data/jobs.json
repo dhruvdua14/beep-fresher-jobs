@@ -1,7 +1,39 @@
 {
- "updated_at": "2026-11-29T20:00+05:30",
- "count": 433,
+ "updated_at": "2026-11-30T16:58+05:30",
+ "count": 425,
  "jobs": [
+  {
+   "id": "37e117944964",
+   "title": "Data Operations Analyst (Non-Technical)",
+   "company": "NielsenIQ",
+   "location": "Gurgaon, HR, India",
+   "cities": [
+    "Gurugram"
+   ],
+   "role": "Operations & Supply Chain",
+   "level": "Fresher",
+   "confidence": 0.9,
+   "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000164221549",
+   "source": "smartrecruiters",
+   "posted_at": "2026-11-30",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "3e11b61f5193",
+   "title": "BDE (FRESHER)",
+   "company": "Beyond Border Consultants",
+   "location": "India, India",
+   "cities": [
+    "Other India"
+   ],
+   "role": "Sales & Business Development",
+   "level": "Fresher",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/5982295953?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-11-29",
+   "first_seen": "2026-11-30"
+  },
   {
    "id": "7f5ccedf8934",
    "title": "Graduate Trainee",
@@ -49,6 +81,22 @@
    "source": "smartrecruiters",
    "posted_at": "2026-11-28",
    "first_seen": "2026-11-18"
+  },
+  {
+   "id": "23be4f1303e1",
+   "title": "Back Office (Fresher)",
+   "company": "Mantras2Success",
+   "location": "Ahmedabad, Gujarat, India",
+   "cities": [
+    "Ahmedabad"
+   ],
+   "role": "Operations & Supply Chain",
+   "level": "Fresher",
+   "confidence": 1.0,
+   "url": "https://www.adzuna.in/details/5980902111?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-11-27",
+   "first_seen": "2026-11-30"
   },
   {
    "id": "710d8ff34871",
@@ -180,6 +228,38 @@
    "first_seen": "2026-11-18"
   },
   {
+   "id": "6bfec9d179c9",
+   "title": "Intern - People Partner",
+   "company": "Zeta",
+   "location": "Bangalore - DD",
+   "cities": [
+    "Bengaluru"
+   ],
+   "role": "HR & Recruiting",
+   "level": "Internship",
+   "confidence": 1.0,
+   "url": "https://jobs.lever.co/zeta/331526ff-cb2d-4b93-a812-ff37ebb7edc2",
+   "source": "lever",
+   "posted_at": "2026-11-26",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "2b2a897d6582",
+   "title": "Accountant Fresher",
+   "company": "Enlighten Schola",
+   "location": "Vadodara, Gujarat, India",
+   "cities": [
+    "Other India"
+   ],
+   "role": "Finance & Accounting",
+   "level": "Fresher",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/5979045040?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-11-26",
+   "first_seen": "2026-11-30"
+  },
+  {
    "id": "c071b7c1b277",
    "title": "Graduate Engineer Trainee (GET)",
    "company": "ALFAFUJI ELEVATOR INDIA PVT LTD",
@@ -260,22 +340,6 @@
    "first_seen": "2026-11-26"
   },
   {
-   "id": "d923e787ac38",
-   "title": "Associate, Business Operations",
-   "company": "Razorpay Software Private Limited",
-   "location": "Bengaluru",
-   "cities": [
-    "Bengaluru"
-   ],
-   "role": "Operations & Supply Chain",
-   "level": "Fresher",
-   "confidence": 0.9,
-   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4757678005",
-   "source": "greenhouse",
-   "posted_at": "2026-11-26",
-   "first_seen": "2026-11-26"
-  },
-  {
    "id": "b2b9f13a7048",
    "title": "Software Engineer (UI) - Winter Intern",
    "company": "Rubrik Job Board",
@@ -288,38 +352,6 @@
    "confidence": 1.0,
    "url": "https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157",
    "source": "greenhouse",
-   "posted_at": "2026-11-26",
-   "first_seen": "2026-11-26"
-  },
-  {
-   "id": "fc3476f3d337",
-   "title": "Backend Engineering Intern",
-   "company": "Fampay",
-   "location": "Bengaluru",
-   "cities": [
-    "Bengaluru"
-   ],
-   "role": "Software Engineering",
-   "level": "Internship",
-   "confidence": 1.0,
-   "url": "https://jobs.lever.co/fampay/cf014ef0-218a-4041-a238-ff91c7b9a5bc",
-   "source": "lever",
-   "posted_at": "2026-11-26",
-   "first_seen": "2026-11-26"
-  },
-  {
-   "id": "707bd4b1d691",
-   "title": "Intern",
-   "company": "Zeta",
-   "location": "Bangalore - WF",
-   "cities": [
-    "Bengaluru"
-   ],
-   "role": "Other",
-   "level": "Internship",
-   "confidence": 0.7,
-   "url": "https://jobs.lever.co/zeta/331526ff-cb2d-4b93-a812-ff37ebb7edc2",
-   "source": "lever",
    "posted_at": "2026-11-26",
    "first_seen": "2026-11-26"
   },
@@ -354,6 +386,38 @@
    "source": "adzuna",
    "posted_at": "2026-11-26",
    "first_seen": "2026-11-26"
+  },
+  {
+   "id": "c0651ec248be",
+   "title": "Entry Level Software QA Test Engineer",
+   "company": "Medpace",
+   "location": "Navi Mumbai, Maharashtra, India",
+   "cities": [
+    "Mumbai"
+   ],
+   "role": "Software Engineering",
+   "level": "Fresher",
+   "confidence": 1.0,
+   "url": "https://www.adzuna.in/details/5978299042?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-11-25",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "b54c55f71334",
+   "title": "Associate Pharmacovigilance - Freshers",
+   "company": "Clinogenesis Research Institute",
+   "location": "India, India",
+   "cities": [
+    "Remote"
+   ],
+   "role": "Other",
+   "level": "Fresher",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/5978331551?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-11-25",
+   "first_seen": "2026-11-30"
   },
   {
    "id": "24a9c7c513ab",
@@ -1403,22 +1467,6 @@
    "source": "adzuna",
    "posted_at": "2026-11-18",
    "first_seen": "2026-11-29"
-  },
-  {
-   "id": "b155c326a649",
-   "title": "Software Engineer I - Backend  (Kirana Club)",
-   "company": "Meesho",
-   "location": "Bangalore, Karnataka",
-   "cities": [
-    "Bengaluru"
-   ],
-   "role": "Software Engineering",
-   "level": "Fresher",
-   "confidence": 0.95,
-   "url": "https://jobs.lever.co/meesho/73db1822-f3de-4f9f-a2b3-944ea0b03702",
-   "source": "lever",
-   "posted_at": "2026-11-18",
-   "first_seen": "2026-11-27"
   },
   {
    "id": "921a7423699b",
@@ -6013,6 +6061,22 @@
    "first_seen": "2026-11-18"
   },
   {
+   "id": "594e185baed5",
+   "title": "Junior Data Associate",
+   "company": "MediaRadar",
+   "location": "Kolkata, West Bengal, India",
+   "cities": [
+    "Kolkata"
+   ],
+   "role": "Data & Analytics",
+   "level": "Fresher",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/5947928993?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-10-31",
+   "first_seen": "2026-11-30"
+  },
+  {
    "id": "be9e039f3e82",
    "title": "Quality Assurance Intern",
    "company": "Anaxee Digital Runners",
@@ -6285,86 +6349,6 @@
    "first_seen": "2026-11-18"
   },
   {
-   "id": "796671129f89",
-   "title": "Software Engineer, New Grad",
-   "company": "Stripe",
-   "location": "Bangalore, Karnataka, India",
-   "cities": [
-    "Bengaluru"
-   ],
-   "role": "Software Engineering",
-   "level": "Fresher",
-   "confidence": 1.0,
-   "url": "https://www.adzuna.in/details/5947104202?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-10-30",
-   "first_seen": "2026-11-26"
-  },
-  {
-   "id": "462394e821e5",
-   "title": "Trainee Junior Engineer",
-   "company": "Wabtec",
-   "location": "Shahjahanpur, Uttar Pradesh, India",
-   "cities": [
-    "Other India"
-   ],
-   "role": "Core Engineering",
-   "level": "Internship",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5946960686?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-10-30",
-   "first_seen": "2026-11-23"
-  },
-  {
-   "id": "9c7aaf3af53e",
-   "title": "Trainee Design Engineer",
-   "company": "Indovance Private Limited",
-   "location": "Yerwada, Pune, India",
-   "cities": [
-    "Pune"
-   ],
-   "role": "Core Engineering",
-   "level": "Internship",
-   "confidence": 1.0,
-   "url": "https://www.adzuna.in/details/5947202674?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-10-30",
-   "first_seen": "2026-11-23"
-  },
-  {
-   "id": "890c9e337c5f",
-   "title": "DEVOPS ENGINEER – TRAINEE",
-   "company": "Training Basket",
-   "location": "Ator Nagla, Ghaziabad, India",
-   "cities": [
-    "Delhi"
-   ],
-   "role": "Software Engineering",
-   "level": "Internship",
-   "confidence": 1.0,
-   "url": "https://www.adzuna.in/details/5947202655?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-10-30",
-   "first_seen": "2026-11-23"
-  },
-  {
-   "id": "bef6f9d2bfb8",
-   "title": "Apprentice Hiring for 2026- 2027",
-   "company": "DWS",
-   "location": "India, India",
-   "cities": [
-    "Mumbai"
-   ],
-   "role": "Other",
-   "level": "Internship",
-   "confidence": 1.0,
-   "url": "https://www.adzuna.in/details/5947117780?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-10-30",
-   "first_seen": "2026-11-21"
-  },
-  {
    "id": "dae372dcefd0",
    "title": "Product  Ops Intern",
    "company": "Composio",
@@ -6377,86 +6361,6 @@
    "confidence": 0.9,
    "url": "https://jobs.ashbyhq.com/composio/cceb9883-7967-45a9-8e37-ed72cec3deff",
    "source": "ashby",
-   "posted_at": "2026-10-30",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "83265fd6c1b4",
-   "title": "Graduate Trainee- Security",
-   "company": "Episode Six",
-   "location": "India, India",
-   "cities": [
-    "Remote"
-   ],
-   "role": "Software Engineering",
-   "level": "Fresher",
-   "confidence": 0.8,
-   "url": "https://www.adzuna.in/details/5947067184?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-10-30",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "ece7b68514df",
-   "title": "Junior Data Associate",
-   "company": "MediaRadar",
-   "location": "India, India",
-   "cities": [
-    "Kolkata"
-   ],
-   "role": "Data & Analytics",
-   "level": "Fresher",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5946966934?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-10-30",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "a79ac0a0e598",
-   "title": "Junior Sous Chef",
-   "company": "Marriott",
-   "location": "Indore, Madhya Pradesh, India",
-   "cities": [
-    "Indore"
-   ],
-   "role": "Operations & Supply Chain",
-   "level": "Fresher",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5946613543?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-10-30",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "f79fa29767d1",
-   "title": "Business Development Executive Intern",
-   "company": "Rampwin Technologies Pvt. Ltd.",
-   "location": "Jaipur, Rajasthan, India",
-   "cities": [
-    "Jaipur"
-   ],
-   "role": "Sales & Business Development",
-   "level": "Internship",
-   "confidence": 1.0,
-   "url": "https://www.adzuna.in/details/5946322674?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-10-30",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "f35de0aa1670",
-   "title": "Trainee Architect",
-   "company": "Indovance Private Limited",
-   "location": "Yerwada, Pune, India",
-   "cities": [
-    "Pune"
-   ],
-   "role": "Core Engineering",
-   "level": "Fresher",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5947202651?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
    "posted_at": "2026-10-30",
    "first_seen": "2026-11-18"
   },
@@ -6879,22 +6783,6 @@
    "first_seen": "2026-11-18"
   },
   {
-   "id": "c87bc0d2587c",
-   "title": "Account Development Representative",
-   "company": "MongoDB",
-   "location": "Gurugram",
-   "cities": [
-    "Gurugram"
-   ],
-   "role": "Sales & Business Development",
-   "level": "Fresher",
-   "confidence": 0.9,
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=7318558",
-   "source": "greenhouse",
-   "posted_at": "2026-07-27",
-   "first_seen": "2026-11-18"
-  },
-  {
    "id": "65bed5a46a49",
    "title": "SDE I",
    "company": "Hevodata",
@@ -6924,22 +6812,6 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=7318466",
    "source": "greenhouse",
    "posted_at": "2026-07-22",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "3c7f1412fd1a",
-   "title": "Intern-Talent Acquisition",
-   "company": "Paytm",
-   "location": "Bangalore, Karnataka",
-   "cities": [
-    "Bengaluru"
-   ],
-   "role": "HR & Recruiting",
-   "level": "Internship",
-   "confidence": 1.0,
-   "url": "https://jobs.lever.co/paytm/9d497980-2032-440c-8bac-63fb53938acc",
-   "source": "lever",
-   "posted_at": "2026-05-01",
    "first_seen": "2026-11-18"
   },
   {
