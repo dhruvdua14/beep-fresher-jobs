@@ -1,31 +1,35 @@
 {
- "updated_at": "2026-12-02T00:36+05:30",
- "count": 408,
+ "updated_at": "2026-12-02T05:45+05:30",
+ "count": 411,
  "jobs": [
-  {
-   "id": "3c5b8e70edf0",
-   "title": "Consumer Operations Associate",
-   "company": "Stripe",
-   "location": "Bengaluru",
-   "cities": [],
-   "role": "Untagged",
-   "level": "Unknown",
-   "confidence": null,
-   "url": "https://stripe.com/jobs/search?gh_jid=8420283",
-   "source": "greenhouse",
-   "posted_at": "2026-12-01",
-   "first_seen": "2026-12-02"
-  },
   {
    "id": "3413a5f3e607",
    "title": "Apprentice - CMD",
    "company": "Clifford Chance",
    "location": "Delhi, India, India",
-   "cities": [],
-   "role": "Untagged",
-   "level": "Unknown",
-   "confidence": null,
+   "cities": [
+    "Delhi"
+   ],
+   "role": "Other",
+   "level": "Internship",
+   "confidence": 0.7,
    "url": "https://www.adzuna.in/land/ad/5984345004?se=tCxMfbrt8RGCVKvD_uTuqg&utm_medium=api&utm_source=fe7c6c25&v=5BB42A739DD18D05446E4BA4BB6F55E5641E8AE2",
+   "source": "adzuna",
+   "posted_at": "2026-12-01",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "9005847117d3",
+   "title": "BITs Interns Jan - June 2027",
+   "company": "Deutsche Bank",
+   "location": "Pune, Maharashtra, India",
+   "cities": [
+    "Pune"
+   ],
+   "role": "Software Engineering",
+   "level": "Internship",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/land/ad/5984346054?se=tCxMfbrt8RGCVKvD_uTuqg&utm_medium=api&utm_source=fe7c6c25&v=07CC3FACA53EC7F5C118A2E1DF6E30648B2D3E51",
    "source": "adzuna",
    "posted_at": "2026-12-01",
    "first_seen": "2026-12-02"
@@ -35,10 +39,12 @@
    "title": "Fixtures- SolidWorks Jr. Engineer",
    "company": "Jabil",
    "location": "India, India",
-   "cities": [],
-   "role": "Untagged",
-   "level": "Unknown",
-   "confidence": null,
+   "cities": [
+    "Other India"
+   ],
+   "role": "Core Engineering",
+   "level": "Fresher",
+   "confidence": 0.8,
    "url": "https://www.adzuna.in/land/ad/5984345090?se=tCxMfbrt8RGCVKvD_uTuqg&utm_medium=api&utm_source=fe7c6c25&v=1934BEA41B52D52F572EC4E283FA1C3CCFCDE2E2",
    "source": "adzuna",
    "posted_at": "2026-12-01",
@@ -49,10 +55,12 @@
    "title": "Management Trainee- Talent Aquisition",
    "company": "Jabil",
    "location": "India, India",
-   "cities": [],
-   "role": "Untagged",
-   "level": "Unknown",
-   "confidence": null,
+   "cities": [
+    "Other India"
+   ],
+   "role": "HR & Recruiting",
+   "level": "Fresher",
+   "confidence": 0.8,
    "url": "https://www.adzuna.in/land/ad/5984345020?se=tCxMfbrt8RGCVKvD_uTuqg&utm_medium=api&utm_source=fe7c6c25&v=EE341561662DBCE4DB277021D6B6C7C23C232D89",
    "source": "adzuna",
    "posted_at": "2026-12-01",
@@ -63,11 +71,29 @@
    "title": "Intern",
    "company": "GE HealthCare",
    "location": "India, India",
-   "cities": [],
-   "role": "Untagged",
-   "level": "Unknown",
-   "confidence": null,
+   "cities": [
+    "Other India"
+   ],
+   "role": "Software Engineering",
+   "level": "Internship",
+   "confidence": 0.9,
    "url": "https://www.adzuna.in/details/5984917116?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-01",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "224783b41164",
+   "title": "Google Cloud Engineer, Associate",
+   "company": "Deutsche Bank",
+   "location": "Pune, Maharashtra, India",
+   "cities": [
+    "Pune"
+   ],
+   "role": "Software Engineering",
+   "level": "Fresher",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/land/ad/5984345889?se=HCRvk-Xt8RG94orR0PdakQ&utm_medium=api&utm_source=fe7c6c25&v=4A25A520F97587D957564705F92FE15AEEEC56FE",
    "source": "adzuna",
    "posted_at": "2026-12-01",
    "first_seen": "2026-12-02"
@@ -93,10 +119,12 @@
    "title": "Index Management - Summer Intern",
    "company": "S&P Global",
    "location": "India, India",
-   "cities": [],
-   "role": "Untagged",
-   "level": "Unknown",
-   "confidence": null,
+   "cities": [
+    "Other India"
+   ],
+   "role": "Data & Analytics",
+   "level": "Internship",
+   "confidence": 0.8,
    "url": "https://www.adzuna.in/land/ad/5983373639?se=tCxMfbrt8RGCVKvD_uTuqg&utm_medium=api&utm_source=fe7c6c25&v=EC3DA0D561263AC53A5345C5B32546FC2176A1C8",
    "source": "adzuna",
    "posted_at": "2026-11-30",
@@ -107,10 +135,12 @@
    "title": "Apprentice",
    "company": "atkinsrealis",
    "location": "Gurgaon, Haryana, India",
-   "cities": [],
-   "role": "Untagged",
-   "level": "Unknown",
-   "confidence": null,
+   "cities": [
+    "Gurugram"
+   ],
+   "role": "Core Engineering",
+   "level": "Fresher",
+   "confidence": 1.0,
    "url": "https://www.adzuna.in/details/5983007084?utm_medium=api&utm_source=fe7c6c25",
    "source": "adzuna",
    "posted_at": "2026-11-30",
@@ -121,10 +151,12 @@
    "title": "Intern",
    "company": "Sabre",
    "location": "India, India",
-   "cities": [],
-   "role": "Untagged",
-   "level": "Unknown",
-   "confidence": null,
+   "cities": [
+    "Other India"
+   ],
+   "role": "Software Engineering",
+   "level": "Internship",
+   "confidence": 0.9,
    "url": "https://www.adzuna.in/details/5982717960?utm_medium=api&utm_source=fe7c6c25",
    "source": "adzuna",
    "posted_at": "2026-11-29",
@@ -135,10 +167,12 @@
    "title": "Intern",
    "company": "Wasatch Property Management",
    "location": "India, India",
-   "cities": [],
-   "role": "Untagged",
-   "level": "Unknown",
-   "confidence": null,
+   "cities": [
+    "Other India"
+   ],
+   "role": "Other",
+   "level": "Internship",
+   "confidence": 0.9,
    "url": "https://www.adzuna.in/details/5982737658?utm_medium=api&utm_source=fe7c6c25",
    "source": "adzuna",
    "posted_at": "2026-11-29",
@@ -159,6 +193,22 @@
    "source": "adzuna",
    "posted_at": "2026-11-29",
    "first_seen": "2026-11-30"
+  },
+  {
+   "id": "95d00257fced",
+   "title": "CA Fresher( taxation)",
+   "company": "Mantras2Success",
+   "location": "Ahmedabad, Gujarat, India",
+   "cities": [
+    "Ahmedabad"
+   ],
+   "role": "Finance & Accounting",
+   "level": "Fresher",
+   "confidence": 1.0,
+   "url": "https://www.adzuna.in/details/5981953161?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-11-28",
+   "first_seen": "2026-12-02"
   },
   {
    "id": "7f5ccedf8934",
@@ -213,10 +263,12 @@
    "title": "Intern",
    "company": "GE Vernova",
    "location": "India, India",
-   "cities": [],
-   "role": "Untagged",
-   "level": "Unknown",
-   "confidence": null,
+   "cities": [
+    "Other India"
+   ],
+   "role": "Software Engineering",
+   "level": "Internship",
+   "confidence": 0.9,
    "url": "https://www.adzuna.in/details/5980891186?utm_medium=api&utm_source=fe7c6c25",
    "source": "adzuna",
    "posted_at": "2026-11-27",
@@ -372,10 +424,12 @@
    "title": "Intern",
    "company": "SitusAMC",
    "location": "Bangalore, Karnataka, India",
-   "cities": [],
-   "role": "Untagged",
-   "level": "Unknown",
-   "confidence": null,
+   "cities": [
+    "Bengaluru"
+   ],
+   "role": "Other",
+   "level": "Internship",
+   "confidence": 0.7,
    "url": "https://www.adzuna.in/details/5979875464?utm_medium=api&utm_source=fe7c6c25",
    "source": "adzuna",
    "posted_at": "2026-11-26",
@@ -386,10 +440,12 @@
    "title": "Internship",
    "company": "Augustus",
    "location": "India, India",
-   "cities": [],
-   "role": "Untagged",
-   "level": "Unknown",
-   "confidence": null,
+   "cities": [
+    "Other India"
+   ],
+   "role": "Other",
+   "level": "Internship",
+   "confidence": 0.7,
    "url": "https://www.adzuna.in/details/5979612196?utm_medium=api&utm_source=fe7c6c25",
    "source": "adzuna",
    "posted_at": "2026-11-26",
@@ -576,10 +632,12 @@
    "title": "Internship",
    "company": "POORNATHA",
    "location": "Ekkaduthangal, Chennai, India",
-   "cities": [],
-   "role": "Untagged",
-   "level": "Unknown",
-   "confidence": null,
+   "cities": [
+    "Chennai"
+   ],
+   "role": "Other",
+   "level": "Internship",
+   "confidence": 0.9,
    "url": "https://www.adzuna.in/details/5978681822?utm_medium=api&utm_source=fe7c6c25",
    "source": "adzuna",
    "posted_at": "2026-11-25",
@@ -590,11 +648,29 @@
    "title": "Intern",
    "company": "Cornerstone OnDemand",
    "location": "Pune, Maharashtra, India",
-   "cities": [],
-   "role": "Untagged",
-   "level": "Unknown",
-   "confidence": null,
+   "cities": [
+    "Pune"
+   ],
+   "role": "HR & Recruiting",
+   "level": "Internship",
+   "confidence": 1.0,
    "url": "https://www.adzuna.in/details/5978651750?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-11-25",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "1160f8b2135b",
+   "title": "Junior Analytics Engineer",
+   "company": "MSD",
+   "location": "Hyderabad, Telangana, India",
+   "cities": [
+    "Hyderabad"
+   ],
+   "role": "Data & Analytics",
+   "level": "Fresher",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/land/ad/5978374059?se=HCRvk-Xt8RG94orR0PdakQ&utm_medium=api&utm_source=fe7c6c25&v=F59D8A138C05F8FCA1E097C5E16E9796B811FDC5",
    "source": "adzuna",
    "posted_at": "2026-11-25",
    "first_seen": "2026-12-02"
@@ -797,20 +873,6 @@
    "source": "adzuna",
    "posted_at": "2026-11-25",
    "first_seen": "2026-11-25"
-  },
-  {
-   "id": "e8480151c448",
-   "title": "Associate India Payroll",
-   "company": "MSCI",
-   "location": "Mumbai, Maharashtra, India",
-   "cities": [],
-   "role": "Untagged",
-   "level": "Unknown",
-   "confidence": null,
-   "url": "https://www.adzuna.in/land/ad/5976873807?se=tCxMfbrt8RGCVKvD_uTuqg&utm_medium=api&utm_source=fe7c6c25&v=8D5862D2231344BDAFF6A4588CE18CC6EF8B1BF9",
-   "source": "adzuna",
-   "posted_at": "2026-11-24",
-   "first_seen": "2026-12-02"
   },
   {
    "id": "20b502c2dce9",
@@ -1196,6 +1258,22 @@
    "source": "adzuna",
    "posted_at": "2026-11-21",
    "first_seen": "2026-11-22"
+  },
+  {
+   "id": "f94087d879d9",
+   "title": "Junior Product Associate",
+   "company": "LogiNext",
+   "location": "Vikhroli, Mumbai, India",
+   "cities": [
+    "Mumbai"
+   ],
+   "role": "Product",
+   "level": "Fresher",
+   "confidence": 0.95,
+   "url": "https://www.adzuna.in/details/5973109470?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-11-20",
+   "first_seen": "2026-12-02"
   },
   {
    "id": "e81014cc8026",
@@ -2019,10 +2097,12 @@
    "title": "Account Executive Intern",
    "company": "Booking.com",
    "location": "Bangalore, Karnataka, India",
-   "cities": [],
-   "role": "Untagged",
-   "level": "Unknown",
-   "confidence": null,
+   "cities": [
+    "Bengaluru"
+   ],
+   "role": "Sales & Business Development",
+   "level": "Internship",
+   "confidence": 1.0,
    "url": "https://www.adzuna.in/land/ad/5969152555?se=tCxMfbrt8RGCVKvD_uTuqg&utm_medium=api&utm_source=fe7c6c25&v=65DE6D138F5527EAF176951DDBF7791E9FB6C56F",
    "source": "adzuna",
    "posted_at": "2026-11-17",
@@ -6403,10 +6483,12 @@
    "title": "Talent Acquisition Intern - Noida",
    "company": "Paytm",
    "location": "Noida, Uttar Pradesh",
-   "cities": [],
-   "role": "Untagged",
-   "level": "Unknown",
-   "confidence": null,
+   "cities": [
+    "Noida"
+   ],
+   "role": "HR & Recruiting",
+   "level": "Internship",
+   "confidence": 1.0,
    "url": "https://jobs.lever.co/paytm/36f0fe45-a771-4f97-aac1-0a9ca1d73f18",
    "source": "lever",
    "posted_at": "2026-09-09",
