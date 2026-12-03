@@ -1,7 +1,23 @@
 {
- "updated_at": "2026-12-03T05:49+05:30",
- "count": 416,
+ "updated_at": "2026-12-03T11:01+05:30",
+ "count": 418,
  "jobs": [
+  {
+   "id": "07e3edb6e670",
+   "title": "Associate - Influencer Marketing",
+   "company": "Groww",
+   "location": "Bengaluru-VTP, India",
+   "cities": [
+    "Bengaluru"
+   ],
+   "role": "Marketing",
+   "level": "Early career",
+   "confidence": 1.0,
+   "url": "https://job-boards.eu.greenhouse.io/groww/jobs/5056757101",
+   "source": "greenhouse",
+   "posted_at": "2026-12-02",
+   "first_seen": "2026-12-03"
+  },
   {
    "id": "d9c4fccf4604",
    "title": "Trainee - Recruitment Coordinator",
@@ -6476,6 +6492,22 @@
    "source": "lever",
    "posted_at": "2026-09-23",
    "first_seen": "2026-11-18"
+  },
+  {
+   "id": "9bd8dfeb481f",
+   "title": "Campaign Management- User Growth",
+   "company": "Paytm",
+   "location": "Noida, Uttar Pradesh",
+   "cities": [
+    "Noida"
+   ],
+   "role": "Marketing",
+   "level": "Early career",
+   "confidence": 1.0,
+   "url": "https://jobs.lever.co/paytm/9f059149-ed57-4539-9e06-0855096e7842",
+   "source": "lever",
+   "posted_at": "2026-09-22",
+   "first_seen": "2026-12-03"
   },
   {
    "id": "dc379b61ba8f",
