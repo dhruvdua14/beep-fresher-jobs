@@ -1,7 +1,23 @@
 {
- "updated_at": "2026-12-04T08:34+05:30",
- "count": 429,
+ "updated_at": "2026-12-04T11:48+05:30",
+ "count": 428,
  "jobs": [
+  {
+   "id": "d500a3654fe6",
+   "title": "Associate - Account Management",
+   "company": "Sutherland",
+   "location": "Vadodara, GJ, India",
+   "cities": [
+    "Other India"
+   ],
+   "role": "Customer Success & Support",
+   "level": "Fresher",
+   "confidence": 0.9,
+   "url": "https://jobs.smartrecruiters.com/Sutherland/744000165170411",
+   "source": "smartrecruiters",
+   "posted_at": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
   {
    "id": "ca180d6a8b3e",
    "title": "Intern",
@@ -17,22 +33,6 @@
    "source": "adzuna",
    "posted_at": "2026-12-03",
    "first_seen": "2026-12-04"
-  },
-  {
-   "id": "56d0db5a508d",
-   "title": "Data Operations Analyst",
-   "company": "NielsenIQ",
-   "location": "Chennai, TN, India",
-   "cities": [
-    "Chennai"
-   ],
-   "role": "Data & Analytics",
-   "level": "Fresher",
-   "confidence": 0.9,
-   "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000165041200",
-   "source": "smartrecruiters",
-   "posted_at": "2026-12-03",
-   "first_seen": "2026-12-03"
   },
   {
    "id": "07e3edb6e670",
@@ -6522,22 +6522,6 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000157722162",
    "source": "smartrecruiters",
    "posted_at": "2026-10-26",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "98f848ff66e8",
-   "title": "Payroll Industrial Trainee",
-   "company": "Rubrik Job Board",
-   "location": "Bangalore",
-   "cities": [
-    "Bengaluru"
-   ],
-   "role": "Finance & Accounting",
-   "level": "Internship",
-   "confidence": 0.9,
-   "url": "https://www.rubrik.com/company/careers/departments/job.8305308?gh_jid=8305308",
-   "source": "greenhouse",
-   "posted_at": "2026-10-25",
    "first_seen": "2026-11-18"
   },
   {
