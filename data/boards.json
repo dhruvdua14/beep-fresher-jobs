@@ -1,7 +1,7 @@
 {
  "answered": {
   "greenhouse:acko": 0,
-  "greenhouse:agoda": 329,
+  "greenhouse:agoda": 324,
   "greenhouse:airbnb": 191,
   "greenhouse:airtribe": 0,
   "greenhouse:ajio": 0,
@@ -44,7 +44,7 @@
   "greenhouse:cuemath": 0,
   "greenhouse:curefit": 0,
   "greenhouse:darwinbox": 0,
-  "greenhouse:databricks": 847,
+  "greenhouse:databricks": 846,
   "greenhouse:datadog": 392,
   "greenhouse:dealshare": 0,
   "greenhouse:deel": 0,
@@ -61,7 +61,7 @@
   "greenhouse:dukaan": 0,
   "greenhouse:dunzo": 0,
   "greenhouse:eightfold": 0,
-  "greenhouse:elastic": 364,
+  "greenhouse:elastic": 366,
   "greenhouse:eloelo": 0,
   "greenhouse:even": 0,
   "greenhouse:exotel": 0,
@@ -98,7 +98,7 @@
   "greenhouse:inmobi": 64,
   "greenhouse:innovaccer": 0,
   "greenhouse:insurancedekho": 0,
-  "greenhouse:intercom": 127,
+  "greenhouse:intercom": 130,
   "greenhouse:ixigo": 0,
   "greenhouse:jar": 0,
   "greenhouse:jar-app": 0,
@@ -155,7 +155,7 @@
   "greenhouse:observe-ai": 0,
   "greenhouse:observeai": 10,
   "greenhouse:ofbusiness": 0,
-  "greenhouse:okta": 360,
+  "greenhouse:okta": 358,
   "greenhouse:ola": 0,
   "greenhouse:olaelectric": 0,
   "greenhouse:onsurity": 0,
@@ -194,7 +194,7 @@
   "greenhouse:rooter": 0,
   "greenhouse:rubrik": 230,
   "greenhouse:sahaj": 0,
-  "greenhouse:samsara": 297,
+  "greenhouse:samsara": 291,
   "greenhouse:sarvam": 0,
   "greenhouse:sarvam-ai": 0,
   "greenhouse:scaler": 0,
@@ -234,14 +234,14 @@
   "greenhouse:thoughtworks": 0,
   "greenhouse:tide": 96,
   "greenhouse:tigeranalytics": 0,
-  "greenhouse:toast": 293,
+  "greenhouse:toast": 294,
   "greenhouse:toplyne": 0,
   "greenhouse:toptal": 0,
   "greenhouse:transferwise": 0,
   "greenhouse:tricog": 0,
   "greenhouse:turing": 31,
   "greenhouse:turtlemint": 0,
-  "greenhouse:twilio": 102,
+  "greenhouse:twilio": 103,
   "greenhouse:udaan": 0,
   "greenhouse:ultrahuman": 0,
   "greenhouse:unacademy": 0,
@@ -831,7 +831,7 @@
   "smartrecruiters:Experian": 46,
   "smartrecruiters:Abbott": 0,
   "smartrecruiters:Canva": 0,
-  "smartrecruiters:NielsenIQ": 90,
+  "smartrecruiters:NielsenIQ": 89,
   "smartrecruiters:PublicisGroupe": 0,
   "smartrecruiters:Sutherland": 50,
   "smartrecruiters:TaskUs": 0,
@@ -924,7 +924,7 @@
  "listed_per_company": [
   [
    "adzuna:2coms",
-   10
+   12
   ],
   [
    "lever:Paytm",
@@ -940,10 +940,6 @@
   ],
   [
    "adzuna:CloudThat",
-   5
-  ],
-  [
-   "adzuna:Global Job Placement",
    5
   ],
   [
@@ -971,6 +967,10 @@
    4
   ],
   [
+   "adzuna:Global Job Placement",
+   4
+  ],
+  [
    "adzuna:Team Pumpkin",
    4
   ],
@@ -992,6 +992,14 @@
   ],
   [
    "adzuna:THF",
+   3
+  ],
+  [
+   "adzuna:Happiest Resume",
+   3
+  ],
+  [
+   "adzuna:Mantras2Success",
    3
   ],
   [
@@ -1027,7 +1035,7 @@
    2
   ],
   [
-   "adzuna:Mantras2Success",
+   "adzuna:Ayush",
    2
   ],
   [
@@ -1139,10 +1147,6 @@
    2
   ],
   [
-   "adzuna:Happiest Resume",
-   2
-  ],
-  [
    "adzuna:Turno",
    2
   ],
@@ -1168,10 +1172,6 @@
   ],
   [
    "adzuna:Bisani Legal",
-   2
-  ],
-  [
-   "adzuna:Remitap",
    2
   ],
   [
@@ -1207,6 +1207,10 @@
    1
   ],
   [
+   "adzuna:Teamlease Digital Private Limited",
+   1
+  ],
+  [
    "adzuna:HOWL Digital",
    1
   ],
@@ -1216,6 +1220,10 @@
   ],
   [
    "adzuna:Pfizer",
+   1
+  ],
+  [
+   "adzuna:Neelam Aqua & Speciality Chems",
    1
   ],
   [
@@ -1312,6 +1320,10 @@
   ],
   [
    "adzuna:ALS",
+   1
+  ],
+  [
+   "adzuna:ITEN MEDIA",
    1
   ],
   [
@@ -1440,6 +1452,10 @@
   ],
   [
    "adzuna:Aveva Drug Delivery Systems",
+   1
+  ],
+  [
+   "adzuna:Guidehouse",
    1
   ],
   [
@@ -1599,15 +1615,15 @@
    1
   ],
   [
-   "adzuna:Ayush",
-   1
-  ],
-  [
    "adzuna:Carrier Corporation",
    1
   ],
   [
    "adzuna:American Express",
+   1
+  ],
+  [
+   "adzuna:Pratt & Whitney",
    1
   ],
   [
@@ -1975,6 +1991,14 @@
    1
   ],
   [
+   "adzuna:Wroots Global Private Limited",
+   1
+  ],
+  [
+   "adzuna:Remitap",
+   1
+  ],
+  [
    "adzuna:MasterTech Web Applications",
    1
   ],
@@ -2104,54 +2128,6 @@
   ],
   [
    "greenhouse:Razorpay Software Private Limited",
-   1
-  ],
-  [
-   "adzuna:Guidehouse",
-   1
-  ],
-  [
-   "adzuna:nCircle Tech Pvt. Ltd.",
-   1
-  ],
-  [
-   "adzuna:Airbus",
-   1
-  ],
-  [
-   "adzuna:Wroots Global Private Limited",
-   1
-  ],
-  [
-   "adzuna:LezDo TechMed Private Limited",
-   1
-  ],
-  [
-   "adzuna:Pratt & Whitney",
-   1
-  ],
-  [
-   "adzuna:FLS Global",
-   1
-  ],
-  [
-   "adzuna:Russell Investments",
-   1
-  ],
-  [
-   "adzuna:EVERGREEN ENTERPRISES",
-   1
-  ],
-  [
-   "adzuna:OptiSol Business Solutions",
-   1
-  ],
-  [
-   "adzuna:Cummins Inc.",
-   1
-  ],
-  [
-   "adzuna:Quality Engineering",
    1
   ],
   [
