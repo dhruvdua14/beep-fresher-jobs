@@ -1,7 +1,35 @@
 {
- "updated_at": "2026-12-07T16:55+05:30",
+ "updated_at": "2026-12-07T22:58+05:30",
  "count": 431,
  "jobs": [
+  {
+   "id": "925b7067a748",
+   "title": "Associate, Performance Marketing",
+   "company": "Razorpay Software Private Limited",
+   "location": "Bengaluru",
+   "cities": [],
+   "role": "Untagged",
+   "level": "Unknown",
+   "confidence": null,
+   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759101005",
+   "source": "greenhouse",
+   "posted_at": "2026-12-07",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "id": "3a1ba07b2e9b",
+   "title": "Talent Acquisition Intern",
+   "company": "Sigmoid",
+   "location": "Bangalore, Karnataka, India",
+   "cities": [],
+   "role": "Untagged",
+   "level": "Unknown",
+   "confidence": null,
+   "url": "https://job-boards.greenhouse.io/sigmoid/jobs/8974090002",
+   "source": "greenhouse",
+   "posted_at": "2026-12-07",
+   "first_seen": "2026-12-07"
+  },
   {
    "id": "3e53ee6d8ba9",
    "title": "Content - Telco (Business Development)",
@@ -257,22 +285,6 @@
    "source": "lever",
    "posted_at": "2026-12-02",
    "first_seen": "2026-12-03"
-  },
-  {
-   "id": "0948434b4bb2",
-   "title": "Process Associate",
-   "company": "Bosch Group",
-   "location": "bangalore, , India",
-   "cities": [
-    "Bengaluru"
-   ],
-   "role": "Customer Success & Support",
-   "level": "Fresher",
-   "confidence": 1.0,
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164722249",
-   "source": "smartrecruiters",
-   "posted_at": "2026-12-02",
-   "first_seen": "2026-11-26"
   },
   {
    "id": "d610474fab2e",
@@ -6658,22 +6670,6 @@
    "url": "https://jobs.lever.co/paytm/426a6834-1397-4e65-94af-69874c790805",
    "source": "lever",
    "posted_at": "2026-10-07",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "df4ca247e5b9",
-   "title": "Software Development Engineer Intern",
-   "company": "HackerRank Careers",
-   "location": "Onsite in Bangalore",
-   "cities": [
-    "Bengaluru"
-   ],
-   "role": "Software Engineering",
-   "level": "Internship",
-   "confidence": 1.0,
-   "url": "https://job-boards.greenhouse.io/hackerrank/jobs/8229735",
-   "source": "greenhouse",
-   "posted_at": "2026-10-01",
    "first_seen": "2026-11-18"
   },
   {
