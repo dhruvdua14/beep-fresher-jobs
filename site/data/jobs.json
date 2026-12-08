@@ -1,30 +1,34 @@
 {
- "updated_at": "2026-12-07T22:58+05:30",
- "count": 431,
+ "updated_at": "2026-12-08T18:36+05:30",
+ "count": 429,
  "jobs": [
   {
-   "id": "925b7067a748",
-   "title": "Associate, Performance Marketing",
-   "company": "Razorpay Software Private Limited",
-   "location": "Bengaluru",
-   "cities": [],
-   "role": "Untagged",
-   "level": "Unknown",
-   "confidence": null,
-   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759101005",
-   "source": "greenhouse",
+   "id": "06e2421b855e",
+   "title": "Java Developer",
+   "company": "Sutherland",
+   "location": "Mumbai, MH, India",
+   "cities": [
+    "Mumbai"
+   ],
+   "role": "Software Engineering",
+   "level": "Early career",
+   "confidence": 0.9,
+   "url": "https://jobs.smartrecruiters.com/Sutherland/744000165750649",
+   "source": "smartrecruiters",
    "posted_at": "2026-12-07",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-08"
   },
   {
    "id": "3a1ba07b2e9b",
    "title": "Talent Acquisition Intern",
    "company": "Sigmoid",
    "location": "Bangalore, Karnataka, India",
-   "cities": [],
-   "role": "Untagged",
-   "level": "Unknown",
-   "confidence": null,
+   "cities": [
+    "Bengaluru"
+   ],
+   "role": "HR & Recruiting",
+   "level": "Internship",
+   "confidence": 1.0,
    "url": "https://job-boards.greenhouse.io/sigmoid/jobs/8974090002",
    "source": "greenhouse",
    "posted_at": "2026-12-07",
@@ -239,6 +243,54 @@
    "first_seen": "2026-12-04"
   },
   {
+   "id": "b32f5439e347",
+   "title": "Junior Tax Operations Associate – GST",
+   "company": "Fuller Technologies",
+   "location": "India, India",
+   "cities": [
+    "Other India"
+   ],
+   "role": "Finance & Accounting",
+   "level": "Fresher",
+   "confidence": 0.8,
+   "url": "https://www.adzuna.in/details/5986467792?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-02",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "7e9cdc7e19f6",
+   "title": "Junior US Bookkeeper",
+   "company": "Safebooks Global",
+   "location": "Gujarat, India, India",
+   "cities": [
+    "Ahmedabad"
+   ],
+   "role": "Finance & Accounting",
+   "level": "Fresher",
+   "confidence": 1.0,
+   "url": "https://www.adzuna.in/details/5986277034?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-02",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "0d2f67805714",
+   "title": "Junior HRBP",
+   "company": "Deliver",
+   "location": "Bangalore, Karnataka, India",
+   "cities": [
+    "Bengaluru"
+   ],
+   "role": "HR & Recruiting",
+   "level": "Fresher",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/5986473897?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-02",
+   "first_seen": "2026-12-08"
+  },
+  {
    "id": "762ec24445ea",
    "title": "Chemical Engineer Freshers",
    "company": "Neelam Aqua & Speciality Chems",
@@ -446,6 +498,22 @@
    "source": "smartrecruiters",
    "posted_at": "2026-12-01",
    "first_seen": "2026-11-26"
+  },
+  {
+   "id": "f472d118de00",
+   "title": "Junior/Associate Data Engineer (Platform and Reliability)",
+   "company": "Dexcom",
+   "location": "Bangalore, Karnataka, India",
+   "cities": [
+    "Bengaluru"
+   ],
+   "role": "Data & Analytics",
+   "level": "Fresher",
+   "confidence": 0.8,
+   "url": "https://www.adzuna.in/details/5983333809?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-11-30",
+   "first_seen": "2026-12-08"
   },
   {
    "id": "aecd815c0aa8",
@@ -750,6 +818,22 @@
    "source": "smartrecruiters",
    "posted_at": "2026-11-28",
    "first_seen": "2026-11-18"
+  },
+  {
+   "id": "1665be86d890",
+   "title": "Junior Production Associate",
+   "company": "ROCKWOOL Group",
+   "location": "India, India",
+   "cities": [
+    "Other India"
+   ],
+   "role": "Operations & Supply Chain",
+   "level": "Fresher",
+   "confidence": 0.8,
+   "url": "https://www.adzuna.in/details/5980918581?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-11-27",
+   "first_seen": "2026-12-08"
   },
   {
    "id": "29289dd0fc76",
@@ -1313,6 +1397,54 @@
    "first_seen": "2026-11-18"
   },
   {
+   "id": "234f0cc11b2a",
+   "title": "Junior Systems Assurance Associate / Assurance Associate / Trainee",
+   "company": "Kumar and raj",
+   "location": "Chennai, Tamil Nadu, India",
+   "cities": [
+    "Chennai"
+   ],
+   "role": "Finance & Accounting",
+   "level": "Fresher",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/5978331615?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-11-25",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "fdf37d325b52",
+   "title": "Junior Database Administrator",
+   "company": "Datavail Infotech",
+   "location": "Hyderabad, Telangana, India",
+   "cities": [
+    "Hyderabad"
+   ],
+   "role": "Data & Analytics",
+   "level": "Fresher",
+   "confidence": 1.0,
+   "url": "https://www.adzuna.in/details/5978647600?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-11-25",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "667f2acb2748",
+   "title": "Junior Developer – Tech Team",
+   "company": "Team Everest",
+   "location": "Velacheri, Chennai, India",
+   "cities": [
+    "Chennai"
+   ],
+   "role": "Software Engineering",
+   "level": "Fresher",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/5977570681?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-11-25",
+   "first_seen": "2026-12-08"
+  },
+  {
    "id": "68eebc7fafc0",
    "title": "ASC Trainee",
    "company": "HireRight",
@@ -1608,6 +1740,22 @@
    "first_seen": "2026-11-25"
   },
   {
+   "id": "ae10a44a32f4",
+   "title": "Junior Marketplace",
+   "company": "Encompass",
+   "location": "Mumbai, Maharashtra, India",
+   "cities": [
+    "Mumbai"
+   ],
+   "role": "Other",
+   "level": "Fresher",
+   "confidence": 0.7,
+   "url": "https://www.adzuna.in/details/5976703407?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-11-24",
+   "first_seen": "2026-12-08"
+  },
+  {
    "id": "63f6b7feca1b",
    "title": "HR Intern",
    "company": "Rezo.ai",
@@ -1831,6 +1979,22 @@
    "source": "smartrecruiters",
    "posted_at": "2026-11-23",
    "first_seen": "2026-11-23"
+  },
+  {
+   "id": "0314bee65cb1",
+   "title": "Junior Accountant",
+   "company": "Training Basket",
+   "location": "Ator Nagla, Ghaziabad, India",
+   "cities": [
+    "Delhi"
+   ],
+   "role": "Finance & Accounting",
+   "level": "Fresher",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/5974886476?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-11-22",
+   "first_seen": "2026-12-08"
   },
   {
    "id": "20d2573f8a24",
@@ -2200,6 +2364,22 @@
    "source": "adzuna",
    "posted_at": "2026-11-21",
    "first_seen": "2026-11-18"
+  },
+  {
+   "id": "b4ebebb45d83",
+   "title": "Junior Field Sales Executive - Ahmedabad",
+   "company": "Decoraids Decorating Solutions Pvt. Ltd.",
+   "location": "Ambawadi, Ahmedabad, India",
+   "cities": [
+    "Ahmedabad"
+   ],
+   "role": "Sales & Business Development",
+   "level": "Fresher",
+   "confidence": 1.0,
+   "url": "https://www.adzuna.in/details/5973147096?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-11-20",
+   "first_seen": "2026-12-08"
   },
   {
    "id": "7e1e22b24b7c",
@@ -3517,7 +3697,7 @@
   {
    "id": "136991a0602d",
    "title": "Junior Business Development Executive",
-   "company": "IDEAL CAREER ZONE",
+   "company": "ideal career zone",
    "location": "Kolkata, West Bengal, India",
    "cities": [
     "Kolkata"
@@ -6240,198 +6420,6 @@
    "first_seen": "2026-11-18"
   },
   {
-   "id": "6832c3647499",
-   "title": "Machinist Trainee",
-   "company": "Aptiv",
-   "location": "India, India",
-   "cities": [
-    "Other India"
-   ],
-   "role": "Core Engineering",
-   "level": "Fresher",
-   "confidence": 0.7,
-   "url": "https://www.adzuna.in/details/5957253640?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-07",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "id": "816e0440fb7d",
-   "title": "Technology Early Career Entry Program",
-   "company": "State Street",
-   "location": "Bangalore, Karnataka, India",
-   "cities": [
-    "Bengaluru"
-   ],
-   "role": "Software Engineering",
-   "level": "Fresher",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5955886366?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-07",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "id": "98ffd4e5d912",
-   "title": "Apprentice, Operations",
-   "company": "MUFG Pension & Market Services",
-   "location": "India, India",
-   "cities": [
-    "Other India"
-   ],
-   "role": "Operations & Supply Chain",
-   "level": "Internship",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5955889455?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-07",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "id": "37aa95999095",
-   "title": "External Intern",
-   "company": "Hewlett Packard Enterprise",
-   "location": "Bangalore, Karnataka, India",
-   "cities": [
-    "Bengaluru"
-   ],
-   "role": "Other",
-   "level": "Internship",
-   "confidence": 0.7,
-   "url": "https://www.adzuna.in/details/5957256254?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-07",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "id": "62f00c3b259d",
-   "title": "Data Mining Engineer Trainee",
-   "company": "hashwave Technologies Pvt Ltd",
-   "location": "Ernakulam, Kerala, India",
-   "cities": [
-    "Kochi"
-   ],
-   "role": "Data & Analytics",
-   "level": "Internship",
-   "confidence": 1.0,
-   "url": "https://www.adzuna.in/details/5956294134?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-07",
-   "first_seen": "2026-11-23"
-  },
-  {
-   "id": "6f12a0a463f1",
-   "title": "Copywriting Intern",
-   "company": "Represent Media",
-   "location": "Bangalore, Karnataka, India",
-   "cities": [
-    "Bengaluru"
-   ],
-   "role": "Content & Communications",
-   "level": "Internship",
-   "confidence": 1.0,
-   "url": "https://www.adzuna.in/details/5956296798?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-07",
-   "first_seen": "2026-11-19"
-  },
-  {
-   "id": "9e0cc1d1158d",
-   "title": "Administration Intern",
-   "company": "Varaha",
-   "location": "Gurgaon, Haryana, India",
-   "cities": [
-    "Gurugram"
-   ],
-   "role": "Operations & Supply Chain",
-   "level": "Internship",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5956593420?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-07",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "efd96f0eb5c6",
-   "title": "Influencer Marketing Intern",
-   "company": "QHT Clinic",
-   "location": "India, India",
-   "cities": [
-    "Other India"
-   ],
-   "role": "Marketing",
-   "level": "Internship",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5956296804?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-07",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "a21eccb8fc9f",
-   "title": "Graduate Engineer Trainee - Design",
-   "company": "Plansee",
-   "location": "India, India",
-   "cities": [
-    "Remote"
-   ],
-   "role": "Core Engineering",
-   "level": "Fresher",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5957247000?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-07",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "2363067b1c46",
-   "title": "Trainee",
-   "company": "GrapeCity India Private Limited",
-   "location": "Ator Nagla, Ghaziabad, India",
-   "cities": [
-    "Other India"
-   ],
-   "role": "Software Engineering",
-   "level": "Fresher",
-   "confidence": 1.0,
-   "url": "https://www.adzuna.in/details/5955880182?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-07",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "c8266d28d24d",
-   "title": "Actuarial Associate (26-27 batch - off campus)",
-   "company": "Milliman India",
-   "location": "Mumbai, Maharashtra, India",
-   "cities": [
-    "Mumbai"
-   ],
-   "role": "Finance & Accounting",
-   "level": "Fresher",
-   "confidence": 1.0,
-   "url": "https://www.adzuna.in/details/5957024606?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-07",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "d08bf00437d0",
-   "title": "Project Engineering Entry Professional",
-   "company": "Hitachi",
-   "location": "Chennai, Tamil Nadu, India",
-   "cities": [
-    "Chennai"
-   ],
-   "role": "Core Engineering",
-   "level": "Fresher",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5957221193?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-07",
-   "first_seen": "2026-11-18"
-  },
-  {
    "id": "f92ffb6c77f2",
    "title": "Product Management Intern",
    "company": "Rubrik Job Board",
@@ -6525,22 +6513,6 @@
    "url": "https://job-boards.greenhouse.io/hackerrank/jobs/8281055",
    "source": "greenhouse",
    "posted_at": "2026-10-28",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "bf930b70646a",
-   "title": "People Operations Intern",
-   "company": "Fampay",
-   "location": "Bengaluru",
-   "cities": [
-    "Bengaluru"
-   ],
-   "role": "HR & Recruiting",
-   "level": "Internship",
-   "confidence": 1.0,
-   "url": "https://jobs.lever.co/fampay/213870db-ddfd-4519-9a57-54691d89cca5",
-   "source": "lever",
-   "posted_at": "2026-10-27",
    "first_seen": "2026-11-18"
   },
   {
