@@ -1,7 +1,77 @@
 {
- "updated_at": "2026-12-08T22:36+05:30",
+ "updated_at": "2026-12-09T20:12+05:30",
  "count": 429,
  "jobs": [
+  {
+   "id": "4dcffc2a858f",
+   "title": "Associate Business Analyst",
+   "company": "Razorpay Software Private Limited",
+   "location": "Bengaluru",
+   "cities": [],
+   "role": "Untagged",
+   "level": "Unknown",
+   "confidence": null,
+   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4761648005",
+   "source": "greenhouse",
+   "posted_at": "2026-12-09",
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "a19b7568aaff",
+   "title": "Product Design Intern - Growth & Communication",
+   "company": "Paytm",
+   "location": "Noida, Uttar Pradesh",
+   "cities": [],
+   "role": "Untagged",
+   "level": "Unknown",
+   "confidence": null,
+   "url": "https://jobs.lever.co/paytm/c8082bf7-3201-492a-ac9e-dee0d1af7ed7",
+   "source": "lever",
+   "posted_at": "2026-12-09",
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "701feb7ececc",
+   "title": "Hiring: Consultant General Surgeon",
+   "company": "Medico Hub",
+   "location": "Gondia, Maharashtra, India",
+   "cities": [],
+   "role": "Untagged",
+   "level": "Unknown",
+   "confidence": null,
+   "url": "https://www.adzuna.in/details/5995403598?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-09",
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "5596d74368a2",
+   "title": "Hiring: Consultant General Ophthalmologist",
+   "company": "Medico Hub",
+   "location": "Nandyal, Kurnool, India",
+   "cities": [],
+   "role": "Untagged",
+   "level": "Unknown",
+   "confidence": null,
+   "url": "https://www.adzuna.in/details/5995403806?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-09",
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "a9f9fcb3da25",
+   "title": "Business Development Executive(FRESHER)",
+   "company": "Careerbloc",
+   "location": "New Delhi, Delhi, India",
+   "cities": [],
+   "role": "Untagged",
+   "level": "Unknown",
+   "confidence": null,
+   "url": "https://www.adzuna.in/details/5994082152?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-08",
+   "first_seen": "2026-12-09"
+  },
   {
    "id": "06e2421b855e",
    "title": "Java Developer",
@@ -353,6 +423,20 @@
    "source": "smartrecruiters",
    "posted_at": "2026-12-02",
    "first_seen": "2026-11-18"
+  },
+  {
+   "id": "a19d780d7083",
+   "title": "Hiring Telecollections & Telesales",
+   "company": "Wroots Global Private Limited",
+   "location": "Bangalore, Karnataka, India",
+   "cities": [],
+   "role": "Untagged",
+   "level": "Unknown",
+   "confidence": null,
+   "url": "https://www.adzuna.in/details/5983879636?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-01",
+   "first_seen": "2026-12-09"
   },
   {
    "id": "11630515a751",
@@ -754,6 +838,22 @@
    "source": "adzuna",
    "posted_at": "2026-11-28",
    "first_seen": "2026-12-05"
+  },
+  {
+   "id": "9baab7e49326",
+   "title": "Graduate Engineer Trainee",
+   "company": "GE HealthCare",
+   "location": "Bangalore, Karnataka, India",
+   "cities": [
+    "Bengaluru"
+   ],
+   "role": "Core Engineering",
+   "level": "Internship",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/5981943702?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-11-28",
+   "first_seen": "2026-12-04"
   },
   {
    "id": "95d00257fced",
@@ -1395,6 +1495,20 @@
    "source": "adzuna",
    "posted_at": "2026-11-26",
    "first_seen": "2026-11-18"
+  },
+  {
+   "id": "52ad28626041",
+   "title": "Wealth Data Analyst - Mumbai - Lodha (I-Think Techno Campus)",
+   "company": "Tata Capital",
+   "location": "Mumbai, Maharashtra, India",
+   "cities": [],
+   "role": "Untagged",
+   "level": "Unknown",
+   "confidence": null,
+   "url": "https://www.adzuna.in/details/5978644823?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-11-25",
+   "first_seen": "2026-12-09"
   },
   {
    "id": "234f0cc11b2a",
@@ -3984,6 +4098,22 @@
    "first_seen": "2026-11-18"
   },
   {
+   "id": "13b6664232fa",
+   "title": "Sewing Trainee",
+   "company": "Prithvi Inner Wears",
+   "location": "India, India",
+   "cities": [
+    "Other India"
+   ],
+   "role": "Operations & Supply Chain",
+   "level": "Fresher",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/5967001117?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-11-15",
+   "first_seen": "2026-11-18"
+  },
+  {
    "id": "2f37977ddc4c",
    "title": "FRESHER OPHTHALMOLOGIST / PHACO SURGEON",
    "company": "Medico Hub",
@@ -5536,6 +5666,22 @@
    "first_seen": "2026-11-18"
   },
   {
+   "id": "a32265b9f640",
+   "title": "Production Intern",
+   "company": "Sid's Farm",
+   "location": "India, India",
+   "cities": [
+    "Other India"
+   ],
+   "role": "Operations & Supply Chain",
+   "level": "Internship",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/5963429411?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-11-12",
+   "first_seen": "2026-11-18"
+  },
+  {
    "id": "b0e43de8cfa5",
    "title": "Intern - NDR Calling",
    "company": "Nutrabay",
@@ -6276,150 +6422,6 @@
    "first_seen": "2026-11-18"
   },
   {
-   "id": "9baab7e49326",
-   "title": "Graduate Engineer Trainee",
-   "company": "GE HealthCare",
-   "location": "Bangalore, Karnataka, India",
-   "cities": [
-    "Bengaluru"
-   ],
-   "role": "Core Engineering",
-   "level": "Internship",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5958333091?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-08",
-   "first_seen": "2026-12-04"
-  },
-  {
-   "id": "2ab975588320",
-   "title": "Trainee",
-   "company": "HERE",
-   "location": "Rabale, Thane, India",
-   "cities": [
-    "Other India"
-   ],
-   "role": "Other",
-   "level": "Fresher",
-   "confidence": 0.7,
-   "url": "https://www.adzuna.in/details/5957836048?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-08",
-   "first_seen": "2026-11-29"
-  },
-  {
-   "id": "672a27c0b455",
-   "title": "We Are Hiring Packing Supervisor",
-   "company": "Global Job Placement",
-   "location": "Morbi, Rajkot, India",
-   "cities": [
-    "Other India"
-   ],
-   "role": "Operations & Supply Chain",
-   "level": "Fresher",
-   "confidence": 0.8,
-   "url": "https://www.adzuna.in/details/5958319963?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-08",
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "a6d80750763b",
-   "title": "Finance Intern",
-   "company": "Nextgen Business Support Services Pvt. Ltd.",
-   "location": "Khengrapatti, Kolkata, India",
-   "cities": [
-    "Kolkata"
-   ],
-   "role": "Finance & Accounting",
-   "level": "Internship",
-   "confidence": 1.0,
-   "url": "https://www.adzuna.in/details/5957736237?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-08",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "id": "31748f6f2be9",
-   "title": "GTM Engineer (Fresh grad, India)",
-   "company": "Secfix",
-   "location": "India, India",
-   "cities": [
-    "Remote"
-   ],
-   "role": "Sales & Business Development",
-   "level": "Fresher",
-   "confidence": 0.8,
-   "url": "https://www.adzuna.in/details/5958337677?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-08",
-   "first_seen": "2026-11-23"
-  },
-  {
-   "id": "b92df2f9a728",
-   "title": "Graduate Electrical Engineer",
-   "company": "Arcadis",
-   "location": "Navi Mumbai, Maharashtra, India",
-   "cities": [
-    "Mumbai"
-   ],
-   "role": "Core Engineering",
-   "level": "Fresher",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5958095412?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-08",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "ec83348d1e6e",
-   "title": "Production Intern",
-   "company": "Sids Farm Hiring",
-   "location": "Tumkur, Karnataka, India",
-   "cities": [
-    "Other India"
-   ],
-   "role": "Operations & Supply Chain",
-   "level": "Internship",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5958095533?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-08",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "536b1606a495",
-   "title": "Graduate Mechanical Engineer",
-   "company": "Arcadis",
-   "location": "Navi Mumbai, Maharashtra, India",
-   "cities": [
-    "Mumbai"
-   ],
-   "role": "Core Engineering",
-   "level": "Fresher",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5958095476?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-08",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "13b6664232fa",
-   "title": "Sewing Trainee",
-   "company": "Prithvi Inner Wears",
-   "location": "India, India",
-   "cities": [
-    "Other India"
-   ],
-   "role": "Operations & Supply Chain",
-   "level": "Fresher",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5958336215?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-08",
-   "first_seen": "2026-11-18"
-  },
-  {
    "id": "f92ffb6c77f2",
    "title": "Product Management Intern",
    "company": "Rubrik Job Board",
@@ -6851,22 +6853,6 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=7318466",
    "source": "greenhouse",
    "posted_at": "2026-07-22",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "886bf6eb1ce5",
-   "title": "Sales Development Representative",
-   "company": "Datadog",
-   "location": "Bangalore, India",
-   "cities": [
-    "Bengaluru"
-   ],
-   "role": "Sales & Business Development",
-   "level": "Fresher",
-   "confidence": 0.9,
-   "url": "https://careers.datadoghq.com/detail/7531575/?gh_jid=7531575",
-   "source": "greenhouse",
-   "posted_at": "2026-01-13",
    "first_seen": "2026-11-18"
   },
   {

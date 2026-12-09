@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T22:36+05:30",
+ "updated_at": "2026-12-09T20:12+05:30",
  "model": "gemini-3.1-flash-lite",
  "price": {
   "input_per_m": 0.25,
@@ -7,28 +7,29 @@
   "usd_to_inr": 84.0
  },
  "latest": {
-  "date": "2026-12-08",
-  "time": "22:36",
-  "fetched": 10054,
-  "india": 2861,
-  "fresher_rules": 907,
-  "exact_dupes": 125,
-  "fuzzy_dupes": 34,
-  "rejected_by_llm": 319,
+  "date": "2026-12-09",
+  "time": "20:12",
+  "fetched": 10088,
+  "india": 2877,
+  "fresher_rules": 915,
+  "exact_dupes": 126,
+  "fuzzy_dupes": 33,
+  "rejected_by_llm": 307,
   "published": 429,
-  "newly_tagged": 2,
-  "from_cache": 746,
-  "llm_calls": 1,
-  "input_tokens": 1212,
-  "output_tokens": 116,
-  "cost_usd": 0.000477,
+  "newly_tagged": 0,
+  "from_cache": 729,
+  "llm_calls": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "cost_usd": 0.0,
   "model": "gemini-3.1-flash-lite",
   "boards": 82,
   "by_source": {
-   "greenhouse": 7075,
-   "lever": 734,
-   "ashby": 652,
-   "smartrecruiters": 865
+   "greenhouse": 7089,
+   "lever": 738,
+   "ashby": 657,
+   "smartrecruiters": 856,
+   "adzuna": 50
   }
  },
  "cost": {
@@ -42,31 +43,31 @@
  "by_role": [
   [
    "Sales & Business Development",
-   56
+   54
   ],
   [
    "Core Engineering",
-   50
+   48
   ],
   [
    "Software Engineering",
    47
   ],
   [
-   "Other",
-   44
-  ],
-  [
    "HR & Recruiting",
    43
   ],
   [
+   "Other",
+   43
+  ],
+  [
    "Finance & Accounting",
-   39
+   38
   ],
   [
    "Operations & Supply Chain",
-   35
+   34
   ],
   [
    "Marketing",
@@ -93,6 +94,10 @@
    11
   ],
   [
+   "Untagged",
+   7
+  ],
+  [
    "AI / ML",
    5
   ],
@@ -104,15 +109,15 @@
  "by_city": [
   [
    "Other India",
-   118
+   116
   ],
   [
    "Bengaluru",
-   91
+   90
   ],
   [
    "Mumbai",
-   39
+   37
   ],
   [
    "Pune",
@@ -136,7 +141,7 @@
   ],
   [
    "Remote",
-   18
+   17
   ],
   [
    "Delhi",
@@ -151,8 +156,12 @@
    10
   ],
   [
-   "Kolkata",
+   "Unknown",
    7
+  ],
+  [
+   "Kolkata",
+   6
   ],
   [
    "Coimbatore",
@@ -178,15 +187,19 @@
  "by_level": [
   [
    "Internship",
-   207
+   206
   ],
   [
    "Fresher",
-   206
+   200
   ],
   [
    "Early career",
    16
+  ],
+  [
+   "Unknown",
+   7
   ]
  ],
  "by_company": [
@@ -196,7 +209,11 @@
   ],
   [
    "Paytm",
-   10
+   11
+  ],
+  [
+   "Medico Hub",
+   6
   ],
   [
    "Sutherland",
@@ -205,6 +222,10 @@
   [
    "Bosch Group",
    6
+  ],
+  [
+   "Sid's Farm",
+   5
   ],
   [
    "CloudThat",
@@ -219,19 +240,7 @@
    4
   ],
   [
-   "Sid's Farm",
-   4
-  ],
-  [
    "Hevodata",
-   4
-  ],
-  [
-   "Medico Hub",
-   4
-  ],
-  [
-   "Global Job Placement",
    4
   ],
   [
@@ -249,12 +258,16 @@
   [
    "Groww",
    3
+  ],
+  [
+   "Deutsche Bank",
+   3
   ]
  ],
  "by_source": [
   [
    "adzuna",
-   376
+   375
   ],
   [
    "smartrecruiters",
@@ -262,7 +275,7 @@
   ],
   [
    "lever",
-   17
+   18
   ],
   [
    "greenhouse",
@@ -274,32 +287,6 @@
   ]
  ],
  "history": [
-  {
-   "date": "2026-11-23",
-   "time": "16:10",
-   "fetched": 10217,
-   "india": 2854,
-   "fresher_rules": 816,
-   "exact_dupes": 106,
-   "fuzzy_dupes": 22,
-   "rejected_by_llm": 318,
-   "published": 370,
-   "newly_tagged": 60,
-   "from_cache": 628,
-   "llm_calls": 2,
-   "input_tokens": 10027,
-   "output_tokens": 2532,
-   "cost_usd": 0.006305,
-   "model": "gemini-3.1-flash-lite",
-   "boards": 81,
-   "by_source": {
-    "greenhouse": 7343,
-    "lever": 748,
-    "ashby": 602,
-    "smartrecruiters": 966,
-    "adzuna": 50
-   }
-  },
   {
    "date": "2026-11-23",
    "time": "21:55",
@@ -1038,6 +1025,32 @@
     "lever": 734,
     "ashby": 652,
     "smartrecruiters": 865
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "time": "20:12",
+   "fetched": 10088,
+   "india": 2877,
+   "fresher_rules": 915,
+   "exact_dupes": 126,
+   "fuzzy_dupes": 33,
+   "rejected_by_llm": 307,
+   "published": 429,
+   "newly_tagged": 0,
+   "from_cache": 729,
+   "llm_calls": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cost_usd": 0.0,
+   "model": "gemini-3.1-flash-lite",
+   "boards": 82,
+   "by_source": {
+    "greenhouse": 7089,
+    "lever": 738,
+    "ashby": 657,
+    "smartrecruiters": 856,
+    "adzuna": 50
    }
   }
  ],
