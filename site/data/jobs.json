@@ -1,31 +1,19 @@
 {
- "updated_at": "2026-12-10T22:15+05:30",
- "count": 434,
+ "updated_at": "2026-12-11T02:47+05:30",
+ "count": 424,
  "jobs": [
   {
    "id": "ffac8b30d21e",
    "title": "People Support Associate (Recruitment Coordination)",
    "company": "Stripe",
    "location": "Bengaluru",
-   "cities": [],
-   "role": "Untagged",
-   "level": "Unknown",
-   "confidence": null,
+   "cities": [
+    "Bengaluru"
+   ],
+   "role": "HR & Recruiting",
+   "level": "Fresher",
+   "confidence": 0.9,
    "url": "https://stripe.com/jobs/search?gh_jid=8447243",
-   "source": "greenhouse",
-   "posted_at": "2026-12-10",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "id": "bb2ed3e7afec",
-   "title": "People Support Associate (Talent Mobility)",
-   "company": "Stripe",
-   "location": "Bengaluru",
-   "cities": [],
-   "role": "Untagged",
-   "level": "Unknown",
-   "confidence": null,
-   "url": "https://stripe.com/jobs/search?gh_jid=8447237",
    "source": "greenhouse",
    "posted_at": "2026-12-10",
    "first_seen": "2026-12-10"
@@ -35,10 +23,12 @@
    "title": "Intern",
    "company": "TriNet",
    "location": "Hyderabad, Telangana, India",
-   "cities": [],
-   "role": "Untagged",
-   "level": "Unknown",
-   "confidence": null,
+   "cities": [
+    "Hyderabad"
+   ],
+   "role": "Other",
+   "level": "Internship",
+   "confidence": 0.7,
    "url": "https://www.adzuna.in/details/5996258789?utm_medium=api&utm_source=fe7c6c25",
    "source": "adzuna",
    "posted_at": "2026-12-09",
@@ -97,10 +87,12 @@
    "title": "Fresher - Tech Recruiter Only B.Tech",
    "company": "CSO HR Services Pvt. Ltd.",
    "location": "Chhprola, Ghaziabad, India",
-   "cities": [],
-   "role": "Untagged",
-   "level": "Unknown",
-   "confidence": null,
+   "cities": [
+    "Other India"
+   ],
+   "role": "HR & Recruiting",
+   "level": "Fresher",
+   "confidence": 0.9,
    "url": "https://www.adzuna.in/details/5993596888?utm_medium=api&utm_source=fe7c6c25",
    "source": "adzuna",
    "posted_at": "2026-12-08",
@@ -111,10 +103,12 @@
    "title": "Intern",
    "company": "Hewlett Packard Enterprise",
    "location": "Bangalore, Karnataka, India",
-   "cities": [],
-   "role": "Untagged",
-   "level": "Unknown",
-   "confidence": null,
+   "cities": [
+    "Bengaluru"
+   ],
+   "role": "Other",
+   "level": "Internship",
+   "confidence": 0.7,
    "url": "https://www.adzuna.in/details/5994796130?utm_medium=api&utm_source=fe7c6c25",
    "source": "adzuna",
    "posted_at": "2026-12-08",
@@ -221,10 +215,12 @@
    "title": "Internship",
    "company": "Pfizer",
    "location": "India, India",
-   "cities": [],
-   "role": "Untagged",
-   "level": "Unknown",
-   "confidence": null,
+   "cities": [
+    "Other India"
+   ],
+   "role": "Other",
+   "level": "Internship",
+   "confidence": 0.7,
    "url": "https://www.adzuna.in/details/5991317750?utm_medium=api&utm_source=fe7c6c25",
    "source": "adzuna",
    "posted_at": "2026-12-05",
@@ -235,10 +231,12 @@
    "title": "Service Operation - Associate",
    "company": "Paytm",
    "location": "Noida, Uttar Pradesh",
-   "cities": [],
-   "role": "Untagged",
-   "level": "Unknown",
-   "confidence": null,
+   "cities": [
+    "Noida"
+   ],
+   "role": "Software Engineering",
+   "level": "Fresher",
+   "confidence": 0.9,
    "url": "https://jobs.lever.co/paytm/21b116ee-3e3b-4abe-a104-31f2a456ca4d",
    "source": "lever",
    "posted_at": "2026-12-04",
@@ -2319,6 +2317,22 @@
    "first_seen": "2026-11-23"
   },
   {
+   "id": "6157588f1ace",
+   "title": "Hiring for Customer Support Executive",
+   "company": "Wroots Global Private Limited",
+   "location": "Bangalore, Karnataka, India",
+   "cities": [
+    "Bengaluru"
+   ],
+   "role": "Customer Success & Support",
+   "level": "Fresher",
+   "confidence": 1.0,
+   "url": "https://www.adzuna.in/details/5974646011?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-11-22",
+   "first_seen": "2026-11-21"
+  },
+  {
    "id": "b01084a93a56",
    "title": "Intern",
    "company": "Edelman India",
@@ -2564,10 +2578,12 @@
    "title": "Content Creator Intern",
    "company": "Wirality",
    "location": "Bangalore, Karnataka, India",
-   "cities": [],
-   "role": "Untagged",
-   "level": "Unknown",
-   "confidence": null,
+   "cities": [
+    "Bengaluru"
+   ],
+   "role": "Marketing",
+   "level": "Internship",
+   "confidence": 0.9,
    "url": "https://www.adzuna.in/details/5972375147?utm_medium=api&utm_source=fe7c6c25",
    "source": "adzuna",
    "posted_at": "2026-11-20",
@@ -6016,6 +6032,22 @@
    "first_seen": "2026-11-18"
   },
   {
+   "id": "e596cc3d735a",
+   "title": "Media Relations & Communications Associate –Fresher",
+   "company": "Harmony United Psychiatric Care",
+   "location": "Hyderabad, Telangana, India",
+   "cities": [
+    "Hyderabad"
+   ],
+   "role": "Content & Communications",
+   "level": "Fresher",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/5961895426?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-11-11",
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "1b2a10649ba3",
    "title": "Junior Recruiter",
    "company": "OwnThriveProner Consultants",
@@ -6301,186 +6333,6 @@
    "url": "https://www.adzuna.in/details/5960993644?utm_medium=api&utm_source=fe7c6c25",
    "source": "adzuna",
    "posted_at": "2026-11-11",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "cab6597a5cdf",
-   "title": "Hiring || Executive (Business Development)",
-   "company": "2coms",
-   "location": "Hyderabad, Telangana, India",
-   "cities": [
-    "Gurugram",
-    "Mumbai",
-    "Chennai",
-    "Hyderabad",
-    "Bengaluru"
-   ],
-   "role": "Sales & Business Development",
-   "level": "Fresher",
-   "confidence": 1.0,
-   "url": "https://www.adzuna.in/details/5960552614?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-10",
-   "first_seen": "2026-11-21"
-  },
-  {
-   "id": "6157588f1ace",
-   "title": "Hiring for Customer Support Executive",
-   "company": "Wroots Global Private Limited",
-   "location": "Bangalore, Karnataka, India",
-   "cities": [
-    "Bengaluru"
-   ],
-   "role": "Customer Success & Support",
-   "level": "Fresher",
-   "confidence": 1.0,
-   "url": "https://www.adzuna.in/details/5959824558?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-10",
-   "first_seen": "2026-11-21"
-  },
-  {
-   "id": "b37ed6430a93",
-   "title": "MARKETING INTERN",
-   "company": "Remitap",
-   "location": "Kochi, Ernakulam, India",
-   "cities": [
-    "Kochi"
-   ],
-   "role": "Marketing",
-   "level": "Internship",
-   "confidence": 1.0,
-   "url": "https://www.adzuna.in/details/5960552619?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-10",
-   "first_seen": "2026-11-19"
-  },
-  {
-   "id": "9b25eb0969da",
-   "title": "Content Developer (Entry Level)",
-   "company": "MasterTech Web Applications",
-   "location": "Thane, Maharashtra, India",
-   "cities": [
-    "Mumbai"
-   ],
-   "role": "Software Engineering",
-   "level": "Fresher",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5960294108?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-10",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "186ecc196326",
-   "title": "Internship",
-   "company": "Bisani Legal",
-   "location": "Padmanabhnagar, Bangalore, India",
-   "cities": [
-    "Bengaluru"
-   ],
-   "role": "Other",
-   "level": "Internship",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5960018885?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-10",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "e66727695510",
-   "title": "Media Relations & Communications Associate –Fresher",
-   "company": "Harmony United Psychiatric Care",
-   "location": "India, India",
-   "cities": [
-    "Other India"
-   ],
-   "role": "Content & Communications",
-   "level": "Fresher",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5959666439?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-10",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "2aa08514d152",
-   "title": "Graduate Trainee Engineer – Sales (Shroff)",
-   "company": "nVent",
-   "location": "India, India",
-   "cities": [
-    "Remote"
-   ],
-   "role": "Sales & Business Development",
-   "level": "Fresher",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5960531759?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-10",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "8d51e3f290f6",
-   "title": "Graduate Engineer Trainee – Warehouse",
-   "company": "nVent",
-   "location": "India, India",
-   "cities": [
-    "Remote"
-   ],
-   "role": "Operations & Supply Chain",
-   "level": "Fresher",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5960525895?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-10",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "9c6ba9646263",
-   "title": "Statutory Audit- CA Fresher,Associate",
-   "company": "Acme Services Private Limited",
-   "location": "Mini Sectt., Gurgaon, India",
-   "cities": [
-    "Gurugram"
-   ],
-   "role": "Finance & Accounting",
-   "level": "Fresher",
-   "confidence": 1.0,
-   "url": "https://www.adzuna.in/details/5959429292?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-10",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "8a484084915d",
-   "title": "Campus Ambassador",
-   "company": "Drishti Group",
-   "location": "Noida, Ghaziabad, India",
-   "cities": [
-    "Noida"
-   ],
-   "role": "Marketing",
-   "level": "Internship",
-   "confidence": 1.0,
-   "url": "https://www.adzuna.in/details/5959999454?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-10",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "373c2328070c",
-   "title": "Graduate Detailing Engineer - Hyderabad",
-   "company": "Ramboll",
-   "location": "India, India",
-   "cities": [
-    "Hyderabad"
-   ],
-   "role": "Core Engineering",
-   "level": "Fresher",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5960318993?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-10",
    "first_seen": "2026-11-18"
   },
   {
