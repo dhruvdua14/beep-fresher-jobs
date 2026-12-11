@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-11T23:31+05:30",
- "count": 453,
+ "updated_at": "2026-12-12T03:50+05:30",
+ "count": 435,
  "jobs": [
   {
    "id": "c3f7f898798c",
@@ -1605,6 +1605,22 @@
    "source": "adzuna",
    "posted_at": "2026-11-27",
    "first_seen": "2026-11-28"
+  },
+  {
+   "id": "ddf7dee3deb0",
+   "title": "Robotics Engineer Freshers",
+   "company": "Playto Labs",
+   "location": "Bangalore, Karnataka, India",
+   "cities": [
+    "Bengaluru"
+   ],
+   "role": "Core Engineering",
+   "level": "Fresher",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/5978757857?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-11-26",
+   "first_seen": "2026-12-12"
   },
   {
    "id": "44656fce36af",
@@ -6463,310 +6479,6 @@
    "url": "https://www.adzuna.in/details/5963470648?utm_medium=api&utm_source=fe7c6c25",
    "source": "adzuna",
    "posted_at": "2026-11-12",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "e596cc3d735a",
-   "title": "Media Relations & Communications Associate –Fresher",
-   "company": "Harmony United Psychiatric Care",
-   "location": "Hyderabad, Telangana, India",
-   "cities": [
-    "Hyderabad"
-   ],
-   "role": "Content & Communications",
-   "level": "Fresher",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5961895426?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-11",
-   "first_seen": "2026-12-11"
-  },
-  {
-   "id": "1b2a10649ba3",
-   "title": "Junior Recruiter",
-   "company": "OwnThriveProner Consultants",
-   "location": "India, India",
-   "cities": [
-    "Other India"
-   ],
-   "role": "HR & Recruiting",
-   "level": "Fresher",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5961611225?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-11",
-   "first_seen": "2026-11-26"
-  },
-  {
-   "id": "511c26c2dcc2",
-   "title": "Junior Engineer - Test Bench",
-   "company": "Flender",
-   "location": "Chennai, Tamil Nadu, India",
-   "cities": [
-    "Chennai"
-   ],
-   "role": "Core Engineering",
-   "level": "Fresher",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5961903028?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-11",
-   "first_seen": "2026-11-26"
-  },
-  {
-   "id": "cc1acdf7d54c",
-   "title": "Technical Author (multiple roles and seniority levels)",
-   "company": "Canonical",
-   "location": "Bangalore, Karnataka, India",
-   "cities": [
-    "Bengaluru"
-   ],
-   "role": "Content & Communications",
-   "level": "Fresher",
-   "confidence": 0.8,
-   "url": "https://www.adzuna.in/details/5961583671?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-11",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "id": "095abc55a168",
-   "title": "WordPress Interns",
-   "company": "EazyByts.com",
-   "location": "Meerut, Uttar Pradesh, India",
-   "cities": [
-    "Other India"
-   ],
-   "role": "Software Engineering",
-   "level": "Internship",
-   "confidence": 1.0,
-   "url": "https://www.adzuna.in/details/5961583707?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-11",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "id": "c19dffb6f879",
-   "title": "CA, Industrial Trainee",
-   "company": "WeWork India",
-   "location": "Bangalore, Karnataka, India",
-   "cities": [
-    "Bengaluru"
-   ],
-   "role": "Finance & Accounting",
-   "level": "Internship",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5961864622?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-11",
-   "first_seen": "2026-11-23"
-  },
-  {
-   "id": "2c5fa44c91c3",
-   "title": "Sales Intern",
-   "company": "Arivu Educational Consultants",
-   "location": "Agara, Bangalore, India",
-   "cities": [
-    "Bengaluru"
-   ],
-   "role": "Sales & Business Development",
-   "level": "Internship",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5960916171?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-11",
-   "first_seen": "2026-11-19"
-  },
-  {
-   "id": "51525d75d687",
-   "title": "BA / B.Com Freshers",
-   "company": "Artmac Soft LLC",
-   "location": "India, India",
-   "cities": [
-    "Hyderabad"
-   ],
-   "role": "Finance & Accounting",
-   "level": "Fresher",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5960623865?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-11",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "8a733143733a",
-   "title": "Recruiter- Night Shift (Fresher Opening)",
-   "company": "ascendion",
-   "location": "Vadodara, Gujarat, India",
-   "cities": [
-    "Other India"
-   ],
-   "role": "HR & Recruiting",
-   "level": "Fresher",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5960996956?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-11",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "756ac359ce7b",
-   "title": "PMO- Intern",
-   "company": "Kavi Software Technologies Private Limited",
-   "location": "Ekkaduthangal, Chennai, India",
-   "cities": [
-    "Chennai"
-   ],
-   "role": "Operations & Supply Chain",
-   "level": "Internship",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5960916530?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-11",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "2482c1980fc2",
-   "title": "Social Media Intern",
-   "company": "eazygrad",
-   "location": "New Delhi, Delhi, India",
-   "cities": [
-    "Delhi"
-   ],
-   "role": "Marketing",
-   "level": "Internship",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5960993645?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-11",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "7c9b7710a699",
-   "title": "Operations Executive Intern",
-   "company": "Genrobotic Innovations Private Limited",
-   "location": "Kerala, India, India",
-   "cities": [
-    "Other India"
-   ],
-   "role": "Operations & Supply Chain",
-   "level": "Internship",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5960993669?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-11",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "0d48b5b95108",
-   "title": "Graduate Engineer Trainee",
-   "company": "Pentair",
-   "location": "Goa, India, India",
-   "cities": [
-    "Other India"
-   ],
-   "role": "Core Engineering",
-   "level": "Fresher",
-   "confidence": 1.0,
-   "url": "https://www.adzuna.in/details/5961902249?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-11",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "f01ac2d46015",
-   "title": "Graduate Engineer Trainee",
-   "company": "Proserv",
-   "location": "Chennai, Tamil Nadu, India",
-   "cities": [
-    "Chennai"
-   ],
-   "role": "Core Engineering",
-   "level": "Fresher",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5961528561?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-11",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "112f9cd93ad4",
-   "title": "Trainee",
-   "company": "YES BANK",
-   "location": "Indore, Madhya Pradesh, India",
-   "cities": [
-    "Indore"
-   ],
-   "role": "Finance & Accounting",
-   "level": "Fresher",
-   "confidence": 0.8,
-   "url": "https://www.adzuna.in/details/5961583632?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-11",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "6b9ee248c36d",
-   "title": "Junior Mechanical Engineer",
-   "company": "Kuche7",
-   "location": "Bhiwandi, Thane, India",
-   "cities": [
-    "Mumbai"
-   ],
-   "role": "Core Engineering",
-   "level": "Fresher",
-   "confidence": 1.0,
-   "url": "https://www.adzuna.in/details/5960993678?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-11",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "41e14f79dbeb",
-   "title": "Trainee Associate – Litigation",
-   "company": "Bisani Legal",
-   "location": "Padmanabhnagar, Bangalore, India",
-   "cities": [
-    "Bengaluru"
-   ],
-   "role": "Other",
-   "level": "Fresher",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5961108708?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-11",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "18ffba6f8a9f",
-   "title": "Robotics Engineer Fresher",
-   "company": "Playto Labs",
-   "location": "Bangalore, Karnataka, India",
-   "cities": [
-    "Bengaluru"
-   ],
-   "role": "Core Engineering",
-   "level": "Fresher",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5960844842?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-11",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "b2800ba6cdbd",
-   "title": "Business Development Executive (Fresher)",
-   "company": "Empower HR Solutions",
-   "location": "Mumbai, Maharashtra, India",
-   "cities": [
-    "Mumbai"
-   ],
-   "role": "Sales & Business Development",
-   "level": "Fresher",
-   "confidence": 1.0,
-   "url": "https://www.adzuna.in/details/5960993644?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-11",
    "first_seen": "2026-11-18"
   },
   {

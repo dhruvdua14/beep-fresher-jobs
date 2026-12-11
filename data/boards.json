@@ -1,8 +1,8 @@
 {
  "answered": {
   "greenhouse:acko": 0,
-  "greenhouse:agoda": 312,
-  "greenhouse:airbnb": 174,
+  "greenhouse:agoda": 313,
+  "greenhouse:airbnb": 179,
   "greenhouse:airtribe": 0,
   "greenhouse:ajio": 0,
   "greenhouse:almabase": 0,
@@ -16,7 +16,7 @@
   "greenhouse:bharatpe": 0,
   "greenhouse:binance": 231,
   "greenhouse:blackbuck": 0,
-  "greenhouse:bluestone": 34,
+  "greenhouse:bluestone": 36,
   "greenhouse:boat": 0,
   "greenhouse:boat-lifestyle": 0,
   "greenhouse:browserstack": 0,
@@ -31,9 +31,9 @@
   "greenhouse:cleartax": 0,
   "greenhouse:cleartrip": 0,
   "greenhouse:clevertap": 0,
-  "greenhouse:cloudflare": 550,
+  "greenhouse:cloudflare": 551,
   "greenhouse:cohesity": 0,
-  "greenhouse:coinbase": 248,
+  "greenhouse:coinbase": 244,
   "greenhouse:coindcx": 0,
   "greenhouse:coinswitch": 0,
   "greenhouse:commvault": 62,
@@ -44,8 +44,8 @@
   "greenhouse:cuemath": 0,
   "greenhouse:curefit": 0,
   "greenhouse:darwinbox": 0,
-  "greenhouse:databricks": 809,
-  "greenhouse:datadog": 401,
+  "greenhouse:databricks": 802,
+  "greenhouse:datadog": 404,
   "greenhouse:dealshare": 0,
   "greenhouse:deel": 0,
   "greenhouse:deepintent": 29,
@@ -56,12 +56,12 @@
   "greenhouse:dodo-payments": 0,
   "greenhouse:dream11": 0,
   "greenhouse:droom": 0,
-  "greenhouse:dropbox": 94,
+  "greenhouse:dropbox": 93,
   "greenhouse:druva": 18,
   "greenhouse:dukaan": 0,
   "greenhouse:dunzo": 0,
   "greenhouse:eightfold": 0,
-  "greenhouse:elastic": 344,
+  "greenhouse:elastic": 342,
   "greenhouse:eloelo": 0,
   "greenhouse:even": 0,
   "greenhouse:exotel": 0,
@@ -74,7 +74,7 @@
   "greenhouse:freshworks": 0,
   "greenhouse:frontier": 0,
   "greenhouse:games24x7": 0,
-  "greenhouse:gitlab": 228,
+  "greenhouse:gitlab": 229,
   "greenhouse:glance": 24,
   "greenhouse:glean": 0,
   "greenhouse:gojek": 0,
@@ -136,7 +136,7 @@
   "greenhouse:moglix": 0,
   "greenhouse:mokobara": 0,
   "greenhouse:moneyview": 0,
-  "greenhouse:mongodb": 447,
+  "greenhouse:mongodb": 450,
   "greenhouse:mpl": 0,
   "greenhouse:mu-sigma": 0,
   "greenhouse:multiplier": 0,
@@ -170,7 +170,7 @@
   "greenhouse:pharmeasy": 0,
   "greenhouse:phonepe": 0,
   "greenhouse:physicswallah": 0,
-  "greenhouse:pinterest": 129,
+  "greenhouse:pinterest": 130,
   "greenhouse:plivo": 0,
   "greenhouse:plum": 0,
   "greenhouse:pocketfm": 0,
@@ -194,7 +194,7 @@
   "greenhouse:rooter": 0,
   "greenhouse:rubrik": 230,
   "greenhouse:sahaj": 0,
-  "greenhouse:samsara": 311,
+  "greenhouse:samsara": 314,
   "greenhouse:sarvam": 0,
   "greenhouse:sarvam-ai": 0,
   "greenhouse:scaler": 0,
@@ -222,7 +222,7 @@
   "greenhouse:squareyards": 0,
   "greenhouse:stashfin": 0,
   "greenhouse:stockgro": 0,
-  "greenhouse:stripe": 727,
+  "greenhouse:stripe": 731,
   "greenhouse:sugar": 0,
   "greenhouse:sumologic": 25,
   "greenhouse:superjoin": 0,
@@ -234,14 +234,14 @@
   "greenhouse:thoughtworks": 0,
   "greenhouse:tide": 88,
   "greenhouse:tigeranalytics": 0,
-  "greenhouse:toast": 271,
+  "greenhouse:toast": 269,
   "greenhouse:toplyne": 0,
   "greenhouse:toptal": 0,
   "greenhouse:transferwise": 0,
   "greenhouse:tricog": 0,
   "greenhouse:turing": 30,
   "greenhouse:turtlemint": 0,
-  "greenhouse:twilio": 110,
+  "greenhouse:twilio": 109,
   "greenhouse:udaan": 0,
   "greenhouse:ultrahuman": 0,
   "greenhouse:unacademy": 0,
@@ -271,7 +271,7 @@
   "greenhouse:zoho": 0,
   "greenhouse:zomato": 0,
   "greenhouse:zoomcar": 0,
-  "greenhouse:zscaler": 351,
+  "greenhouse:zscaler": 350,
   "greenhouse:zupee": 0,
   "lever:acko": 0,
   "lever:agoda": 0,
@@ -339,7 +339,7 @@
   "lever:even": 0,
   "lever:exotel": 0,
   "lever:fampay": 10,
-  "lever:fi": 4,
+  "lever:fi": 5,
   "lever:fimoney": 0,
   "lever:firstcry": 0,
   "lever:fractal": 0,
@@ -666,7 +666,7 @@
   "ashby:lendingkart": 0,
   "ashby:lenskart": 0,
   "ashby:licious": 0,
-  "ashby:linear": 31,
+  "ashby:linear": 30,
   "ashby:loop": 0,
   "ashby:loop-health": 0,
   "ashby:lummo": 0,
@@ -728,7 +728,7 @@
   "ashby:quantiphi": 0,
   "ashby:qure-ai": 0,
   "ashby:rage-coffee": 0,
-  "ashby:ramp": 183,
+  "ashby:ramp": 185,
   "ashby:rapido": 0,
   "ashby:razorpaysoftwareprivatelimited": 0,
   "ashby:rebel-foods": 0,
@@ -831,7 +831,7 @@
   "smartrecruiters:Experian": 44,
   "smartrecruiters:Abbott": 0,
   "smartrecruiters:Canva": 0,
-  "smartrecruiters:NielsenIQ": 77,
+  "smartrecruiters:NielsenIQ": 75,
   "smartrecruiters:PublicisGroupe": 0,
   "smartrecruiters:Sutherland": 55,
   "smartrecruiters:TaskUs": 0,
@@ -1003,6 +1003,10 @@
    3
   ],
   [
+   "adzuna:Playto Labs",
+   3
+  ],
+  [
    "adzuna:Metayb Metayb",
    3
   ],
@@ -1028,10 +1032,6 @@
   ],
   [
    "lever:Hevodata",
-   3
-  ],
-  [
-   "adzuna:Playto Labs",
    3
   ],
   [
@@ -1072,10 +1072,6 @@
   ],
   [
    "adzuna:atkinsrealis",
-   2
-  ],
-  [
-   "adzuna:Empower HR Solutions",
    2
   ],
   [
@@ -1163,10 +1159,6 @@
    2
   ],
   [
-   "adzuna:ascendion",
-   2
-  ],
-  [
    "adzuna:Appsierra Group",
    2
   ],
@@ -1176,10 +1168,6 @@
   ],
   [
    "adzuna:Techdefence Labs",
-   2
-  ],
-  [
-   "adzuna:Harmony United Psychiatric Care",
    2
   ],
   [
@@ -1344,6 +1332,10 @@
   ],
   [
    "adzuna:S&P Global",
+   1
+  ],
+  [
+   "adzuna:Empower HR Solutions",
    1
   ],
   [
@@ -1831,6 +1823,10 @@
    1
   ],
   [
+   "adzuna:ascendion",
+   1
+  ],
+  [
    "adzuna:Majestic Basmati Rice Pvt.Ltd",
    1
   ],
@@ -1924,6 +1920,10 @@
   ],
   [
    "adzuna:Kimirica Hunter International",
+   1
+  ],
+  [
+   "adzuna:Harmony United Psychiatric Care",
    1
   ],
   [
@@ -2084,66 +2084,6 @@
   ],
   [
    "adzuna:Suavis",
-   1
-  ],
-  [
-   "adzuna:OwnThriveProner Consultants",
-   1
-  ],
-  [
-   "adzuna:Flender",
-   1
-  ],
-  [
-   "adzuna:Canonical",
-   1
-  ],
-  [
-   "adzuna:EazyByts.com",
-   1
-  ],
-  [
-   "adzuna:WeWork India",
-   1
-  ],
-  [
-   "adzuna:Arivu Educational Consultants",
-   1
-  ],
-  [
-   "adzuna:Artmac Soft LLC",
-   1
-  ],
-  [
-   "adzuna:Kavi Software Technologies Private Limited",
-   1
-  ],
-  [
-   "adzuna:eazygrad",
-   1
-  ],
-  [
-   "adzuna:Genrobotic Innovations Private Limited",
-   1
-  ],
-  [
-   "adzuna:Pentair",
-   1
-  ],
-  [
-   "adzuna:Proserv",
-   1
-  ],
-  [
-   "adzuna:YES BANK",
-   1
-  ],
-  [
-   "adzuna:Kuche7",
-   1
-  ],
-  [
-   "adzuna:Bisani Legal",
    1
   ],
   [
