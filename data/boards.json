@@ -33,7 +33,7 @@
   "greenhouse:clevertap": 0,
   "greenhouse:cloudflare": 551,
   "greenhouse:cohesity": 0,
-  "greenhouse:coinbase": 243,
+  "greenhouse:coinbase": 245,
   "greenhouse:coindcx": 0,
   "greenhouse:coinswitch": 0,
   "greenhouse:commvault": 62,
@@ -222,7 +222,7 @@
   "greenhouse:squareyards": 0,
   "greenhouse:stashfin": 0,
   "greenhouse:stockgro": 0,
-  "greenhouse:stripe": 734,
+  "greenhouse:stripe": 732,
   "greenhouse:sugar": 0,
   "greenhouse:sumologic": 25,
   "greenhouse:superjoin": 0,
@@ -931,10 +931,6 @@
    11
   ],
   [
-   "adzuna:Sid's Farm",
-   7
-  ],
-  [
    "adzuna:Medico Hub",
    6
   ],
@@ -951,12 +947,12 @@
    5
   ],
   [
-   "adzuna:CloudThat",
+   "smartrecruiters:SWIGGY",
    5
   ],
   [
-   "smartrecruiters:SWIGGY",
-   5
+   "adzuna:Sid's Farm",
+   4
   ],
   [
    "adzuna:Piramal Pharma",
@@ -964,14 +960,6 @@
   ],
   [
    "smartrecruiters:NielsenIQ",
-   4
-  ],
-  [
-   "adzuna:Metayb Metayb",
-   4
-  ],
-  [
-   "adzuna:Team Pumpkin",
    4
   ],
   [
@@ -999,10 +987,6 @@
    3
   ],
   [
-   "adzuna:Happiest Resume",
-   3
-  ],
-  [
    "adzuna:Mantras2Success",
    3
   ],
@@ -1027,15 +1011,7 @@
    3
   ],
   [
-   "adzuna:Amura",
-   3
-  ],
-  [
    "lever:Hevodata",
-   3
-  ],
-  [
-   "adzuna:SmartDocs",
    3
   ],
   [
@@ -1084,6 +1060,14 @@
   ],
   [
    "adzuna:ideal career zone",
+   2
+  ],
+  [
+   "adzuna:Happiest Resume",
+   2
+  ],
+  [
+   "adzuna:Metayb Metayb",
    2
   ],
   [
@@ -1143,15 +1127,15 @@
    2
   ],
   [
-   "adzuna:Enveu",
-   2
-  ],
-  [
    "adzuna:PricewaterhouseCoopers",
    2
   ],
   [
    "adzuna:Apollo Group",
+   2
+  ],
+  [
+   "adzuna:Amura",
    2
   ],
   [
@@ -1171,35 +1155,7 @@
    2
   ],
   [
-   "adzuna:Burns & McDonnell",
-   2
-  ],
-  [
-   "adzuna:Techdefence Labs",
-   2
-  ],
-  [
-   "adzuna:Turno",
-   2
-  ],
-  [
-   "adzuna:Identixweb Limited",
-   2
-  ],
-  [
-   "adzuna:Ecosmob Technologies",
-   2
-  ],
-  [
-   "adzuna:TekMindz",
-   2
-  ],
-  [
-   "adzuna:Vecmocon",
-   2
-  ],
-  [
-   "adzuna:Ansi ByteCode LLP",
+   "adzuna:Team Pumpkin",
    2
   ],
   [
@@ -1531,6 +1487,10 @@
    1
   ],
   [
+   "adzuna:CloudThat",
+   1
+  ],
+  [
    "adzuna:Vizmo",
    1
   ],
@@ -1587,6 +1547,10 @@
    1
   ],
   [
+   "adzuna:Harmony United Psychiatric Care",
+   1
+  ],
+  [
    "adzuna:Feathersoft",
    1
   ],
@@ -1632,6 +1596,10 @@
   ],
   [
    "adzuna:LogiNext",
+   1
+  ],
+  [
+   "adzuna:Enveu",
    1
   ],
   [
@@ -1923,183 +1891,19 @@
    1
   ],
   [
+   "adzuna:Burns & McDonnell",
+   1
+  ],
+  [
    "adzuna:HostSpacio Digital Solutions",
    1
   ],
   [
-   "adzuna:AlignMinds",
-   1
-  ],
-  [
-   "adzuna:CLIRNET",
-   1
-  ],
-  [
-   "adzuna:Kimirica Hunter International",
-   1
-  ],
-  [
-   "adzuna:Harmony United Psychiatric Care",
-   1
-  ],
-  [
-   "adzuna:Beyond Key",
-   1
-  ],
-  [
-   "adzuna:TIRUPATI",
-   1
-  ],
-  [
-   "adzuna:P&G",
-   1
-  ],
-  [
-   "adzuna:Brik Oven",
-   1
-  ],
-  [
-   "adzuna:12thWonder",
-   1
-  ],
-  [
-   "adzuna:Hudle",
-   1
-  ],
-  [
-   "adzuna:Bright Future India",
-   1
-  ],
-  [
-   "adzuna:the Program",
-   1
-  ],
-  [
-   "adzuna:American Chase",
-   1
-  ],
-  [
-   "adzuna:SolarSquare",
-   1
-  ],
-  [
-   "adzuna:KaptureCX",
-   1
-  ],
-  [
-   "adzuna:Kylas",
-   1
-  ],
-  [
-   "adzuna:Remidio",
-   1
-  ],
-  [
-   "adzuna:Smytten",
-   1
-  ],
-  [
-   "adzuna:AdLift",
-   1
-  ],
-  [
-   "adzuna:Coronis Ajuba",
-   1
-  ],
-  [
-   "adzuna:Dezy Dezy",
-   1
-  ],
-  [
-   "adzuna:Skylark Drones",
-   1
-  ],
-  [
-   "adzuna:ISDM",
-   1
-  ],
-  [
-   "adzuna:Adda247",
-   1
-  ],
-  [
-   "adzuna:PolicyBoss.com",
-   1
-  ],
-  [
-   "adzuna:Delhi",
-   1
-  ],
-  [
-   "adzuna:Broadway",
-   1
-  ],
-  [
-   "adzuna:AI CERTs®",
-   1
-  ],
-  [
-   "adzuna:Talakunchi Networks",
-   1
-  ],
-  [
-   "adzuna:Hancod Digital",
-   1
-  ],
-  [
-   "adzuna:SAVA Healthcare",
-   1
-  ],
-  [
-   "adzuna:Atlanta",
-   1
-  ],
-  [
-   "adzuna:Ingersoll Rand",
-   1
-  ],
-  [
-   "adzuna:HealthAsyst",
-   1
-  ],
-  [
-   "adzuna:BrandStory Digital",
-   1
-  ],
-  [
-   "adzuna:Tradelab",
-   1
-  ],
-  [
-   "adzuna:Dhyey Consulting Services",
-   1
-  ],
-  [
-   "adzuna:Rewardsentives, Payouts, Perks, Loyalty & Engagement",
-   1
-  ],
-  [
-   "adzuna:ANGLER Jobs",
-   1
-  ],
-  [
-   "adzuna:Nutrabay",
-   1
-  ],
-  [
-   "adzuna:Cygni",
+   "adzuna:Techdefence Labs",
    1
   ],
   [
    "adzuna:Roquette",
-   1
-  ],
-  [
-   "adzuna:Accelerate Transformation",
-   1
-  ],
-  [
-   "adzuna:Suavis",
    1
   ],
   [
