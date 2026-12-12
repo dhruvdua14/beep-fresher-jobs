@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T03:50+05:30",
+ "updated_at": "2026-12-12T22:19+05:30",
  "model": "gemini-3.1-flash-lite",
  "price": {
   "input_per_m": 0.25,
@@ -8,36 +8,37 @@
  },
  "latest": {
   "date": "2026-12-12",
-  "time": "03:50",
-  "fetched": 10105,
-  "india": 2872,
-  "fresher_rules": 943,
+  "time": "22:19",
+  "fetched": 10139,
+  "india": 2898,
+  "fresher_rules": 955,
   "exact_dupes": 157,
   "fuzzy_dupes": 31,
-  "rejected_by_llm": 320,
-  "published": 435,
-  "newly_tagged": 1,
-  "from_cache": 754,
+  "rejected_by_llm": 325,
+  "published": 442,
+  "newly_tagged": 11,
+  "from_cache": 756,
   "llm_calls": 1,
-  "input_tokens": 1043,
-  "output_tokens": 59,
-  "cost_usd": 0.000349,
+  "input_tokens": 2320,
+  "output_tokens": 556,
+  "cost_usd": 0.001414,
   "model": "gemini-3.1-flash-lite",
   "boards": 82,
   "by_source": {
-   "greenhouse": 7074,
-   "lever": 732,
+   "greenhouse": 7081,
+   "lever": 733,
    "ashby": 665,
-   "smartrecruiters": 859
+   "smartrecruiters": 859,
+   "adzuna": 50
   }
  },
  "cost": {
-  "posts_tagged_all_time": 4047,
-  "input_tokens": 684076,
-  "output_tokens": 175644,
-  "usd_all_time": 0.434487,
+  "posts_tagged_all_time": 4058,
+  "input_tokens": 686396,
+  "output_tokens": 176200,
+  "usd_all_time": 0.435901,
   "usd_per_1000": 0.1074,
-  "tokens_per_post": 212
+  "tokens_per_post": 213
  },
  "by_role": [
   [
@@ -50,19 +51,19 @@
   ],
   [
    "Software Engineering",
-   48
+   49
+  ],
+  [
+   "HR & Recruiting",
+   47
   ],
   [
    "Other",
    47
   ],
   [
-   "HR & Recruiting",
-   46
-  ],
-  [
    "Finance & Accounting",
-   36
+   39
   ],
   [
    "Operations & Supply Chain",
@@ -70,7 +71,7 @@
   ],
   [
    "Marketing",
-   31
+   32
   ],
   [
    "Customer Success & Support",
@@ -78,7 +79,7 @@
   ],
   [
    "Consulting & Strategy",
-   17
+   18
   ],
   [
    "Data & Analytics",
@@ -104,7 +105,7 @@
  "by_city": [
   [
    "Other India",
-   119
+   121
   ],
   [
    "Bengaluru",
@@ -112,35 +113,35 @@
   ],
   [
    "Mumbai",
-   37
+   38
+  ],
+  [
+   "Hyderabad",
+   32
   ],
   [
    "Pune",
    32
   ],
   [
-   "Hyderabad",
-   30
-  ],
-  [
    "Noida",
-   25
+   26
   ],
   [
    "Chennai",
-   22
+   23
   ],
   [
    "Ahmedabad",
    21
   ],
   [
-   "Remote",
+   "Delhi",
    15
   ],
   [
-   "Delhi",
-   14
+   "Remote",
+   15
   ],
   [
    "Jaipur",
@@ -178,7 +179,7 @@
  "by_level": [
   [
    "Fresher",
-   210
+   217
   ],
   [
    "Internship",
@@ -235,6 +236,10 @@
    4
   ],
   [
+   "Metayb Metayb",
+   4
+  ],
+  [
    "Team Pumpkin",
    4
   ],
@@ -245,16 +250,12 @@
   [
    "Bank of America",
    3
-  ],
-  [
-   "Groww",
-   3
   ]
  ],
  "by_source": [
   [
    "adzuna",
-   381
+   388
   ],
   [
    "smartrecruiters",
@@ -274,32 +275,6 @@
   ]
  ],
  "history": [
-  {
-   "date": "2026-11-26",
-   "time": "16:15",
-   "fetched": 10259,
-   "india": 2913,
-   "fresher_rules": 871,
-   "exact_dupes": 109,
-   "fuzzy_dupes": 23,
-   "rejected_by_llm": 323,
-   "published": 416,
-   "newly_tagged": 44,
-   "from_cache": 695,
-   "llm_calls": 2,
-   "input_tokens": 7881,
-   "output_tokens": 2258,
-   "cost_usd": 0.005357,
-   "model": "gemini-3.1-flash-lite",
-   "boards": 80,
-   "by_source": {
-    "greenhouse": 7283,
-    "lever": 745,
-    "ashby": 617,
-    "smartrecruiters": 965,
-    "adzuna": 50
-   }
-  },
   {
    "date": "2026-11-26",
    "time": "21:12",
@@ -1038,6 +1013,32 @@
     "lever": 732,
     "ashby": 665,
     "smartrecruiters": 859
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "time": "22:19",
+   "fetched": 10139,
+   "india": 2898,
+   "fresher_rules": 955,
+   "exact_dupes": 157,
+   "fuzzy_dupes": 31,
+   "rejected_by_llm": 325,
+   "published": 442,
+   "newly_tagged": 11,
+   "from_cache": 756,
+   "llm_calls": 1,
+   "input_tokens": 2320,
+   "output_tokens": 556,
+   "cost_usd": 0.001414,
+   "model": "gemini-3.1-flash-lite",
+   "boards": 82,
+   "by_source": {
+    "greenhouse": 7081,
+    "lever": 733,
+    "ashby": 665,
+    "smartrecruiters": 859,
+    "adzuna": 50
    }
   }
  ],
