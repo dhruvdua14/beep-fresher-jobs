@@ -1,7 +1,7 @@
 {
  "answered": {
   "greenhouse:acko": 0,
-  "greenhouse:agoda": 312,
+  "greenhouse:agoda": 309,
   "greenhouse:airbnb": 179,
   "greenhouse:airtribe": 0,
   "greenhouse:ajio": 0,
@@ -14,7 +14,7 @@
   "greenhouse:bewakoof": 0,
   "greenhouse:bhanzu": 0,
   "greenhouse:bharatpe": 0,
-  "greenhouse:binance": 229,
+  "greenhouse:binance": 228,
   "greenhouse:blackbuck": 0,
   "greenhouse:bluestone": 36,
   "greenhouse:boat": 0,
@@ -56,7 +56,7 @@
   "greenhouse:dodo-payments": 0,
   "greenhouse:dream11": 0,
   "greenhouse:droom": 0,
-  "greenhouse:dropbox": 91,
+  "greenhouse:dropbox": 89,
   "greenhouse:druva": 18,
   "greenhouse:dukaan": 0,
   "greenhouse:dunzo": 0,
@@ -192,7 +192,7 @@
   "greenhouse:rivigo": 0,
   "greenhouse:rocketlane": 0,
   "greenhouse:rooter": 0,
-  "greenhouse:rubrik": 230,
+  "greenhouse:rubrik": 229,
   "greenhouse:sahaj": 0,
   "greenhouse:samsara": 315,
   "greenhouse:sarvam": 0,
@@ -222,7 +222,7 @@
   "greenhouse:squareyards": 0,
   "greenhouse:stashfin": 0,
   "greenhouse:stockgro": 0,
-  "greenhouse:stripe": 731,
+  "greenhouse:stripe": 730,
   "greenhouse:sugar": 0,
   "greenhouse:sumologic": 25,
   "greenhouse:superjoin": 0,
@@ -271,7 +271,7 @@
   "greenhouse:zoho": 0,
   "greenhouse:zomato": 0,
   "greenhouse:zoomcar": 0,
-  "greenhouse:zscaler": 348,
+  "greenhouse:zscaler": 347,
   "greenhouse:zupee": 0,
   "lever:acko": 0,
   "lever:agoda": 0,
@@ -436,7 +436,7 @@
   "lever:ozonetel": 0,
   "lever:palantir": 309,
   "lever:parkplus": 0,
-  "lever:paytm": 190,
+  "lever:paytm": 191,
   "lever:pazcare": 0,
   "lever:pepperfry": 0,
   "lever:perfios": 0,
@@ -831,7 +831,7 @@
   "smartrecruiters:Experian": 44,
   "smartrecruiters:Abbott": 0,
   "smartrecruiters:Canva": 0,
-  "smartrecruiters:NielsenIQ": 72,
+  "smartrecruiters:NielsenIQ": 71,
   "smartrecruiters:PublicisGroupe": 0,
   "smartrecruiters:Sutherland": 55,
   "smartrecruiters:TaskUs": 0,
@@ -924,7 +924,7 @@
  "listed_per_company": [
   [
    "adzuna:2coms",
-   13
+   12
   ],
   [
    "lever:Paytm",
@@ -951,19 +951,15 @@
    5
   ],
   [
-   "adzuna:Sid's Farm",
-   4
-  ],
-  [
-   "adzuna:Piramal Pharma",
-   4
-  ],
-  [
    "adzuna:Mellow Vault",
    3
   ],
   [
    "adzuna:Training Basket",
+   3
+  ],
+  [
+   "adzuna:Sid's Farm",
    3
   ],
   [
@@ -979,7 +975,7 @@
    3
   ],
   [
-   "adzuna:Marriott Hotels Resorts",
+   "adzuna:Piramal Pharma",
    3
   ],
   [
@@ -1015,10 +1011,6 @@
    3
   ],
   [
-   "adzuna:ViralChilly",
-   3
-  ],
-  [
    "adzuna:MUFG Pension & Market Services",
    3
   ],
@@ -1043,10 +1035,6 @@
    2
   ],
   [
-   "adzuna:Techdefence Labs",
-   2
-  ],
-  [
    "adzuna:Tyroo",
    2
   ],
@@ -1064,6 +1052,10 @@
   ],
   [
    "adzuna:Pon Pure Chemicals",
+   2
+  ],
+  [
+   "adzuna:Marriott Hotels Resorts",
    2
   ],
   [
@@ -1107,10 +1099,6 @@
    2
   ],
   [
-   "adzuna:EducoHire",
-   2
-  ],
-  [
    "greenhouse:Rubrik Job Board",
    2
   ],
@@ -1120,6 +1108,10 @@
   ],
   [
    "adzuna:HireRight",
+   2
+  ],
+  [
+   "adzuna:ViralChilly",
    2
   ],
   [
@@ -1171,10 +1163,6 @@
    2
   ],
   [
-   "adzuna:Team Pumpkin",
-   2
-  ],
-  [
    "greenhouse:MongoDB",
    2
   ],
@@ -1196,6 +1184,10 @@
   ],
   [
    "adzuna:IQVIA",
+   1
+  ],
+  [
+   "adzuna:Techdefence Labs",
    1
   ],
   [
@@ -1475,6 +1467,10 @@
    1
   ],
   [
+   "adzuna:EducoHire",
+   1
+  ],
+  [
    "adzuna:SitusAMC",
    1
   ],
@@ -1691,6 +1687,10 @@
    1
   ],
   [
+   "adzuna:Genpact",
+   1
+  ],
+  [
    "adzuna:Group Bayport",
    1
   ],
@@ -1891,6 +1891,10 @@
    1
   ],
   [
+   "adzuna:Marriott",
+   1
+  ],
+  [
    "adzuna:CSTEP",
    1
   ],
@@ -1908,58 +1912,6 @@
   ],
   [
    "adzuna:66degrees",
-   1
-  ],
-  [
-   "adzuna:DNEG",
-   1
-  ],
-  [
-   "adzuna:MyTravaly Worldwide Travel Technology Pvt Ltd",
-   1
-  ],
-  [
-   "adzuna:Procter & Gamble",
-   1
-  ],
-  [
-   "adzuna:BP",
-   1
-  ],
-  [
-   "adzuna:ADP Private Limited",
-   1
-  ],
-  [
-   "adzuna:QAD, Inc.",
-   1
-  ],
-  [
-   "adzuna:Diensten Tech Limited",
-   1
-  ],
-  [
-   "adzuna:Genpact",
-   1
-  ],
-  [
-   "adzuna:Venwiz",
-   1
-  ],
-  [
-   "adzuna:Springreen",
-   1
-  ],
-  [
-   "adzuna:Burns & McDonnell",
-   1
-  ],
-  [
-   "adzuna:HostSpacio Digital Solutions",
-   1
-  ],
-  [
-   "adzuna:Roquette",
    1
   ],
   [
