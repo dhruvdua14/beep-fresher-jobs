@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T22:44+05:30",
+ "updated_at": "2026-12-15T04:46+05:30",
  "model": "gemini-3.1-flash-lite",
  "price": {
   "input_per_m": 0.25,
@@ -7,43 +7,42 @@
   "usd_to_inr": 84.0
  },
  "latest": {
-  "date": "2026-12-14",
-  "time": "22:44",
-  "fetched": 10042,
-  "india": 2831,
-  "fresher_rules": 896,
-  "exact_dupes": 154,
-  "fuzzy_dupes": 39,
-  "rejected_by_llm": 321,
-  "published": 382,
-  "newly_tagged": 33,
-  "from_cache": 670,
-  "llm_calls": 1,
-  "input_tokens": 5836,
-  "output_tokens": 1703,
-  "cost_usd": 0.004013,
-  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-15",
+  "time": "04:46",
+  "fetched": 9993,
+  "india": 2799,
+  "fresher_rules": 875,
+  "exact_dupes": 148,
+  "fuzzy_dupes": 38,
+  "rejected_by_llm": 320,
+  "published": 369,
+  "newly_tagged": 0,
+  "from_cache": 689,
+  "llm_calls": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "cost_usd": 0.0,
+  "model": null,
   "boards": 82,
   "by_source": {
-   "greenhouse": 7046,
-   "lever": 737,
-   "ashby": 662,
-   "smartrecruiters": 867,
-   "adzuna": 50
+   "greenhouse": 7026,
+   "lever": 738,
+   "ashby": 663,
+   "smartrecruiters": 866
   }
  },
  "cost": {
-  "posts_tagged_all_time": 3663,
-  "input_tokens": 655654,
-  "output_tokens": 160260,
-  "usd_all_time": 0.404305,
-  "usd_per_1000": 0.1104,
+  "posts_tagged_all_time": 3377,
+  "input_tokens": 606989,
+  "output_tokens": 146492,
+  "usd_all_time": 0.371487,
+  "usd_per_1000": 0.11,
   "tokens_per_post": 223
  },
  "by_role": [
   [
    "Sales & Business Development",
-   50
+   49
   ],
   [
    "Other",
@@ -55,23 +54,23 @@
   ],
   [
    "Software Engineering",
-   41
+   40
   ],
   [
    "HR & Recruiting",
-   39
+   38
   ],
   [
    "Finance & Accounting",
-   34
+   32
   ],
   [
    "Operations & Supply Chain",
-   28
+   26
   ],
   [
    "Marketing",
-   25
+   23
   ],
   [
    "Customer Success & Support",
@@ -83,19 +82,19 @@
   ],
   [
    "Data & Analytics",
-   13
+   12
   ],
   [
    "Design",
-   10
+   9
   ],
   [
    "Content & Communications",
-   10
+   9
   ],
   [
    "Product",
-   7
+   6
   ],
   [
    "AI / ML",
@@ -105,11 +104,11 @@
  "by_city": [
   [
    "Other India",
-   114
+   112
   ],
   [
    "Bengaluru",
-   73
+   72
   ],
   [
    "Mumbai",
@@ -117,19 +116,19 @@
   ],
   [
    "Hyderabad",
-   26
+   24
   ],
   [
    "Pune",
-   26
+   23
   ],
   [
    "Noida",
-   22
+   20
   ],
   [
    "Chennai",
-   19
+   18
   ],
   [
    "Ahmedabad",
@@ -145,7 +144,7 @@
   ],
   [
    "Gurugram",
-   12
+   11
   ],
   [
    "Jaipur",
@@ -164,26 +163,26 @@
    3
   ],
   [
-   "Thiruvananthapuram",
-   3
-  ],
-  [
    "Kochi",
    3
   ],
   [
    "Chandigarh",
    2
+  ],
+  [
+   "Thiruvananthapuram",
+   2
   ]
  ],
  "by_level": [
   [
    "Fresher",
-   182
+   180
   ],
   [
    "Internship",
-   181
+   170
   ],
   [
    "Early career",
@@ -212,15 +211,15 @@
    6
   ],
   [
-   "HSBC",
-   5
-  ],
-  [
    "SWIGGY",
    5
   ],
   [
    "Mellow Vault",
+   3
+  ],
+  [
+   "HSBC",
    3
   ],
   [
@@ -255,7 +254,7 @@
  "by_source": [
   [
    "adzuna",
-   329
+   316
   ],
   [
    "smartrecruiters",
@@ -275,31 +274,6 @@
   ]
  ],
  "history": [
-  {
-   "date": "2026-11-28",
-   "time": "19:58",
-   "fetched": 10318,
-   "india": 2954,
-   "fresher_rules": 898,
-   "exact_dupes": 111,
-   "fuzzy_dupes": 25,
-   "rejected_by_llm": 330,
-   "published": 432,
-   "newly_tagged": 0,
-   "from_cache": 762,
-   "llm_calls": 0,
-   "input_tokens": 0,
-   "output_tokens": 0,
-   "cost_usd": 0.0,
-   "model": null,
-   "boards": 81,
-   "by_source": {
-    "greenhouse": 7288,
-    "lever": 764,
-    "ashby": 627,
-    "smartrecruiters": 957
-   }
-  },
   {
    "date": "2026-11-29",
    "time": "15:43",
@@ -1039,6 +1013,31 @@
     "ashby": 662,
     "smartrecruiters": 867,
     "adzuna": 50
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "time": "04:46",
+   "fetched": 9993,
+   "india": 2799,
+   "fresher_rules": 875,
+   "exact_dupes": 148,
+   "fuzzy_dupes": 38,
+   "rejected_by_llm": 320,
+   "published": 369,
+   "newly_tagged": 0,
+   "from_cache": 689,
+   "llm_calls": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cost_usd": 0.0,
+   "model": null,
+   "boards": 82,
+   "by_source": {
+    "greenhouse": 7026,
+    "lever": 738,
+    "ashby": 663,
+    "smartrecruiters": 866
    }
   }
  ],
