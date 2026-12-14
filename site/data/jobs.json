@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-14T01:47+05:30",
- "count": 371,
+ "updated_at": "2026-12-14T22:44+05:30",
+ "count": 382,
  "jobs": [
   {
    "id": "a57e2b689584",
@@ -17,6 +17,38 @@
    "source": "adzuna",
    "posted_at": "2026-12-13",
    "first_seen": "2026-12-13"
+  },
+  {
+   "id": "4f371c0f1f89",
+   "title": "Sales || Fresher || Experienced",
+   "company": "propkarmaa",
+   "location": "Delhi, India, India",
+   "cities": [
+    "Noida"
+   ],
+   "role": "Sales & Business Development",
+   "level": "Fresher",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/6002066050?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-13",
+   "first_seen": "2026-11-18"
+  },
+  {
+   "id": "11bb1525b52a",
+   "title": "Mapping Analyst | Freshers",
+   "company": "SimForge",
+   "location": "Panaji, North Goa, India",
+   "cities": [
+    "Other India"
+   ],
+   "role": "Data & Analytics",
+   "level": "Fresher",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/6000596464?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-12",
+   "first_seen": "2026-12-14"
   },
   {
    "id": "6b537e97f01f",
@@ -113,6 +145,22 @@
    "source": "adzuna",
    "posted_at": "2026-12-11",
    "first_seen": "2026-11-25"
+  },
+  {
+   "id": "168205c3e498",
+   "title": "Junior Test Engineer",
+   "company": "Acesoft Labs India Pvt",
+   "location": "India, India",
+   "cities": [
+    "Other India"
+   ],
+   "role": "Software Engineering",
+   "level": "Early career",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/5996418673?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-10",
+   "first_seen": "2026-12-14"
   },
   {
    "id": "79155e85c11c",
@@ -596,6 +644,22 @@
    "first_seen": "2026-12-07"
   },
   {
+   "id": "e1df38e52e2d",
+   "title": "Junior Engineer",
+   "company": "Atul Auto",
+   "location": "India, India",
+   "cities": [
+    "Other India"
+   ],
+   "role": "Core Engineering",
+   "level": "Early career",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/5992554399?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-06",
+   "first_seen": "2026-12-14"
+  },
+  {
    "id": "88110119dd6f",
    "title": "Sales Trainee",
    "company": "Sid's Farm",
@@ -674,6 +738,22 @@
    "source": "adzuna",
    "posted_at": "2026-12-06",
    "first_seen": "2026-12-07"
+  },
+  {
+   "id": "e093ebb19f90",
+   "title": "Junior Video Editor",
+   "company": "communicateindia",
+   "location": "Mumbai, Maharashtra, India",
+   "cities": [
+    "Mumbai"
+   ],
+   "role": "Content & Communications",
+   "level": "Early career",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/5990448235?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-05",
+   "first_seen": "2026-12-14"
   },
   {
    "id": "ded88fceed66",
@@ -1206,6 +1286,22 @@
    "first_seen": "2026-11-18"
   },
   {
+   "id": "ebc6be03cf4c",
+   "title": "Process Associate",
+   "company": "Artech Infosystems Private Limited",
+   "location": "Noida, Ghaziabad, India",
+   "cities": [
+    "Noida"
+   ],
+   "role": "Customer Success & Support",
+   "level": "Fresher",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/5983879637?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-01",
+   "first_seen": "2026-12-14"
+  },
+  {
    "id": "e953301c7e7f",
    "title": "Panel Helpdesk Trainee (Voice)",
    "company": "Sago",
@@ -1509,6 +1605,22 @@
    "source": "adzuna",
    "posted_at": "2026-11-30",
    "first_seen": "2026-12-02"
+  },
+  {
+   "id": "8d2ad03dccbe",
+   "title": "Junior Software Developer",
+   "company": "SIHAMCO",
+   "location": "India, India",
+   "cities": [
+    "Other India"
+   ],
+   "role": "Software Engineering",
+   "level": "Early career",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/5982684303?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-11-29",
+   "first_seen": "2026-12-14"
   },
   {
    "id": "d63c9c0fa5f1",
@@ -3024,6 +3136,25 @@
    "first_seen": "2026-11-23"
   },
   {
+   "id": "fc6a7bfdbedf",
+   "title": "Junior Technical Applications Engineer",
+   "company": "Innovative Engineering Products Private Limited",
+   "location": "Vadodara, Gujarat, India",
+   "cities": [
+    "Other India",
+    "Mumbai",
+    "Indore",
+    "Ahmedabad"
+   ],
+   "role": "Core Engineering",
+   "level": "Early career",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/5975007118?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-11-22",
+   "first_seen": "2026-12-14"
+  },
+  {
    "id": "0314bee65cb1",
    "title": "Junior Accountant",
    "company": "Training Basket",
@@ -3441,6 +3572,22 @@
    "first_seen": "2026-11-18"
   },
   {
+   "id": "b832fc5021a2",
+   "title": "Junior Accountant Executive",
+   "company": "Wildship Enterprises Private Limited",
+   "location": "Mumbai, Maharashtra, India",
+   "cities": [
+    "Mumbai"
+   ],
+   "role": "Finance & Accounting",
+   "level": "Early career",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/5972375247?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-11-20",
+   "first_seen": "2026-12-14"
+  },
+  {
    "id": "fd423d26473b",
    "title": "Product Intern",
    "company": "Securitize",
@@ -3791,6 +3938,40 @@
    "source": "adzuna",
    "posted_at": "2026-11-20",
    "first_seen": "2026-11-18"
+  },
+  {
+   "id": "6325d3f912ec",
+   "title": "Junior Sales Executive",
+   "company": "Weekday AI",
+   "location": "India, India",
+   "cities": [
+    "Other India"
+   ],
+   "role": "Sales & Business Development",
+   "level": "Fresher",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/5971724981?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-11-19",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "id": "16e3002821de",
+   "title": "Executive - CA Freshers - Direct Tax - Pune",
+   "company": "Nexdigm",
+   "location": "India, India",
+   "cities": [
+    "Mumbai",
+    "Pune",
+    "Gurugram"
+   ],
+   "role": "Finance & Accounting",
+   "level": "Fresher",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/5971589552?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-11-19",
+   "first_seen": "2026-12-14"
   },
   {
    "id": "ed7f35e394a0",
