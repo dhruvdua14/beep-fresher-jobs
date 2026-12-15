@@ -1,7 +1,23 @@
 {
- "updated_at": "2026-12-15T04:46+05:30",
- "count": 369,
+ "updated_at": "2026-12-16T03:03+05:30",
+ "count": 360,
  "jobs": [
+  {
+   "id": "608081c86405",
+   "title": "We Are Hiring For Accountant Executive",
+   "company": "Global Job Placement",
+   "location": "Morbi, Rajkot, India",
+   "cities": [
+    "Other India"
+   ],
+   "role": "Finance & Accounting",
+   "level": "Fresher",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/6003901358?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-14",
+   "first_seen": "2026-12-16"
+  },
   {
    "id": "a57e2b689584",
    "title": "Product Intern",
@@ -2472,22 +2488,6 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "12866b084aba",
-   "title": "Content - Intern",
-   "company": "Groww",
-   "location": "Bengaluru, India",
-   "cities": [
-    "Bengaluru"
-   ],
-   "role": "Content & Communications",
-   "level": "Internship",
-   "confidence": 1.0,
-   "url": "https://job-boards.eu.greenhouse.io/groww/jobs/5049076101",
-   "source": "greenhouse",
-   "posted_at": "2026-11-26",
-   "first_seen": "2026-11-26"
-  },
-  {
    "id": "b2b9f13a7048",
    "title": "Software Engineer (UI) - Winter Intern",
    "company": "Rubrik Job Board",
@@ -2531,6 +2531,22 @@
    "level": "Internship",
    "confidence": 0.9,
    "url": "https://www.adzuna.in/details/5979864883?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-11-26",
+   "first_seen": "2026-11-18"
+  },
+  {
+   "id": "13b6664232fa",
+   "title": "Sewing Trainee",
+   "company": "Prithvi Inner Wears",
+   "location": "India, India",
+   "cities": [
+    "Other India"
+   ],
+   "role": "Operations & Supply Chain",
+   "level": "Fresher",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/5979850766?utm_medium=api&utm_source=fe7c6c25",
    "source": "adzuna",
    "posted_at": "2026-11-26",
    "first_seen": "2026-11-18"
@@ -5223,183 +5239,6 @@
    "first_seen": "2026-11-18"
   },
   {
-   "id": "782c11325532",
-   "title": "Junior Executive",
-   "company": "Brink’s Inc",
-   "location": "Mumbai, Maharashtra, India",
-   "cities": [
-    "Mumbai"
-   ],
-   "role": "Operations & Supply Chain",
-   "level": "Fresher",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5966815645?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-15",
-   "first_seen": "2026-11-26"
-  },
-  {
-   "id": "3ca3a29eedec",
-   "title": "Junior Business Development Executive",
-   "company": "SocialTAG",
-   "location": "Bangalore, Karnataka, India",
-   "cities": [
-    "Bengaluru",
-    "Delhi"
-   ],
-   "role": "Sales & Business Development",
-   "level": "Fresher",
-   "confidence": 1.0,
-   "url": "https://www.adzuna.in/details/5966815796?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-15",
-   "first_seen": "2026-11-26"
-  },
-  {
-   "id": "b6bbae9a832e",
-   "title": "Junior Accountant",
-   "company": "Happiest Resume",
-   "location": "Vadodara, Gujarat, India",
-   "cities": [
-    "Other India"
-   ],
-   "role": "Finance & Accounting",
-   "level": "Early career",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5966188999?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-15",
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "39ddd03994b6",
-   "title": "SEO Intern",
-   "company": "Dev Technosys Pvt. Ltd.",
-   "location": "Jaipur, Rajasthan, India",
-   "cities": [
-    "Jaipur"
-   ],
-   "role": "Marketing",
-   "level": "Internship",
-   "confidence": 1.0,
-   "url": "https://www.adzuna.in/details/5966478715?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-15",
-   "first_seen": "2026-11-19"
-  },
-  {
-   "id": "6b9eba181db5",
-   "title": "Entry Level Associate",
-   "company": "ascendion",
-   "location": "Vadodara, Gujarat, India",
-   "cities": [
-    "Other India"
-   ],
-   "role": "Software Engineering",
-   "level": "Fresher",
-   "confidence": 0.8,
-   "url": "https://www.adzuna.in/details/5966483013?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-15",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "e8fcee06bab7",
-   "title": "Finance Intern",
-   "company": "Majestic Basmati Rice Pvt.Ltd",
-   "location": "Bhopal, Madhya Pradesh, India",
-   "cities": [
-    "Other India"
-   ],
-   "role": "Finance & Accounting",
-   "level": "Internship",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5966478802?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-15",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "f57513e79bbf",
-   "title": "Talent Acquisition Intern",
-   "company": "Hadron GBS",
-   "location": "Pune, Maharashtra, India",
-   "cities": [
-    "Pune"
-   ],
-   "role": "HR & Recruiting",
-   "level": "Internship",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5966845495?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-15",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "41e23001251b",
-   "title": "Digital Marketing Intern | Remote | 6-Month Internship PPO",
-   "company": "YourFriendlyhr",
-   "location": "India, India",
-   "cities": [
-    "Remote"
-   ],
-   "role": "Marketing",
-   "level": "Internship",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5966478701?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-15",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "13b6664232fa",
-   "title": "Sewing Trainee",
-   "company": "Prithvi Inner Wears",
-   "location": "India, India",
-   "cities": [
-    "Other India"
-   ],
-   "role": "Operations & Supply Chain",
-   "level": "Fresher",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5967001117?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-15",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "2f37977ddc4c",
-   "title": "FRESHER OPHTHALMOLOGIST / PHACO SURGEON",
-   "company": "Medico Hub",
-   "location": "Kolkata, West Bengal, India",
-   "cities": [
-    "Other India"
-   ],
-   "role": "Other",
-   "level": "Fresher",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5966478829?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-15",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "5c3288e854d1",
-   "title": "FRESHER ORTHOPAEDIC FELLOWSHIP OPPORTUNITY",
-   "company": "Medico Hub",
-   "location": "Kolhapur, Maharashtra, India",
-   "cities": [
-    "Other India"
-   ],
-   "role": "Other",
-   "level": "Fresher",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5966478763?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-15",
-   "first_seen": "2026-11-18"
-  },
-  {
    "id": "07cc56de40f8",
    "title": "Executive - Graphic Designer",
    "company": "SWIGGY",
@@ -5831,6 +5670,22 @@
    "url": "https://jobs.lever.co/paytm/20d54134-b6e5-4816-8da9-42e3a3ed8f57",
    "source": "lever",
    "posted_at": "2026-08-27",
+   "first_seen": "2026-11-18"
+  },
+  {
+   "id": "b13daaf5fac8",
+   "title": "Industrial Trainee - Finance & Accounting",
+   "company": "Sigmoid",
+   "location": "Bengaluru, Karnataka, India",
+   "cities": [
+    "Bengaluru"
+   ],
+   "role": "Finance & Accounting",
+   "level": "Internship",
+   "confidence": 0.9,
+   "url": "https://job-boards.greenhouse.io/sigmoid/jobs/8713069002",
+   "source": "greenhouse",
+   "posted_at": "2026-08-14",
    "first_seen": "2026-11-18"
   },
   {
