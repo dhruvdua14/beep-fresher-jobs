@@ -1,7 +1,24 @@
 {
- "updated_at": "2026-12-16T06:59+05:30",
- "count": 385,
+ "updated_at": "2026-12-16T18:54+05:30",
+ "count": 384,
  "jobs": [
+  {
+   "id": "cef96d920037",
+   "title": "Intern - Talent Acquisition - Remote (Malayalam/ Tamil/ Kannada/ Telugu - fluent)",
+   "company": "Paytm",
+   "location": "Bengaluru, Karnataka",
+   "cities": [
+    "Bengaluru",
+    "Remote"
+   ],
+   "role": "HR & Recruiting",
+   "level": "Internship",
+   "confidence": 0.9,
+   "url": "https://jobs.lever.co/paytm/572e7bf8-6a5b-4393-b550-f66fa409fb02",
+   "source": "lever",
+   "posted_at": "2026-12-16",
+   "first_seen": "2026-12-16"
+  },
   {
    "id": "c9c178ecfea4",
    "title": "Internship - Functional Testers - Freshers Welcome",
@@ -5767,22 +5784,6 @@
    "first_seen": "2026-11-19"
   },
   {
-   "id": "25faa54ef236",
-   "title": "AI Researcher Intern",
-   "company": "HackerRank Careers",
-   "location": "Onsite in Bangalore",
-   "cities": [
-    "Bengaluru"
-   ],
-   "role": "AI / ML",
-   "level": "Internship",
-   "confidence": 0.9,
-   "url": "https://job-boards.greenhouse.io/hackerrank/jobs/8281055",
-   "source": "greenhouse",
-   "posted_at": "2026-10-28",
-   "first_seen": "2026-11-18"
-  },
-  {
    "id": "bf930b70646a",
    "title": "People Operations Intern",
    "company": "Fampay",
@@ -5847,20 +5848,35 @@
    "first_seen": "2026-11-18"
   },
   {
-   "id": "799429625702",
-   "title": "Binance Accelerator Program - Ads Implementation",
+   "id": "d2a1df9a5e7e",
+   "title": "Binance Accelerator Program - Paid Ads",
    "company": "Binance",
    "location": "Hong Kong; India; Malaysia; Taiwan; United Arab Emirates",
    "cities": [
-    "Other India"
+    "Bengaluru",
+    "Mumbai",
+    "Delhi",
+    "Gurugram",
+    "Noida",
+    "Hyderabad",
+    "Pune",
+    "Chennai",
+    "Kolkata",
+    "Ahmedabad",
+    "Jaipur",
+    "Kochi",
+    "Chandigarh",
+    "Indore",
+    "Coimbatore",
+    "Thiruvananthapuram"
    ],
-   "role": "Other",
+   "role": "Marketing",
    "level": "Internship",
    "confidence": 0.8,
    "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002743101",
    "source": "greenhouse",
    "posted_at": "2026-10-14",
-   "first_seen": "2026-11-18"
+   "first_seen": "2026-12-16"
   },
   {
    "id": "ea9fcab411a1",
@@ -6151,22 +6167,6 @@
    "source": "greenhouse",
    "posted_at": "2026-07-22",
    "first_seen": "2026-11-18"
-  },
-  {
-   "id": "657e32ae0000",
-   "title": "QA Engineer- 1",
-   "company": "Fampay",
-   "location": "Bengaluru",
-   "cities": [
-    "Bengaluru"
-   ],
-   "role": "Software Engineering",
-   "level": "Fresher",
-   "confidence": 0.9,
-   "url": "https://jobs.lever.co/fampay/8b4517b2-b038-4f57-b7ef-d2cc8ee588f7",
-   "source": "lever",
-   "posted_at": "2026-01-14",
-   "first_seen": "2026-12-11"
   },
   {
    "id": "b5370c792129",
