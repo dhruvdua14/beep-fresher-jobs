@@ -1,7 +1,24 @@
 {
- "updated_at": "2026-12-18T13:34+05:30",
+ "updated_at": "2026-12-18T17:04+05:30",
  "count": 400,
  "jobs": [
+  {
+   "id": "04c8194c4fef",
+   "title": "Intern - Business Growth(Broking) - Paytm Money",
+   "company": "Paytm",
+   "location": "Mumbai, Maharashtra / Bangalore, Karnataka",
+   "cities": [
+    "Mumbai",
+    "Bengaluru"
+   ],
+   "role": "Sales & Business Development",
+   "level": "Internship",
+   "confidence": 1.0,
+   "url": "https://jobs.lever.co/paytm/e3c540e6-83f6-442e-a8ad-4943d0e49aba",
+   "source": "lever",
+   "posted_at": "2026-12-18",
+   "first_seen": "2026-12-18"
+  },
   {
    "id": "e99060bd2b2a",
    "title": "Entry Level Sales Representative",
@@ -6230,22 +6247,6 @@
    "url": "https://jobs.smartrecruiters.com/Sutherland/744000151046829",
    "source": "smartrecruiters",
    "posted_at": "2026-09-22",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "7cb5f574c94d",
-   "title": "Associate Software Development Engineer (SDE) Intern",
-   "company": "Hevodata",
-   "location": "Bangalore, India",
-   "cities": [
-    "Bengaluru"
-   ],
-   "role": "Software Engineering",
-   "level": "Internship",
-   "confidence": 1.0,
-   "url": "https://jobs.lever.co/hevodata/993a3ed3-3014-432f-b0f4-28d300d58d9a",
-   "source": "lever",
-   "posted_at": "2026-09-21",
    "first_seen": "2026-11-18"
   },
   {
