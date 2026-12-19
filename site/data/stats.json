@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T13:17+05:30",
+ "updated_at": "2026-12-19T16:28+05:30",
  "model": "gemini-3.1-flash-lite",
  "price": {
   "input_per_m": 0.25,
@@ -8,37 +8,36 @@
  },
  "latest": {
   "date": "2026-12-19",
-  "time": "13:17",
-  "fetched": 9993,
-  "india": 2798,
+  "time": "16:28",
+  "fetched": 9994,
+  "india": 2799,
   "fresher_rules": 925,
   "exact_dupes": 151,
   "fuzzy_dupes": 47,
   "rejected_by_llm": 343,
   "published": 384,
-  "newly_tagged": 7,
-  "from_cache": 720,
-  "llm_calls": 1,
-  "input_tokens": 1990,
-  "output_tokens": 356,
-  "cost_usd": 0.001032,
-  "model": "gemini-3.1-flash-lite",
+  "newly_tagged": 0,
+  "from_cache": 727,
+  "llm_calls": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "cost_usd": 0.0,
+  "model": null,
   "boards": 82,
   "by_source": {
-   "greenhouse": 7007,
+   "greenhouse": 7008,
    "lever": 738,
    "ashby": 631,
-   "smartrecruiters": 867,
-   "adzuna": 50
+   "smartrecruiters": 867
   }
  },
  "cost": {
-  "posts_tagged_all_time": 1481,
-  "input_tokens": 276567,
-  "output_tokens": 65026,
-  "usd_all_time": 0.166684,
-  "usd_per_1000": 0.1125,
-  "tokens_per_post": 231
+  "posts_tagged_all_time": 875,
+  "input_tokens": 169208,
+  "output_tokens": 39106,
+  "usd_all_time": 0.100964,
+  "usd_per_1000": 0.1154,
+  "tokens_per_post": 238
  },
  "by_role": [
   [
@@ -271,31 +270,6 @@
   ]
  ],
  "history": [
-  {
-   "date": "2026-12-04",
-   "time": "11:48",
-   "fetched": 10251,
-   "india": 2906,
-   "fresher_rules": 910,
-   "exact_dupes": 122,
-   "fuzzy_dupes": 29,
-   "rejected_by_llm": 331,
-   "published": 428,
-   "newly_tagged": 1,
-   "from_cache": 758,
-   "llm_calls": 1,
-   "input_tokens": 1037,
-   "output_tokens": 61,
-   "cost_usd": 0.000351,
-   "model": "gemini-3.1-flash-lite",
-   "boards": 82,
-   "by_source": {
-    "greenhouse": 7244,
-    "lever": 746,
-    "ashby": 645,
-    "smartrecruiters": 877
-   }
-  },
   {
    "date": "2026-12-05",
    "time": "16:04",
@@ -1034,6 +1008,31 @@
     "ashby": 631,
     "smartrecruiters": 867,
     "adzuna": 50
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "time": "16:28",
+   "fetched": 9994,
+   "india": 2799,
+   "fresher_rules": 925,
+   "exact_dupes": 151,
+   "fuzzy_dupes": 47,
+   "rejected_by_llm": 343,
+   "published": 384,
+   "newly_tagged": 0,
+   "from_cache": 727,
+   "llm_calls": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cost_usd": 0.0,
+   "model": null,
+   "boards": 82,
+   "by_source": {
+    "greenhouse": 7008,
+    "lever": 738,
+    "ashby": 631,
+    "smartrecruiters": 867
    }
   }
  ],
