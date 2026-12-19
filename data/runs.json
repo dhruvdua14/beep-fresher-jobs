@@ -1,31 +1,6 @@
 [
  {
   "date": "2026-11-18",
-  "time": "09:45",
-  "fetched": 10162,
-  "india": 2775,
-  "fresher_rules": 701,
-  "exact_dupes": 82,
-  "fuzzy_dupes": 13,
-  "rejected_by_llm": 297,
-  "published": 309,
-  "newly_tagged": 606,
-  "from_cache": 0,
-  "llm_calls": 16,
-  "input_tokens": 107359,
-  "output_tokens": 25920,
-  "cost_usd": 0.06572,
-  "model": "gemini-3.1-flash-lite",
-  "boards": 81,
-  "by_source": {
-   "greenhouse": 7314,
-   "lever": 761,
-   "ashby": 678,
-   "smartrecruiters": 992
-  }
- },
- {
-  "date": "2026-11-18",
   "time": "10:05",
   "fetched": 10157,
   "india": 2771,
@@ -1527,6 +1502,32 @@
    "lever": 737,
    "ashby": 633,
    "smartrecruiters": 869
+  }
+ },
+ {
+  "date": "2026-12-19",
+  "time": "13:17",
+  "fetched": 9993,
+  "india": 2798,
+  "fresher_rules": 925,
+  "exact_dupes": 151,
+  "fuzzy_dupes": 47,
+  "rejected_by_llm": 343,
+  "published": 384,
+  "newly_tagged": 7,
+  "from_cache": 720,
+  "llm_calls": 1,
+  "input_tokens": 1990,
+  "output_tokens": 356,
+  "cost_usd": 0.001032,
+  "model": "gemini-3.1-flash-lite",
+  "boards": 82,
+  "by_source": {
+   "greenhouse": 7007,
+   "lever": 738,
+   "ashby": 631,
+   "smartrecruiters": 867,
+   "adzuna": 50
   }
  }
 ]
