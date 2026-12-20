@@ -1,7 +1,7 @@
 {
  "answered": {
   "greenhouse:acko": 0,
-  "greenhouse:agoda": 301,
+  "greenhouse:agoda": 300,
   "greenhouse:airbnb": 189,
   "greenhouse:airtribe": 0,
   "greenhouse:ajio": 0,
@@ -14,7 +14,7 @@
   "greenhouse:bewakoof": 0,
   "greenhouse:bhanzu": 0,
   "greenhouse:bharatpe": 0,
-  "greenhouse:binance": 232,
+  "greenhouse:binance": 231,
   "greenhouse:blackbuck": 0,
   "greenhouse:bluestone": 38,
   "greenhouse:boat": 0,
@@ -31,7 +31,7 @@
   "greenhouse:cleartax": 0,
   "greenhouse:cleartrip": 0,
   "greenhouse:clevertap": 0,
-  "greenhouse:cloudflare": 561,
+  "greenhouse:cloudflare": 560,
   "greenhouse:cohesity": 0,
   "greenhouse:coinbase": 221,
   "greenhouse:coindcx": 0,
@@ -61,7 +61,7 @@
   "greenhouse:dukaan": 0,
   "greenhouse:dunzo": 0,
   "greenhouse:eightfold": 0,
-  "greenhouse:elastic": 324,
+  "greenhouse:elastic": 323,
   "greenhouse:eloelo": 0,
   "greenhouse:even": 0,
   "greenhouse:exotel": 0,
@@ -184,7 +184,7 @@
   "greenhouse:rage-coffee": 0,
   "greenhouse:ramp": 1,
   "greenhouse:rapido": 0,
-  "greenhouse:razorpaysoftwareprivatelimited": 25,
+  "greenhouse:razorpaysoftwareprivatelimited": 24,
   "greenhouse:rebel-foods": 0,
   "greenhouse:remote": 2,
   "greenhouse:renewbuy": 0,
@@ -192,7 +192,7 @@
   "greenhouse:rivigo": 0,
   "greenhouse:rocketlane": 0,
   "greenhouse:rooter": 0,
-  "greenhouse:rubrik": 241,
+  "greenhouse:rubrik": 240,
   "greenhouse:sahaj": 0,
   "greenhouse:samsara": 312,
   "greenhouse:sarvam": 0,
@@ -232,7 +232,7 @@
   "greenhouse:tekion": 0,
   "greenhouse:thesouledstore": 0,
   "greenhouse:thoughtworks": 0,
-  "greenhouse:tide": 91,
+  "greenhouse:tide": 90,
   "greenhouse:tigeranalytics": 0,
   "greenhouse:toast": 306,
   "greenhouse:toplyne": 0,
@@ -271,7 +271,7 @@
   "greenhouse:zoho": 0,
   "greenhouse:zomato": 0,
   "greenhouse:zoomcar": 0,
-  "greenhouse:zscaler": 345,
+  "greenhouse:zscaler": 344,
   "greenhouse:zupee": 0,
   "lever:acko": 0,
   "lever:agoda": 0,
@@ -694,7 +694,7 @@
   "ashby:ninjacart": 0,
   "ashby:niramai": 0,
   "ashby:nobroker": 0,
-  "ashby:notion": 173,
+  "ashby:notion": 172,
   "ashby:nutanix": 0,
   "ashby:nykaa": 0,
   "ashby:observe": 0,
@@ -831,7 +831,7 @@
   "smartrecruiters:Experian": 39,
   "smartrecruiters:Abbott": 0,
   "smartrecruiters:Canva": 0,
-  "smartrecruiters:NielsenIQ": 74,
+  "smartrecruiters:NielsenIQ": 75,
   "smartrecruiters:PublicisGroupe": 0,
   "smartrecruiters:Sutherland": 65,
   "smartrecruiters:TaskUs": 0,
@@ -880,7 +880,7 @@
   "smartrecruiters:Turing": 0,
   "smartrecruiters:BrowserStack": 0,
   "smartrecruiters:Paytm": 0,
-  "smartrecruiters:Swiggy": 135,
+  "smartrecruiters:Swiggy": 136,
   "smartrecruiters:Zomato": 0,
   "smartrecruiters:Myntra": 0,
   "workable:razorpay": 0,
@@ -928,7 +928,7 @@
   ],
   [
    "adzuna:2coms",
-   8
+   7
   ],
   [
    "smartrecruiters:Sutherland",
@@ -943,7 +943,7 @@
    5
   ],
   [
-   "adzuna:Global Job Placement",
+   "adzuna:Training Basket",
    4
   ],
   [
@@ -979,10 +979,6 @@
    3
   ],
   [
-   "adzuna:Training Basket",
-   3
-  ],
-  [
    "adzuna:Sid's Farm",
    3
   ],
@@ -996,10 +992,6 @@
   ],
   [
    "adzuna:The Muthoot Group",
-   3
-  ],
-  [
-   "adzuna:Cushman & Wakefield",
    3
   ],
   [
@@ -1027,10 +1019,6 @@
    3
   ],
   [
-   "adzuna:Playto Labs",
-   3
-  ],
-  [
    "adzuna:ESTÉE LAUDER COMPANIES",
    3
   ],
@@ -1044,6 +1032,10 @@
   ],
   [
    "adzuna:Happiest Resume",
+   2
+  ],
+  [
+   "adzuna:Global Job Placement",
    2
   ],
   [
@@ -1063,11 +1055,15 @@
    2
   ],
   [
-   "adzuna:Teamlease Digital Private Limited",
+   "adzuna:MilegiJob.com",
    2
   ],
   [
-   "adzuna:Weekday AI",
+   "adzuna:Scripbox",
+   2
+  ],
+  [
+   "adzuna:Teamlease Digital Private Limited",
    2
   ],
   [
@@ -1087,11 +1083,19 @@
    2
   ],
   [
+   "adzuna:ideal career zone",
+   2
+  ],
+  [
    "adzuna:FiftyFive Technologies Pvt Ltd",
    2
   ],
   [
    "adzuna:Pfizer",
+   2
+  ],
+  [
+   "adzuna:Cushman & Wakefield",
    2
   ],
   [
@@ -1123,6 +1127,10 @@
    2
   ],
   [
+   "adzuna:Playto Labs",
+   2
+  ],
+  [
    "adzuna:Metayb Metayb",
    2
   ],
@@ -1139,6 +1147,10 @@
    2
   ],
   [
+   "adzuna:Clinogenesis Research Institute",
+   2
+  ],
+  [
    "adzuna:HaystackAnalytics Pvt Ltd",
    2
   ],
@@ -1151,7 +1163,7 @@
    2
   ],
   [
-   "adzuna:SDP HR Solution",
+   "adzuna:American Express",
    2
   ],
   [
@@ -1175,6 +1187,18 @@
    1
   ],
   [
+   "adzuna:Hello Mentor Private Limited",
+   1
+  ],
+  [
+   "adzuna:Cloutgency",
+   1
+  ],
+  [
+   "adzuna:WM",
+   1
+  ],
+  [
    "adzuna:Shell",
    1
   ],
@@ -1188,6 +1212,10 @@
   ],
   [
    "adzuna:OneData Software Solutions",
+   1
+  ],
+  [
+   "adzuna:Carelon Global Solutions",
    1
   ],
   [
@@ -1283,6 +1311,18 @@
    1
   ],
   [
+   "adzuna:Lavish Ceramics",
+   1
+  ],
+  [
+   "adzuna:SuperProcure",
+   1
+  ],
+  [
+   "adzuna:TING",
+   1
+  ],
+  [
    "adzuna:Marriott",
    1
   ],
@@ -1299,7 +1339,7 @@
    1
   ],
   [
-   "adzuna:Scripbox",
+   "adzuna:Weekday AI",
    1
   ],
   [
@@ -1399,6 +1439,10 @@
    1
   ],
   [
+   "adzuna:Optiminastic Infomedia Pvt Ltd",
+   1
+  ],
+  [
    "adzuna:Techfirst Software Solutions",
    1
   ],
@@ -1416,6 +1460,10 @@
   ],
   [
    "adzuna:Ingeniworx Business Solutions",
+   1
+  ],
+  [
+   "adzuna:Universal Sompo General Insurance",
    1
   ],
   [
@@ -1440,6 +1488,10 @@
   ],
   [
    "adzuna:Connect2Learn",
+   1
+  ],
+  [
+   "adzuna:Naukripay",
    1
   ],
   [
@@ -1468,6 +1520,10 @@
   ],
   [
    "adzuna:Anaxee Digital Runners",
+   1
+  ],
+  [
+   "adzuna:Foyr",
    1
   ],
   [
@@ -1559,15 +1615,15 @@
    1
   ],
   [
+   "adzuna:The OmniJobs",
+   1
+  ],
+  [
    "adzuna:SIHAMCO",
    1
   ],
   [
    "adzuna:Empower HR Solutions",
-   1
-  ],
-  [
-   "adzuna:ideal career zone",
    1
   ],
   [
@@ -1711,6 +1767,10 @@
    1
   ],
   [
+   "adzuna:Chaosology Technologies Private Limited",
+   1
+  ],
+  [
    "adzuna:Kumar and raj",
    1
   ],
@@ -1744,10 +1804,6 @@
   ],
   [
    "adzuna:Medpace",
-   1
-  ],
-  [
-   "adzuna:Clinogenesis Research Institute",
    1
   ],
   [
@@ -1803,6 +1859,10 @@
    1
   ],
   [
+   "adzuna:SDP HR Solution",
+   1
+  ],
+  [
    "adzuna:BrainyBuzz Digital",
    1
   ],
@@ -1848,6 +1908,10 @@
   ],
   [
    "adzuna:Botmakers Pvt Ltd",
+   1
+  ],
+  [
+   "adzuna:XCODEFIX PRIVATE LIMITED",
    1
   ],
   [
@@ -1920,54 +1984,6 @@
   ],
   [
    "adzuna:Genpact",
-   1
-  ],
-  [
-   "adzuna:Nexdigm",
-   1
-  ],
-  [
-   "adzuna:Group Bayport",
-   1
-  ],
-  [
-   "adzuna:Guidepoint",
-   1
-  ],
-  [
-   "adzuna:Armstrong Fluid Technology",
-   1
-  ],
-  [
-   "adzuna:Gates Corporation",
-   1
-  ],
-  [
-   "adzuna:Vyas Business Consulting Private limited",
-   1
-  ],
-  [
-   "adzuna:Epiroc",
-   1
-  ],
-  [
-   "adzuna:2COMS Consulting Pvt. Ltd.",
-   1
-  ],
-  [
-   "adzuna:Nudge",
-   1
-  ],
-  [
-   "adzuna:Universal Sompo General Insurance",
-   1
-  ],
-  [
-   "adzuna:SOLO NETWORK",
-   1
-  ],
-  [
-   "adzuna:American Express",
    1
   ],
   [
