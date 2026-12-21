@@ -1,8 +1,8 @@
 {
  "answered": {
   "greenhouse:acko": 0,
-  "greenhouse:agoda": 300,
-  "greenhouse:airbnb": 189,
+  "greenhouse:agoda": 296,
+  "greenhouse:airbnb": 188,
   "greenhouse:airtribe": 0,
   "greenhouse:ajio": 0,
   "greenhouse:almabase": 0,
@@ -31,7 +31,7 @@
   "greenhouse:cleartax": 0,
   "greenhouse:cleartrip": 0,
   "greenhouse:clevertap": 0,
-  "greenhouse:cloudflare": 560,
+  "greenhouse:cloudflare": 562,
   "greenhouse:cohesity": 0,
   "greenhouse:coinbase": 221,
   "greenhouse:coindcx": 0,
@@ -45,7 +45,7 @@
   "greenhouse:curefit": 0,
   "greenhouse:darwinbox": 0,
   "greenhouse:databricks": 745,
-  "greenhouse:datadog": 392,
+  "greenhouse:datadog": 396,
   "greenhouse:dealshare": 0,
   "greenhouse:deel": 0,
   "greenhouse:deepintent": 36,
@@ -57,7 +57,7 @@
   "greenhouse:dream11": 0,
   "greenhouse:droom": 0,
   "greenhouse:dropbox": 78,
-  "greenhouse:druva": 18,
+  "greenhouse:druva": 19,
   "greenhouse:dukaan": 0,
   "greenhouse:dunzo": 0,
   "greenhouse:eightfold": 0,
@@ -74,7 +74,7 @@
   "greenhouse:freshworks": 0,
   "greenhouse:frontier": 0,
   "greenhouse:games24x7": 0,
-  "greenhouse:gitlab": 228,
+  "greenhouse:gitlab": 227,
   "greenhouse:glance": 25,
   "greenhouse:glean": 0,
   "greenhouse:gojek": 0,
@@ -90,12 +90,12 @@
   "greenhouse:headout": 0,
   "greenhouse:healthifyme": 0,
   "greenhouse:hevodata": 0,
-  "greenhouse:highradius": 62,
+  "greenhouse:highradius": 61,
   "greenhouse:housing": 0,
   "greenhouse:hubspot": 0,
   "greenhouse:indmoney": 0,
   "greenhouse:infra-market": 0,
-  "greenhouse:inmobi": 56,
+  "greenhouse:inmobi": 55,
   "greenhouse:innovaccer": 0,
   "greenhouse:insurancedekho": 0,
   "greenhouse:intercom": 160,
@@ -136,7 +136,7 @@
   "greenhouse:moglix": 0,
   "greenhouse:mokobara": 0,
   "greenhouse:moneyview": 0,
-  "greenhouse:mongodb": 455,
+  "greenhouse:mongodb": 454,
   "greenhouse:mpl": 0,
   "greenhouse:mu-sigma": 0,
   "greenhouse:multiplier": 0,
@@ -155,7 +155,7 @@
   "greenhouse:observe-ai": 0,
   "greenhouse:observeai": 7,
   "greenhouse:ofbusiness": 0,
-  "greenhouse:okta": 331,
+  "greenhouse:okta": 332,
   "greenhouse:ola": 0,
   "greenhouse:olaelectric": 0,
   "greenhouse:onsurity": 0,
@@ -170,7 +170,7 @@
   "greenhouse:pharmeasy": 0,
   "greenhouse:phonepe": 0,
   "greenhouse:physicswallah": 0,
-  "greenhouse:pinterest": 129,
+  "greenhouse:pinterest": 128,
   "greenhouse:plivo": 0,
   "greenhouse:plum": 0,
   "greenhouse:pocketfm": 0,
@@ -184,7 +184,7 @@
   "greenhouse:rage-coffee": 0,
   "greenhouse:ramp": 1,
   "greenhouse:rapido": 0,
-  "greenhouse:razorpaysoftwareprivatelimited": 24,
+  "greenhouse:razorpaysoftwareprivatelimited": 22,
   "greenhouse:rebel-foods": 0,
   "greenhouse:remote": 2,
   "greenhouse:renewbuy": 0,
@@ -192,9 +192,9 @@
   "greenhouse:rivigo": 0,
   "greenhouse:rocketlane": 0,
   "greenhouse:rooter": 0,
-  "greenhouse:rubrik": 240,
+  "greenhouse:rubrik": 239,
   "greenhouse:sahaj": 0,
-  "greenhouse:samsara": 312,
+  "greenhouse:samsara": 308,
   "greenhouse:sarvam": 0,
   "greenhouse:sarvam-ai": 0,
   "greenhouse:scaler": 0,
@@ -204,7 +204,7 @@
   "greenhouse:sharechat": 0,
   "greenhouse:shiprocket": 0,
   "greenhouse:shopsy": 0,
-  "greenhouse:sigmoid": 47,
+  "greenhouse:sigmoid": 46,
   "greenhouse:sigtuple": 0,
   "greenhouse:simpl": 0,
   "greenhouse:simplilearn": 0,
@@ -222,7 +222,7 @@
   "greenhouse:squareyards": 0,
   "greenhouse:stashfin": 0,
   "greenhouse:stockgro": 0,
-  "greenhouse:stripe": 741,
+  "greenhouse:stripe": 739,
   "greenhouse:sugar": 0,
   "greenhouse:sumologic": 26,
   "greenhouse:superjoin": 0,
@@ -232,9 +232,9 @@
   "greenhouse:tekion": 0,
   "greenhouse:thesouledstore": 0,
   "greenhouse:thoughtworks": 0,
-  "greenhouse:tide": 90,
+  "greenhouse:tide": 88,
   "greenhouse:tigeranalytics": 0,
-  "greenhouse:toast": 306,
+  "greenhouse:toast": 308,
   "greenhouse:toplyne": 0,
   "greenhouse:toptal": 0,
   "greenhouse:transferwise": 0,
@@ -271,7 +271,7 @@
   "greenhouse:zoho": 0,
   "greenhouse:zomato": 0,
   "greenhouse:zoomcar": 0,
-  "greenhouse:zscaler": 344,
+  "greenhouse:zscaler": 341,
   "greenhouse:zupee": 0,
   "lever:acko": 0,
   "lever:agoda": 0,
@@ -313,7 +313,7 @@
   "lever:composio": 0,
   "lever:confluent": 0,
   "lever:coverfox": 0,
-  "lever:cred": 14,
+  "lever:cred": 16,
   "lever:cuemath": 0,
   "lever:curefit": 0,
   "lever:darwinbox": 0,
@@ -401,9 +401,9 @@
   "lever:mamaearth": 0,
   "lever:medianet": 0,
   "lever:medibuddy": 0,
-  "lever:meesho": 64,
+  "lever:meesho": 63,
   "lever:mfine": 0,
-  "lever:mindtickle": 18,
+  "lever:mindtickle": 19,
   "lever:mobikwik": 0,
   "lever:moengage": 0,
   "lever:moglix": 0,
@@ -436,7 +436,7 @@
   "lever:ozonetel": 0,
   "lever:palantir": 315,
   "lever:parkplus": 0,
-  "lever:paytm": 188,
+  "lever:paytm": 189,
   "lever:pazcare": 0,
   "lever:pepperfry": 0,
   "lever:perfios": 0,
@@ -775,9 +775,9 @@
   "ashby:swiggy": 0,
   "ashby:tata1mg": 0,
   "ashby:teachmint": 0,
-  "ashby:tekion": 55,
+  "ashby:tekion": 51,
   "ashby:thesouledstore": 0,
-  "ashby:thoughtworks": 54,
+  "ashby:thoughtworks": 55,
   "ashby:tide": 0,
   "ashby:tigeranalytics": 0,
   "ashby:toast": 0,
@@ -828,10 +828,10 @@
   "smartrecruiters:WesternDigital": 7,
   "smartrecruiters:Sodexo": 0,
   "smartrecruiters:McAfee": 0,
-  "smartrecruiters:Experian": 39,
+  "smartrecruiters:Experian": 38,
   "smartrecruiters:Abbott": 0,
   "smartrecruiters:Canva": 0,
-  "smartrecruiters:NielsenIQ": 75,
+  "smartrecruiters:NielsenIQ": 73,
   "smartrecruiters:PublicisGroupe": 0,
   "smartrecruiters:Sutherland": 65,
   "smartrecruiters:TaskUs": 0,
@@ -924,14 +924,14 @@
  "listed_per_company": [
   [
    "lever:Paytm",
-   13
-  ],
-  [
-   "adzuna:2coms",
-   7
+   14
   ],
   [
    "smartrecruiters:Sutherland",
+   6
+  ],
+  [
+   "adzuna:2coms",
    6
   ],
   [
@@ -944,14 +944,6 @@
   ],
   [
    "adzuna:Training Basket",
-   4
-  ],
-  [
-   "adzuna:Mellow Vault",
-   4
-  ],
-  [
-   "adzuna:Nextgen Digital Solutions",
    4
   ],
   [
@@ -971,11 +963,7 @@
    3
   ],
   [
-   "adzuna:HSBC",
-   3
-  ],
-  [
-   "adzuna:Medico Hub",
+   "adzuna:Mellow Vault",
    3
   ],
   [
@@ -1031,6 +1019,10 @@
    3
   ],
   [
+   "adzuna:Hello Mentor Private Limited",
+   2
+  ],
+  [
    "adzuna:Happiest Resume",
    2
   ],
@@ -1071,11 +1063,15 @@
    2
   ],
   [
-   "greenhouse:Stripe",
+   "adzuna:Midas",
    2
   ],
   [
-   "adzuna:Midas",
+   "adzuna:HSBC",
+   2
+  ],
+  [
+   "adzuna:Medico Hub",
    2
   ],
   [
@@ -1092,6 +1088,10 @@
   ],
   [
    "adzuna:Pfizer",
+   2
+  ],
+  [
+   "adzuna:Dow",
    2
   ],
   [
@@ -1163,10 +1163,6 @@
    2
   ],
   [
-   "adzuna:American Express",
-   2
-  ],
-  [
    "lever:Hevodata",
    2
   ],
@@ -1184,10 +1180,6 @@
   ],
   [
    "adzuna:embIND Embitel Technologies",
-   1
-  ],
-  [
-   "adzuna:Hello Mentor Private Limited",
    1
   ],
   [
@@ -1355,6 +1347,10 @@
    1
   ],
   [
+   "greenhouse:Stripe",
+   1
+  ],
+  [
    "adzuna:Swaraaj Consultancy",
    1
   ],
@@ -1491,6 +1487,10 @@
    1
   ],
   [
+   "adzuna:Meesho",
+   1
+  ],
+  [
    "adzuna:Naukripay",
    1
   ],
@@ -1556,10 +1556,6 @@
   ],
   [
    "adzuna:Neelam Aqua & Speciality Chems",
-   1
-  ],
-  [
-   "lever:Meesho",
    1
   ],
   [
@@ -1660,6 +1656,10 @@
   ],
   [
    "adzuna:WSP USA",
+   1
+  ],
+  [
+   "adzuna:Genpact",
    1
   ],
   [
@@ -1767,6 +1767,10 @@
    1
   ],
   [
+   "adzuna:Burns & McDonnell",
+   1
+  ],
+  [
    "adzuna:Chaosology Technologies Private Limited",
    1
   ],
@@ -1867,10 +1871,6 @@
    1
   ],
   [
-   "adzuna:Dow",
-   1
-  ],
-  [
    "adzuna:Tushar Trans Equipment Pvt. Ltd.",
    1
   ],
@@ -1911,79 +1911,7 @@
    1
   ],
   [
-   "adzuna:XCODEFIX PRIVATE LIMITED",
-   1
-  ],
-  [
-   "adzuna:RBK Educational Institutions",
-   1
-  ],
-  [
-   "adzuna:Wildship Enterprises Private Limited",
-   1
-  ],
-  [
-   "adzuna:Securitize",
-   1
-  ],
-  [
-   "adzuna:Wirality",
-   1
-  ],
-  [
-   "adzuna:Decoraids Decorating Solutions Pvt. Ltd.",
-   1
-  ],
-  [
-   "adzuna:DevCare solutions pvt ltd",
-   1
-  ],
-  [
-   "adzuna:Leadrat",
-   1
-  ],
-  [
-   "adzuna:LogiNext",
-   1
-  ],
-  [
-   "adzuna:Bruker Corporation",
-   1
-  ],
-  [
-   "adzuna:Enveu",
-   1
-  ],
-  [
-   "adzuna:SecurityBoat",
-   1
-  ],
-  [
-   "adzuna:BOT Consulting",
-   1
-  ],
-  [
-   "adzuna:VROUTES",
-   1
-  ],
-  [
-   "adzuna:Lummus Technology",
-   1
-  ],
-  [
-   "adzuna:Codepth",
-   1
-  ],
-  [
-   "adzuna:Bondscanner",
-   1
-  ],
-  [
-   "adzuna:Techglora Integrated IT services",
-   1
-  ],
-  [
-   "adzuna:Genpact",
+   "adzuna:American Express",
    1
   ],
   [
