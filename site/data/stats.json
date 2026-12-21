@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T14:16+05:30",
+ "updated_at": "2026-12-21T18:58+05:30",
  "model": "gemini-3.1-flash-lite",
  "price": {
   "input_per_m": 0.25,
@@ -8,36 +8,35 @@
  },
  "latest": {
   "date": "2026-12-21",
-  "time": "14:16",
-  "fetched": 9937,
-  "india": 2758,
-  "fresher_rules": 889,
+  "time": "18:58",
+  "fetched": 9926,
+  "india": 2761,
+  "fresher_rules": 888,
   "exact_dupes": 135,
   "fuzzy_dupes": 42,
-  "rejected_by_llm": 349,
-  "published": 363,
-  "newly_tagged": 19,
-  "from_cache": 693,
-  "llm_calls": 1,
-  "input_tokens": 3321,
-  "output_tokens": 970,
-  "cost_usd": 0.002285,
-  "model": "gemini-3.1-flash-lite",
+  "rejected_by_llm": 350,
+  "published": 361,
+  "newly_tagged": 0,
+  "from_cache": 711,
+  "llm_calls": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "cost_usd": 0.0,
+  "model": null,
   "boards": 82,
   "by_source": {
-   "greenhouse": 6986,
-   "lever": 741,
-   "ashby": 627,
-   "smartrecruiters": 866,
-   "adzuna": 50
+   "greenhouse": 6977,
+   "lever": 735,
+   "ashby": 625,
+   "smartrecruiters": 872
   }
  },
  "cost": {
-  "posts_tagged_all_time": 870,
-  "input_tokens": 166443,
-  "output_tokens": 38894,
-  "usd_all_time": 0.099954,
-  "usd_per_1000": 0.1149,
+  "posts_tagged_all_time": 840,
+  "input_tokens": 160847,
+  "output_tokens": 37763,
+  "usd_all_time": 0.096858,
+  "usd_per_1000": 0.1153,
   "tokens_per_post": 236
  },
  "by_role": [
@@ -67,7 +66,7 @@
   ],
   [
    "Operations & Supply Chain",
-   29
+   28
   ],
   [
    "Customer Success & Support",
@@ -82,16 +81,16 @@
    14
   ],
   [
-   "Design",
-   9
-  ],
-  [
    "Data & Analytics",
    9
   ],
   [
    "Content & Communications",
    9
+  ],
+  [
+   "Design",
+   8
   ],
   [
    "Product",
@@ -120,11 +119,11 @@
    31
   ],
   [
-   "Noida",
-   24
+   "Chennai",
+   22
   ],
   [
-   "Chennai",
+   "Noida",
    22
   ],
   [
@@ -183,7 +182,7 @@
   ],
   [
    "Internship",
-   149
+   147
   ],
   [
    "Early career",
@@ -193,7 +192,7 @@
  "by_company": [
   [
    "Paytm",
-   14
+   12
   ],
   [
    "Sutherland",
@@ -263,7 +262,7 @@
   ],
   [
    "lever",
-   19
+   17
   ],
   [
    "greenhouse",
@@ -271,31 +270,6 @@
   ]
  ],
  "history": [
-  {
-   "date": "2026-12-06",
-   "time": "20:09",
-   "fetched": 10156,
-   "india": 2874,
-   "fresher_rules": 900,
-   "exact_dupes": 111,
-   "fuzzy_dupes": 31,
-   "rejected_by_llm": 323,
-   "published": 435,
-   "newly_tagged": 0,
-   "from_cache": 758,
-   "llm_calls": 0,
-   "input_tokens": 0,
-   "output_tokens": 0,
-   "cost_usd": 0.0,
-   "model": null,
-   "boards": 82,
-   "by_source": {
-    "greenhouse": 7170,
-    "lever": 729,
-    "ashby": 655,
-    "smartrecruiters": 873
-   }
-  },
   {
    "date": "2026-12-07",
    "time": "16:55",
@@ -1034,6 +1008,31 @@
     "ashby": 627,
     "smartrecruiters": 866,
     "adzuna": 50
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "time": "18:58",
+   "fetched": 9926,
+   "india": 2761,
+   "fresher_rules": 888,
+   "exact_dupes": 135,
+   "fuzzy_dupes": 42,
+   "rejected_by_llm": 350,
+   "published": 361,
+   "newly_tagged": 0,
+   "from_cache": 711,
+   "llm_calls": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cost_usd": 0.0,
+   "model": null,
+   "boards": 82,
+   "by_source": {
+    "greenhouse": 6977,
+    "lever": 735,
+    "ashby": 625,
+    "smartrecruiters": 872
    }
   }
  ],

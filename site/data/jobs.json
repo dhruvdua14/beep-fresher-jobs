@@ -1,23 +1,7 @@
 {
- "updated_at": "2026-12-21T14:16+05:30",
- "count": 363,
+ "updated_at": "2026-12-21T18:58+05:30",
+ "count": 361,
  "jobs": [
-  {
-   "id": "198b717d2411",
-   "title": "Intern - Admin team",
-   "company": "Paytm",
-   "location": "Noida, Uttar Pradesh",
-   "cities": [
-    "Noida"
-   ],
-   "role": "Operations & Supply Chain",
-   "level": "Internship",
-   "confidence": 0.9,
-   "url": "https://jobs.lever.co/paytm/b5603813-c0a1-443a-8905-580b81b74afc",
-   "source": "lever",
-   "posted_at": "2026-12-21",
-   "first_seen": "2026-12-21"
-  },
   {
    "id": "3e67c2f5c384",
    "title": "Intern",
@@ -1334,22 +1318,6 @@
    "source": "adzuna",
    "posted_at": "2026-12-09",
    "first_seen": "2026-12-10"
-  },
-  {
-   "id": "a19b7568aaff",
-   "title": "Product Design Intern - Growth & Communication",
-   "company": "Paytm",
-   "location": "Noida, Uttar Pradesh",
-   "cities": [
-    "Noida"
-   ],
-   "role": "Design",
-   "level": "Internship",
-   "confidence": 1.0,
-   "url": "https://jobs.lever.co/paytm/c8082bf7-3201-492a-ac9e-dee0d1af7ed7",
-   "source": "lever",
-   "posted_at": "2026-12-09",
-   "first_seen": "2026-12-09"
   },
   {
    "id": "701feb7ececc",
