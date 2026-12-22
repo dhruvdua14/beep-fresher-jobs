@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T14:15+05:30",
+ "updated_at": "2026-12-22T18:26+05:30",
  "model": "gemini-3.1-flash-lite",
  "price": {
   "input_per_m": 0.25,
@@ -8,37 +8,36 @@
  },
  "latest": {
   "date": "2026-12-22",
-  "time": "14:15",
-  "fetched": 9927,
-  "india": 2737,
-  "fresher_rules": 871,
-  "exact_dupes": 129,
+  "time": "18:26",
+  "fetched": 9899,
+  "india": 2723,
+  "fresher_rules": 863,
+  "exact_dupes": 128,
   "fuzzy_dupes": 40,
-  "rejected_by_llm": 343,
-  "published": 359,
-  "newly_tagged": 19,
-  "from_cache": 683,
+  "rejected_by_llm": 339,
+  "published": 356,
+  "newly_tagged": 2,
+  "from_cache": 693,
   "llm_calls": 1,
-  "input_tokens": 3923,
-  "output_tokens": 988,
-  "cost_usd": 0.002463,
+  "input_tokens": 1162,
+  "output_tokens": 106,
+  "cost_usd": 0.000449,
   "model": "gemini-3.1-flash-lite",
   "boards": 82,
   "by_source": {
-   "greenhouse": 6995,
-   "lever": 732,
-   "ashby": 625,
-   "smartrecruiters": 868,
-   "adzuna": 50
+   "greenhouse": 6982,
+   "lever": 730,
+   "ashby": 616,
+   "smartrecruiters": 864
   }
  },
  "cost": {
-  "posts_tagged_all_time": 852,
-  "input_tokens": 162691,
-  "output_tokens": 38391,
-  "usd_all_time": 0.098261,
-  "usd_per_1000": 0.1153,
-  "tokens_per_post": 236
+  "posts_tagged_all_time": 827,
+  "input_tokens": 159236,
+  "output_tokens": 37098,
+  "usd_all_time": 0.095457,
+  "usd_per_1000": 0.1154,
+  "tokens_per_post": 237
  },
  "by_role": [
   [
@@ -47,15 +46,15 @@
   ],
   [
    "Sales & Business Development",
-   45
-  ],
-  [
-   "Software Engineering",
-   41
+   43
   ],
   [
    "Other",
    40
+  ],
+  [
+   "Software Engineering",
+   39
   ],
   [
    "HR & Recruiting",
@@ -82,12 +81,12 @@
    14
   ],
   [
-   "Design",
+   "Data & Analytics",
    10
   ],
   [
-   "Data & Analytics",
-   9
+   "Design",
+   10
   ],
   [
    "Content & Communications",
@@ -105,15 +104,15 @@
  "by_city": [
   [
    "Other India",
-   119
+   120
   ],
   [
    "Bengaluru",
-   55
+   53
   ],
   [
    "Mumbai",
-   38
+   37
   ],
   [
    "Hyderabad",
@@ -121,7 +120,7 @@
   ],
   [
    "Noida",
-   25
+   24
   ],
   [
    "Chennai",
@@ -179,7 +178,7 @@
  "by_level": [
   [
    "Fresher",
-   190
+   188
   ],
   [
    "Internship",
@@ -187,17 +186,13 @@
   ],
   [
    "Early career",
-   19
+   18
   ]
  ],
  "by_company": [
   [
    "Paytm",
-   12
-  ],
-  [
-   "Sutherland",
-   6
+   11
   ],
   [
    "2coms",
@@ -206,6 +201,14 @@
   [
    "Bosch Group",
    6
+  ],
+  [
+   "Sutherland",
+   5
+  ],
+  [
+   "NielsenIQ",
+   4
   ],
   [
    "Training Basket",
@@ -246,10 +249,6 @@
   [
    "Piramal Pharma",
    3
-  ],
-  [
-   "Deutsche Bank",
-   3
   ]
  ],
  "by_source": [
@@ -259,11 +258,11 @@
   ],
   [
    "smartrecruiters",
-   19
+   18
   ],
   [
    "lever",
-   17
+   15
   ],
   [
    "greenhouse",
@@ -271,31 +270,6 @@
   ]
  ],
  "history": [
-  {
-   "date": "2026-12-07",
-   "time": "22:58",
-   "fetched": 10100,
-   "india": 2857,
-   "fresher_rules": 908,
-   "exact_dupes": 131,
-   "fuzzy_dupes": 33,
-   "rejected_by_llm": 310,
-   "published": 431,
-   "newly_tagged": 0,
-   "from_cache": 739,
-   "llm_calls": 0,
-   "input_tokens": 0,
-   "output_tokens": 0,
-   "cost_usd": 0.0,
-   "model": "gemini-3.1-flash-lite",
-   "boards": 82,
-   "by_source": {
-    "greenhouse": 7113,
-    "lever": 732,
-    "ashby": 651,
-    "smartrecruiters": 863
-   }
-  },
   {
    "date": "2026-12-08",
    "time": "18:36",
@@ -1034,6 +1008,31 @@
     "ashby": 625,
     "smartrecruiters": 868,
     "adzuna": 50
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "time": "18:26",
+   "fetched": 9899,
+   "india": 2723,
+   "fresher_rules": 863,
+   "exact_dupes": 128,
+   "fuzzy_dupes": 40,
+   "rejected_by_llm": 339,
+   "published": 356,
+   "newly_tagged": 2,
+   "from_cache": 693,
+   "llm_calls": 1,
+   "input_tokens": 1162,
+   "output_tokens": 106,
+   "cost_usd": 0.000449,
+   "model": "gemini-3.1-flash-lite",
+   "boards": 82,
+   "by_source": {
+    "greenhouse": 6982,
+    "lever": 730,
+    "ashby": 616,
+    "smartrecruiters": 864
    }
   }
  ],

@@ -1,7 +1,23 @@
 {
- "updated_at": "2026-12-22T14:15+05:30",
- "count": 359,
+ "updated_at": "2026-12-22T18:26+05:30",
+ "count": 356,
  "jobs": [
+  {
+   "id": "c30514f9ef15",
+   "title": "Apprentice - Data Operations Analyst",
+   "company": "NielsenIQ",
+   "location": "Vadodara, GJ, India",
+   "cities": [
+    "Other India"
+   ],
+   "role": "Data & Analytics",
+   "level": "Internship",
+   "confidence": 0.95,
+   "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000168516933",
+   "source": "smartrecruiters",
+   "posted_at": "2026-12-22",
+   "first_seen": "2026-12-22"
+  },
   {
    "id": "fa4fbab76850",
    "title": "Technology Risk - Intern",
@@ -276,22 +292,6 @@
    "source": "adzuna",
    "posted_at": "2026-12-17",
    "first_seen": "2026-12-17"
-  },
-  {
-   "id": "06e2421b855e",
-   "title": "Java Developer",
-   "company": "Sutherland",
-   "location": "Mumbai, MH, India",
-   "cities": [
-    "Mumbai"
-   ],
-   "role": "Software Engineering",
-   "level": "Early career",
-   "confidence": 0.9,
-   "url": "https://jobs.smartrecruiters.com/Sutherland/744000167593609",
-   "source": "smartrecruiters",
-   "posted_at": "2026-12-17",
-   "first_seen": "2026-12-08"
   },
   {
    "id": "7ed27e55c31e",
@@ -1961,22 +1961,6 @@
    "source": "adzuna",
    "posted_at": "2026-12-07",
    "first_seen": "2026-12-17"
-  },
-  {
-   "id": "3e53ee6d8ba9",
-   "title": "Content - Telco (Business Development)",
-   "company": "Paytm",
-   "location": "Noida, Uttar Pradesh",
-   "cities": [
-    "Noida"
-   ],
-   "role": "Sales & Business Development",
-   "level": "Fresher",
-   "confidence": 0.9,
-   "url": "https://jobs.lever.co/paytm/c42f8700-4d2f-4278-9046-328c1a5ae923",
-   "source": "lever",
-   "posted_at": "2026-12-07",
-   "first_seen": "2026-12-07"
   },
   {
    "id": "e1df38e52e2d",
@@ -5370,22 +5354,6 @@
    "first_seen": "2026-11-18"
   },
   {
-   "id": "31df4002d204",
-   "title": "Tele - Sales",
-   "company": "SWIGGY",
-   "location": "Bengaluru, KA, India",
-   "cities": [
-    "Bengaluru"
-   ],
-   "role": "Sales & Business Development",
-   "level": "Fresher",
-   "confidence": 0.9,
-   "url": "https://jobs.smartrecruiters.com/Swiggy/6000000001545462",
-   "source": "smartrecruiters",
-   "posted_at": "2026-11-03",
-   "first_seen": "2026-11-18"
-  },
-  {
    "id": "bf930b70646a",
    "title": "People Operations Intern",
    "company": "Fampay",
@@ -5543,22 +5511,6 @@
    "url": "https://jobs.lever.co/paytm/426a6834-1397-4e65-94af-69874c790805",
    "source": "lever",
    "posted_at": "2026-10-07",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "285f7a4822b6",
-   "title": "Security Engineer Intern",
-   "company": "Fampay",
-   "location": "Bengaluru",
-   "cities": [
-    "Bengaluru"
-   ],
-   "role": "Software Engineering",
-   "level": "Internship",
-   "confidence": 1.0,
-   "url": "https://jobs.lever.co/fampay/bbbbbfd2-1855-4991-82d5-84ef57607c24",
-   "source": "lever",
-   "posted_at": "2026-09-23",
    "first_seen": "2026-11-18"
   },
   {
