@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T14:12+05:30",
+ "updated_at": "2026-12-23T18:08+05:30",
  "count": 363,
  "jobs": [
   {
@@ -5383,22 +5383,6 @@
    "first_seen": "2026-11-18"
   },
   {
-   "id": "94789dbc79d4",
-   "title": "IN_Bosch Rexroth India_Engineer / Executive_Project Management",
-   "company": "Bosch Group",
-   "location": "Sanand, GJ, India",
-   "cities": [
-    "Other India"
-   ],
-   "role": "Operations & Supply Chain",
-   "level": "Early career",
-   "confidence": 0.9,
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161787824",
-   "source": "smartrecruiters",
-   "posted_at": "2026-11-16",
-   "first_seen": "2026-11-18"
-  },
-  {
    "id": "940a1fdfe4b9",
    "title": "System integration exhaust treatment",
    "company": "Bosch Group",
@@ -5733,6 +5717,22 @@
    "url": "https://www.rubrik.com/company/careers/departments/job.8166537?gh_jid=8166537",
    "source": "greenhouse",
    "posted_at": "2026-09-06",
+   "first_seen": "2026-11-18"
+  },
+  {
+   "id": "340379e96567",
+   "title": "Product Stability Test Engineer",
+   "company": "Bosch Group",
+   "location": "telangana, , India",
+   "cities": [
+    "Other India"
+   ],
+   "role": "Software Engineering",
+   "level": "Early career",
+   "confidence": 0.8,
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000147162938",
+   "source": "smartrecruiters",
+   "posted_at": "2026-09-03",
    "first_seen": "2026-11-18"
   },
   {
