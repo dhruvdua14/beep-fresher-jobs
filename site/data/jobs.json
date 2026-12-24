@@ -1,7 +1,55 @@
 {
- "updated_at": "2026-12-23T18:08+05:30",
- "count": 363,
+ "updated_at": "2026-12-24T14:14+05:30",
+ "count": 365,
  "jobs": [
+  {
+   "id": "1cd1f10a4287",
+   "title": "Global Payments - PA Level",
+   "company": "People First Consultants",
+   "location": "Chennai, Tamil Nadu, India",
+   "cities": [
+    "Chennai"
+   ],
+   "role": "Finance & Accounting",
+   "level": "Fresher",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/6019528794?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-24",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "f92ffb6c77f2",
+   "title": "Product Management Intern",
+   "company": "Rubrik Job Board",
+   "location": "Bangalore",
+   "cities": [
+    "Bengaluru"
+   ],
+   "role": "Product",
+   "level": "Internship",
+   "confidence": 0.9,
+   "url": "https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024",
+   "source": "greenhouse",
+   "posted_at": "2026-12-24",
+   "first_seen": "2026-11-18"
+  },
+  {
+   "id": "9638d654bb50",
+   "title": "Machine Operators / Helpers / Assistants - (Male/Freshers)",
+   "company": "Ayush",
+   "location": "Coimbatore, Tamil Nadu, India",
+   "cities": [
+    "Coimbatore"
+   ],
+   "role": "Operations & Supply Chain",
+   "level": "Fresher",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/6019309861?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-24",
+   "first_seen": "2026-11-18"
+  },
   {
    "id": "129be38550ad",
    "title": "Analyst, Employee Experience",
@@ -99,22 +147,6 @@
    "first_seen": "2026-12-23"
   },
   {
-   "id": "c30514f9ef15",
-   "title": "Apprentice - Data Operations Analyst",
-   "company": "NielsenIQ",
-   "location": "Vadodara, GJ, India",
-   "cities": [
-    "Other India"
-   ],
-   "role": "Data & Analytics",
-   "level": "Internship",
-   "confidence": 0.95,
-   "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000168516933",
-   "source": "smartrecruiters",
-   "posted_at": "2026-12-22",
-   "first_seen": "2026-12-22"
-  },
-  {
    "id": "fa4fbab76850",
    "title": "Technology Risk - Intern",
    "company": "BDO EDGE India Private Limited",
@@ -194,6 +226,22 @@
    "source": "adzuna",
    "posted_at": "2026-12-20",
    "first_seen": "2026-12-22"
+  },
+  {
+   "id": "143bfe4bbbc7",
+   "title": "Data Entry operator",
+   "company": "Happiest Resume",
+   "location": "Agra, Uttar Pradesh, India",
+   "cities": [
+    "Other India"
+   ],
+   "role": "Other",
+   "level": "Fresher",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/6012048197?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-20",
+   "first_seen": "2026-11-18"
   },
   {
    "id": "a21cc89d9a59",
@@ -307,6 +355,22 @@
    "source": "lever",
    "posted_at": "2026-12-18",
    "first_seen": "2026-12-18"
+  },
+  {
+   "id": "a0eb5931b242",
+   "title": "Freshers - Inside Sales",
+   "company": "Hello Mentor Private Limited",
+   "location": "Bangalore, Karnataka, India",
+   "cities": [
+    "Bengaluru"
+   ],
+   "role": "Sales & Business Development",
+   "level": "Fresher",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/6008323965?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-17",
+   "first_seen": "2026-12-24"
   },
   {
    "id": "cbddaa21e3ff",
@@ -468,6 +532,22 @@
    "source": "adzuna",
    "posted_at": "2026-12-17",
    "first_seen": "2026-12-17"
+  },
+  {
+   "id": "9662ef38852d",
+   "title": "Fresher with Good Comms",
+   "company": "ViralChilly: Create | Grow | Learn",
+   "location": "Jaipur, Rajasthan, India",
+   "cities": [
+    "Jaipur"
+   ],
+   "role": "Operations & Supply Chain",
+   "level": "Fresher",
+   "confidence": 0.8,
+   "url": "https://www.adzuna.in/details/6006341894?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-16",
+   "first_seen": "2026-12-24"
   },
   {
    "id": "7ed27e55c31e",
@@ -726,6 +806,22 @@
    "source": "adzuna",
    "posted_at": "2026-12-14",
    "first_seen": "2026-12-16"
+  },
+  {
+   "id": "21eca84d429c",
+   "title": "Support Executive (IT) â Freshers",
+   "company": "httpswwwicloudemscomvlog",
+   "location": "Pune, Maharashtra, India",
+   "cities": [
+    "Pune"
+   ],
+   "role": "Customer Success & Support",
+   "level": "Fresher",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/6002564305?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-13",
+   "first_seen": "2026-12-24"
   },
   {
    "id": "d71fefbef201",
@@ -5303,38 +5399,6 @@
    "first_seen": "2026-11-25"
   },
   {
-   "id": "24d7a3f59db6",
-   "title": "Trainee Stylist",
-   "company": "Keemti Gems & Jewellery Retail Limited",
-   "location": "India, India",
-   "cities": [
-    "Other India"
-   ],
-   "role": "Sales & Business Development",
-   "level": "Fresher",
-   "confidence": 0.7,
-   "url": "https://www.adzuna.in/details/5976267476?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-23",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "id": "e8ba26696ab3",
-   "title": "Odoo Functional Consultant - Intern",
-   "company": "VeeVee Infotech",
-   "location": "India, India",
-   "cities": [
-    "Other India"
-   ],
-   "role": "Consulting & Strategy",
-   "level": "Internship",
-   "confidence": 0.8,
-   "url": "https://www.adzuna.in/details/5976089562?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-23",
-   "first_seen": "2026-12-04"
-  },
-  {
    "id": "490bb1a7b5b2",
    "title": "Revenue Associate",
    "company": "NielsenIQ",
@@ -5412,38 +5476,6 @@
    "url": "https://jobs.smartrecruiters.com/Swiggy/6000000001576673",
    "source": "smartrecruiters",
    "posted_at": "2026-11-13",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "f92ffb6c77f2",
-   "title": "Product Management Intern",
-   "company": "Rubrik Job Board",
-   "location": "Bangalore",
-   "cities": [
-    "Bengaluru"
-   ],
-   "role": "Product",
-   "level": "Internship",
-   "confidence": 0.9,
-   "url": "https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283",
-   "source": "greenhouse",
-   "posted_at": "2026-11-04",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "08a1cdd8fe14",
-   "title": "Tele Sales Executive",
-   "company": "SWIGGY",
-   "location": "Kolkata, WB, India",
-   "cities": [
-    "Kolkata"
-   ],
-   "role": "Sales & Business Development",
-   "level": "Fresher",
-   "confidence": 0.9,
-   "url": "https://jobs.smartrecruiters.com/Swiggy/6000000001545481",
-   "source": "smartrecruiters",
-   "posted_at": "2026-11-03",
    "first_seen": "2026-11-18"
   },
   {
