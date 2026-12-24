@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-24T14:14+05:30",
- "count": 365,
+ "updated_at": "2026-12-24T18:15+05:30",
+ "count": 364,
  "jobs": [
   {
    "id": "1cd1f10a4287",
@@ -5781,22 +5781,6 @@
    "url": "https://jobs.lever.co/paytm/20d54134-b6e5-4816-8da9-42e3a3ed8f57",
    "source": "lever",
    "posted_at": "2026-08-27",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "b13daaf5fac8",
-   "title": "Industrial Trainee - Finance & Accounting",
-   "company": "Sigmoid",
-   "location": "Bengaluru, Karnataka, India",
-   "cities": [
-    "Bengaluru"
-   ],
-   "role": "Finance & Accounting",
-   "level": "Internship",
-   "confidence": 0.9,
-   "url": "https://job-boards.greenhouse.io/sigmoid/jobs/8713069002",
-   "source": "greenhouse",
-   "posted_at": "2026-08-14",
    "first_seen": "2026-11-18"
   },
   {
