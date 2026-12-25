@@ -1,7 +1,71 @@
 {
- "updated_at": "2026-12-24T18:15+05:30",
- "count": 364,
+ "updated_at": "2026-12-25T14:24+05:30",
+ "count": 384,
  "jobs": [
+  {
+   "id": "4cd43be27b81",
+   "title": "Sales Intern",
+   "company": "Versatile.club",
+   "location": "India, India",
+   "cities": [
+    "Remote"
+   ],
+   "role": "Sales & Business Development",
+   "level": "Internship",
+   "confidence": 1.0,
+   "url": "https://www.adzuna.in/details/6020363535?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-25",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "f7ec5b6fe24a",
+   "title": "GRC Intern",
+   "company": "Arohana Tech Solutions Private Limited",
+   "location": "Bangalore, Karnataka, India",
+   "cities": [
+    "Bengaluru"
+   ],
+   "role": "Consulting & Strategy",
+   "level": "Internship",
+   "confidence": 0.8,
+   "url": "https://www.adzuna.in/details/6020363569?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-25",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "9ccca5c54434",
+   "title": "Bioinformatics Intern",
+   "company": "HaystackAnalytics Pvt Ltd",
+   "location": "Navi Mumbai, Maharashtra, India",
+   "cities": [
+    "Mumbai"
+   ],
+   "role": "Other",
+   "level": "Internship",
+   "confidence": 0.8,
+   "url": "https://www.adzuna.in/details/6019327964?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-24",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "755e89802526",
+   "title": "HR Intern",
+   "company": "367 agency",
+   "location": "Nsg Camp Manesar, Gurgaon, India",
+   "cities": [
+    "Remote"
+   ],
+   "role": "HR & Recruiting",
+   "level": "Internship",
+   "confidence": 1.0,
+   "url": "https://www.adzuna.in/details/6019410749?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-24",
+   "first_seen": "2026-12-25"
+  },
   {
    "id": "1cd1f10a4287",
    "title": "Global Payments - PA Level",
@@ -17,22 +81,6 @@
    "source": "adzuna",
    "posted_at": "2026-12-24",
    "first_seen": "2026-12-24"
-  },
-  {
-   "id": "f92ffb6c77f2",
-   "title": "Product Management Intern",
-   "company": "Rubrik Job Board",
-   "location": "Bangalore",
-   "cities": [
-    "Bengaluru"
-   ],
-   "role": "Product",
-   "level": "Internship",
-   "confidence": 0.9,
-   "url": "https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024",
-   "source": "greenhouse",
-   "posted_at": "2026-12-24",
-   "first_seen": "2026-11-18"
   },
   {
    "id": "9638d654bb50",
@@ -51,6 +99,70 @@
    "first_seen": "2026-11-18"
   },
   {
+   "id": "1316662872b6",
+   "title": "Product Intern",
+   "company": "Manatal Tech Team Account ",
+   "location": "Bangalore, Karnataka, India",
+   "cities": [
+    "Bengaluru"
+   ],
+   "role": "Software Engineering",
+   "level": "Internship",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/6018094114?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-23",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "76b4b55a4282",
+   "title": "Embedded Intern",
+   "company": "Analog Devices",
+   "location": "India, India",
+   "cities": [
+    "Remote"
+   ],
+   "role": "Core Engineering",
+   "level": "Internship",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/6018608425?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-23",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "369e94dae5b1",
+   "title": "University Intern",
+   "company": "Marriott Hotels Resorts",
+   "location": "Jaipur, Rajasthan, India",
+   "cities": [
+    "Jaipur"
+   ],
+   "role": "Operations & Supply Chain",
+   "level": "Internship",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/6018606358?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-23",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "b40f0ad437cc",
+   "title": "MIS Intern",
+   "company": "Vecmocon",
+   "location": "India, India",
+   "cities": [
+    "Remote"
+   ],
+   "role": "Data & Analytics",
+   "level": "Internship",
+   "confidence": 0.8,
+   "url": "https://www.adzuna.in/details/6018605438?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-23",
+   "first_seen": "2026-12-25"
+  },
+  {
    "id": "129be38550ad",
    "title": "Analyst, Employee Experience",
    "company": "NielsenIQ",
@@ -65,6 +177,38 @@
    "source": "smartrecruiters",
    "posted_at": "2026-12-23",
    "first_seen": "2026-12-23"
+  },
+  {
+   "id": "d4d99d4a9d16",
+   "title": "Apprentice- Procurement",
+   "company": "Innovaccer Analytics",
+   "location": "India, India",
+   "cities": [
+    "Remote"
+   ],
+   "role": "Operations & Supply Chain",
+   "level": "Internship",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/6016958794?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-22",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "1892f26ab210",
+   "title": "HR Intern",
+   "company": "the Opportunity",
+   "location": "Haryana, India, India",
+   "cities": [
+    "Remote"
+   ],
+   "role": "HR & Recruiting",
+   "level": "Internship",
+   "confidence": 1.0,
+   "url": "https://www.adzuna.in/details/6017333932?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-22",
+   "first_seen": "2026-12-25"
   },
   {
    "id": "cccb0ed056fa",
@@ -163,6 +307,22 @@
    "first_seen": "2026-12-22"
   },
   {
+   "id": "3aa5dc980414",
+   "title": "Sales Intern",
+   "company": "The Muthoot Group",
+   "location": "Indore, Madhya Pradesh, India",
+   "cities": [
+    "Indore"
+   ],
+   "role": "Sales & Business Development",
+   "level": "Internship",
+   "confidence": 1.0,
+   "url": "https://www.adzuna.in/details/6012337442?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-20",
+   "first_seen": "2026-12-25"
+  },
+  {
    "id": "8ee02c41715a",
    "title": "Trainee, Inventory Management",
    "company": "Saks",
@@ -244,6 +404,38 @@
    "first_seen": "2026-11-18"
   },
   {
+   "id": "d5795c73efd4",
+   "title": "Copywriter Intern",
+   "company": "Fruitbowl Digital",
+   "location": "Mumbai, Maharashtra, India",
+   "cities": [
+    "Mumbai"
+   ],
+   "role": "Content & Communications",
+   "level": "Internship",
+   "confidence": 1.0,
+   "url": "https://www.adzuna.in/details/6010586439?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-19",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "019404a4631b",
+   "title": "Marketing Intern",
+   "company": "Jar",
+   "location": "Adugodi, Bangalore, India",
+   "cities": [
+    "Bengaluru"
+   ],
+   "role": "Marketing",
+   "level": "Internship",
+   "confidence": 1.0,
+   "url": "https://www.adzuna.in/details/6010060094?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-19",
+   "first_seen": "2026-12-25"
+  },
+  {
    "id": "a21cc89d9a59",
    "title": "Trainee Security Analyst",
    "company": "ProArch",
@@ -290,6 +482,22 @@
    "source": "adzuna",
    "posted_at": "2026-12-19",
    "first_seen": "2026-11-18"
+  },
+  {
+   "id": "f1015fb6c4fd",
+   "title": "Inventory Intern",
+   "company": "Wildship Enterprises Private Limited",
+   "location": "Mumbai, Maharashtra, India",
+   "cities": [
+    "Mumbai"
+   ],
+   "role": "Operations & Supply Chain",
+   "level": "Internship",
+   "confidence": 1.0,
+   "url": "https://www.adzuna.in/details/6009134220?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-18",
+   "first_seen": "2026-12-25"
   },
   {
    "id": "e4530dd922e4",
@@ -355,6 +563,38 @@
    "source": "lever",
    "posted_at": "2026-12-18",
    "first_seen": "2026-12-18"
+  },
+  {
+   "id": "52679187e680",
+   "title": "PPC Intern",
+   "company": "ViralChilly",
+   "location": "Sanganer, Jaipur, India",
+   "cities": [
+    "Jaipur"
+   ],
+   "role": "Marketing",
+   "level": "Internship",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/6009128265?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-18",
+   "first_seen": "2026-11-18"
+  },
+  {
+   "id": "4befa1dc6d17",
+   "title": "Intern- Finance",
+   "company": "THF",
+   "location": "Alwar, Rajasthan, India",
+   "cities": [
+    "Other India"
+   ],
+   "role": "Finance & Accounting",
+   "level": "Internship",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/6008603889?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-17",
+   "first_seen": "2026-12-25"
   },
   {
    "id": "a0eb5931b242",
@@ -534,6 +774,22 @@
    "first_seen": "2026-12-17"
   },
   {
+   "id": "385c6cde3bde",
+   "title": "QA Intern",
+   "company": "Hancod Digital",
+   "location": "India, India",
+   "cities": [
+    "Remote"
+   ],
+   "role": "Software Engineering",
+   "level": "Internship",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/6005801665?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-16",
+   "first_seen": "2026-12-25"
+  },
+  {
    "id": "9662ef38852d",
    "title": "Fresher with Good Comms",
    "company": "ViralChilly: Create | Grow | Learn",
@@ -678,6 +934,38 @@
    "source": "lever",
    "posted_at": "2026-12-16",
    "first_seen": "2026-12-16"
+  },
+  {
+   "id": "89b0db8c74e9",
+   "title": "HR Intern",
+   "company": "TALENT TRIBE CONSULTING INTERNATIONAL",
+   "location": "Chintadripet, Chennai, India",
+   "cities": [
+    "Chennai"
+   ],
+   "role": "HR & Recruiting",
+   "level": "Internship",
+   "confidence": 1.0,
+   "url": "https://www.adzuna.in/details/6004109676?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-15",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "c73c980f897a",
+   "title": "AI Intern - 6 Months Onsite Internship",
+   "company": "Seekho",
+   "location": "Kenchanahalli, Bangalore, India",
+   "cities": [
+    "Bengaluru"
+   ],
+   "role": "AI / ML",
+   "level": "Internship",
+   "confidence": 1.0,
+   "url": "https://www.adzuna.in/details/6004731886?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-15",
+   "first_seen": "2026-12-25"
   },
   {
    "id": "da5438b4db4a",
@@ -1096,6 +1384,22 @@
    "first_seen": "2026-11-18"
   },
   {
+   "id": "fc97e94e4674",
+   "title": "Product Intern",
+   "company": "EnglishBhashi",
+   "location": "Bangalore, Karnataka, India",
+   "cities": [
+    "Bengaluru"
+   ],
+   "role": "Product",
+   "level": "Internship",
+   "confidence": 1.0,
+   "url": "https://www.adzuna.in/details/5998961167?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-11",
+   "first_seen": "2026-12-25"
+  },
+  {
    "id": "52e9babced39",
    "title": "Institutional Outreach Intern",
    "company": "Learning in Geography, Humanities, Technology and Science ",
@@ -1270,6 +1574,22 @@
    "source": "adzuna",
    "posted_at": "2026-12-11",
    "first_seen": "2026-11-18"
+  },
+  {
+   "id": "759004a5e165",
+   "title": "Devops Intern",
+   "company": "Training Basket",
+   "location": "Ator Nagla, Ghaziabad, India",
+   "cities": [
+    "Other India"
+   ],
+   "role": "Software Engineering",
+   "level": "Internship",
+   "confidence": 1.0,
+   "url": "https://www.adzuna.in/details/5996474849?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-10",
+   "first_seen": "2026-12-25"
   },
   {
    "id": "caaef186c47a",
@@ -1706,6 +2026,22 @@
    "first_seen": "2026-11-25"
   },
   {
+   "id": "307407b9b79e",
+   "title": "Growth Intern",
+   "company": "Jar",
+   "location": "Adugodi, Bangalore, India",
+   "cities": [
+    "Bengaluru"
+   ],
+   "role": "Marketing",
+   "level": "Internship",
+   "confidence": 1.0,
+   "url": "https://www.adzuna.in/details/5996204700?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-09",
+   "first_seen": "2026-12-25"
+  },
+  {
    "id": "2c0e2ae5c631",
    "title": "HR Trainee",
    "company": "Sid's Farm",
@@ -1945,6 +2281,22 @@
    "source": "adzuna",
    "posted_at": "2026-12-09",
    "first_seen": "2026-12-09"
+  },
+  {
+   "id": "4ff6de57b4c6",
+   "title": "HR Internship",
+   "company": "Redient Security",
+   "location": "India, India",
+   "cities": [
+    "Other India"
+   ],
+   "role": "HR & Recruiting",
+   "level": "Internship",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/5995403667?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-09",
+   "first_seen": "2026-11-19"
   },
   {
    "id": "f406ffd51bf9",
@@ -2411,6 +2763,54 @@
    "first_seen": "2026-12-07"
   },
   {
+   "id": "35681302e549",
+   "title": "HR Intern",
+   "company": "HOWL Digital",
+   "location": "Mumbai, Maharashtra, India",
+   "cities": [
+    "Mumbai"
+   ],
+   "role": "HR & Recruiting",
+   "level": "Internship",
+   "confidence": 1.0,
+   "url": "https://www.adzuna.in/details/5990448245?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-05",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "8a704658c652",
+   "title": "Intern – DPEx",
+   "company": "Campus Referral",
+   "location": "India, India",
+   "cities": [
+    "Remote"
+   ],
+   "role": "Data & Analytics",
+   "level": "Internship",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/5990296039?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-05",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "02add4e9a302",
+   "title": "Finance Intern (6 months Internship)",
+   "company": "Whatfix",
+   "location": "Cahmrajendrapet, Bangalore, India",
+   "cities": [
+    "Bengaluru"
+   ],
+   "role": "Finance & Accounting",
+   "level": "Internship",
+   "confidence": 1.0,
+   "url": "https://www.adzuna.in/details/5991347263?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-05",
+   "first_seen": "2026-12-25"
+  },
+  {
    "id": "2bdb25cad760",
    "title": "Fullstack AI Intern",
    "company": "MNR Technologies Global Private Limited",
@@ -2859,6 +3259,38 @@
    "source": "adzuna",
    "posted_at": "2026-12-04",
    "first_seen": "2026-11-18"
+  },
+  {
+   "id": "548355979ac1",
+   "title": "Legal Intern",
+   "company": "Genrobotic Innovations Private Limited",
+   "location": "Thiruvananthapuram, Kerala, India",
+   "cities": [
+    "Thiruvananthapuram"
+   ],
+   "role": "Other",
+   "level": "Internship",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/5987232874?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "0a128e6103bb",
+   "title": "Tech Intern",
+   "company": "Synoriq",
+   "location": "Sanganer, Jaipur, India",
+   "cities": [
+    "Jaipur"
+   ],
+   "role": "Software Engineering",
+   "level": "Internship",
+   "confidence": 1.0,
+   "url": "https://www.adzuna.in/details/5986637390?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "first_seen": "2026-12-25"
   },
   {
    "id": "3d51242d3be6",
@@ -3339,6 +3771,22 @@
    "source": "smartrecruiters",
    "posted_at": "2026-12-02",
    "first_seen": "2026-11-18"
+  },
+  {
+   "id": "b324bb906875",
+   "title": "Marketing Intern",
+   "company": "Sun360",
+   "location": "Vasco da Gama, South Goa, India",
+   "cities": [
+    "Other India"
+   ],
+   "role": "Marketing",
+   "level": "Internship",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/5984730032?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-01",
+   "first_seen": "2026-12-25"
   },
   {
    "id": "1db01a222207",
@@ -4094,6 +4542,22 @@
    "first_seen": "2026-11-18"
   },
   {
+   "id": "fa3731e391c3",
+   "title": "Social Media Intern (Internship PPO)",
+   "company": "Outbox Labs",
+   "location": "Bangalore, Karnataka, India",
+   "cities": [
+    "Bengaluru"
+   ],
+   "role": "Marketing",
+   "level": "Internship",
+   "confidence": 1.0,
+   "url": "https://www.adzuna.in/details/5980341277?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-11-27",
+   "first_seen": "2026-12-25"
+  },
+  {
    "id": "36fae4606a79",
    "title": "BDE (FRESHER)",
    "company": "Mindtel",
@@ -4365,6 +4829,22 @@
    "source": "adzuna",
    "posted_at": "2026-11-27",
    "first_seen": "2026-11-18"
+  },
+  {
+   "id": "c310bf8ef1e2",
+   "title": "Management Trainee (Freshers) - RCM US Healthcare",
+   "company": "Neolytix",
+   "location": "India, India",
+   "cities": [
+    "Gurugram"
+   ],
+   "role": "Operations & Supply Chain",
+   "level": "Fresher",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/5979862331?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-11-26",
+   "first_seen": "2026-12-25"
   },
   {
    "id": "ddf7dee3deb0",
@@ -4749,6 +5229,22 @@
    "source": "adzuna",
    "posted_at": "2026-11-26",
    "first_seen": "2026-11-18"
+  },
+  {
+   "id": "32519049ef7d",
+   "title": "Finance Intern",
+   "company": "Marriott",
+   "location": "Belgaum, Karnataka, India",
+   "cities": [
+    "Other India"
+   ],
+   "role": "Finance & Accounting",
+   "level": "Internship",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/5978014103?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-11-25",
+   "first_seen": "2026-12-25"
   },
   {
    "id": "4c82eab441f8",
@@ -5206,199 +5702,6 @@
    "first_seen": "2026-11-18"
   },
   {
-   "id": "565df8642b3b",
-   "title": "Trainee - Associate",
-   "company": "Varun Beverages",
-   "location": "Nuh, Mewat, India",
-   "cities": [
-    "Other India"
-   ],
-   "role": "Core Engineering",
-   "level": "Internship",
-   "confidence": 0.8,
-   "url": "https://www.adzuna.in/details/5977327530?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-24",
-   "first_seen": "2026-12-23"
-  },
-  {
-   "id": "91028716664c",
-   "title": "Human Resource Trainee",
-   "company": "HaystackAnalytics Pvt Ltd",
-   "location": "Navi Mumbai, Maharashtra, India",
-   "cities": [
-    "Mumbai"
-   ],
-   "role": "HR & Recruiting",
-   "level": "Internship",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5976703896?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-24",
-   "first_seen": "2026-12-11"
-  },
-  {
-   "id": "ae10a44a32f4",
-   "title": "Junior Marketplace",
-   "company": "Encompass",
-   "location": "Mumbai, Maharashtra, India",
-   "cities": [
-    "Mumbai"
-   ],
-   "role": "Other",
-   "level": "Fresher",
-   "confidence": 0.7,
-   "url": "https://www.adzuna.in/details/5976703407?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-24",
-   "first_seen": "2026-12-08"
-  },
-  {
-   "id": "63f6b7feca1b",
-   "title": "HR Intern",
-   "company": "Rezo.ai",
-   "location": "Noida, Ghaziabad, India",
-   "cities": [
-    "Noida",
-    "Other India"
-   ],
-   "role": "HR & Recruiting",
-   "level": "Internship",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5976572315?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-24",
-   "first_seen": "2026-12-07"
-  },
-  {
-   "id": "ac7921f044f3",
-   "title": "Trainee- Chemist",
-   "company": "Varun Beverages",
-   "location": "Nuh, Mewat, India",
-   "cities": [
-    "Other India"
-   ],
-   "role": "Core Engineering",
-   "level": "Fresher",
-   "confidence": 0.7,
-   "url": "https://www.adzuna.in/details/5977338373?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-24",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "id": "9d035d1cb057",
-   "title": "SEO Intern",
-   "company": "Bynry",
-   "location": "Pune, Maharashtra, India",
-   "cities": [
-    "Pune"
-   ],
-   "role": "Marketing",
-   "level": "Internship",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5976703997?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-24",
-   "first_seen": "2026-12-04"
-  },
-  {
-   "id": "20b502c2dce9",
-   "title": "Management Trainee (Freshers) - RCM US Healthcare",
-   "company": "Neolytix",
-   "location": "Industrial Complex Dundahera, Gurgaon, India",
-   "cities": [
-    "Gurugram"
-   ],
-   "role": "Operations & Supply Chain",
-   "level": "Fresher",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5977379893?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-24",
-   "first_seen": "2026-11-26"
-  },
-  {
-   "id": "2140b591cdbc",
-   "title": "Procurement Apprentice",
-   "company": "ESTÉE LAUDER COMPANIES",
-   "location": "Mumbai, Maharashtra, India",
-   "cities": [
-    "Mumbai"
-   ],
-   "role": "Operations & Supply Chain",
-   "level": "Internship",
-   "confidence": 1.0,
-   "url": "https://www.adzuna.in/details/5976742314?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-24",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "id": "b01c7d5f2e43",
-   "title": "Finance Apprentice",
-   "company": "ESTÉE LAUDER COMPANIES",
-   "location": "Mumbai, Maharashtra, India",
-   "cities": [
-    "Mumbai"
-   ],
-   "role": "Finance & Accounting",
-   "level": "Internship",
-   "confidence": 1.0,
-   "url": "https://www.adzuna.in/details/5976742316?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-24",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "id": "f3384fd6512b",
-   "title": "Finance Intern",
-   "company": "Marriott Hotels Resorts",
-   "location": "Belgaum, Karnataka, India",
-   "cities": [
-    "Other India"
-   ],
-   "role": "Finance & Accounting",
-   "level": "Internship",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5977324544?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-24",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "id": "feb5c319f301",
-   "title": "Apprentice, CA",
-   "company": "MUFG Pension & Market Services",
-   "location": "India, India",
-   "cities": [
-    "Other India"
-   ],
-   "role": "Finance & Accounting",
-   "level": "Internship",
-   "confidence": 1.0,
-   "url": "https://www.adzuna.in/details/5977327725?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-24",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "id": "477e73704198",
-   "title": "Sales Intern",
-   "company": "CredX",
-   "location": "Hyderabad, Telangana, India",
-   "cities": [
-    "Hyderabad"
-   ],
-   "role": "Sales & Business Development",
-   "level": "Internship",
-   "confidence": 1.0,
-   "url": "https://www.adzuna.in/details/5977136600?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-24",
-   "first_seen": "2026-11-25"
-  },
-  {
    "id": "490bb1a7b5b2",
    "title": "Revenue Associate",
    "company": "NielsenIQ",
@@ -5476,6 +5779,22 @@
    "url": "https://jobs.smartrecruiters.com/Swiggy/6000000001576673",
    "source": "smartrecruiters",
    "posted_at": "2026-11-13",
+   "first_seen": "2026-11-18"
+  },
+  {
+   "id": "f92ffb6c77f2",
+   "title": "Product Management Intern",
+   "company": "Rubrik Job Board",
+   "location": "Bangalore",
+   "cities": [
+    "Bengaluru"
+   ],
+   "role": "Product",
+   "level": "Internship",
+   "confidence": 0.9,
+   "url": "https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283",
+   "source": "greenhouse",
+   "posted_at": "2026-11-04",
    "first_seen": "2026-11-18"
   },
   {
