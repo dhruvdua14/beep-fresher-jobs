@@ -1,7 +1,7 @@
 {
  "answered": {
   "greenhouse:acko": 0,
-  "greenhouse:agoda": 296,
+  "greenhouse:agoda": 295,
   "greenhouse:airbnb": 198,
   "greenhouse:airtribe": 0,
   "greenhouse:ajio": 0,
@@ -170,7 +170,7 @@
   "greenhouse:pharmeasy": 0,
   "greenhouse:phonepe": 0,
   "greenhouse:physicswallah": 0,
-  "greenhouse:pinterest": 139,
+  "greenhouse:pinterest": 135,
   "greenhouse:plivo": 0,
   "greenhouse:plum": 0,
   "greenhouse:pocketfm": 0,
@@ -194,7 +194,7 @@
   "greenhouse:rooter": 0,
   "greenhouse:rubrik": 234,
   "greenhouse:sahaj": 0,
-  "greenhouse:samsara": 308,
+  "greenhouse:samsara": 311,
   "greenhouse:sarvam": 0,
   "greenhouse:sarvam-ai": 0,
   "greenhouse:scaler": 0,
@@ -583,7 +583,7 @@
   "ashby:coindcx": 0,
   "ashby:coinswitch": 0,
   "ashby:commvault": 0,
-  "ashby:composio": 19,
+  "ashby:composio": 18,
   "ashby:confluent": 0,
   "ashby:coverfox": 0,
   "ashby:cred": 0,
@@ -880,7 +880,7 @@
   "smartrecruiters:Turing": 0,
   "smartrecruiters:BrowserStack": 0,
   "smartrecruiters:Paytm": 0,
-  "smartrecruiters:Swiggy": 123,
+  "smartrecruiters:Swiggy": 120,
   "smartrecruiters:Zomato": 0,
   "smartrecruiters:Myntra": 0,
   "workable:razorpay": 0,
@@ -927,8 +927,8 @@
    11
   ],
   [
-   "adzuna:2coms",
-   6
+   "adzuna:The Muthoot Group",
+   5
   ],
   [
    "adzuna:Piramal Pharma",
@@ -943,11 +943,11 @@
    5
   ],
   [
-   "smartrecruiters:NielsenIQ",
+   "adzuna:Marriott",
    4
   ],
   [
-   "adzuna:The Muthoot Group",
+   "smartrecruiters:NielsenIQ",
    4
   ],
   [
@@ -968,10 +968,6 @@
   ],
   [
    "adzuna:PricewaterhouseCoopers",
-   3
-  ],
-  [
-   "adzuna:ViralChilly",
    3
   ],
   [
@@ -1007,7 +1003,15 @@
    3
   ],
   [
-   "adzuna:HaystackAnalytics Pvt Ltd",
+   "smartrecruiters:SWIGGY",
+   2
+  ],
+  [
+   "adzuna:Arohana Tech Solutions Private Limited",
+   2
+  ],
+  [
+   "greenhouse:Rubrik Job Board",
    2
   ],
   [
@@ -1024,6 +1028,14 @@
   ],
   [
    "adzuna:Jar",
+   2
+  ],
+  [
+   "adzuna:ViralChilly",
+   2
+  ],
+  [
+   "adzuna:LeadIAS Private Limited",
    2
   ],
   [
@@ -1056,10 +1068,6 @@
   ],
   [
    "adzuna:Scripbox",
-   2
-  ],
-  [
-   "adzuna:Marriott",
    2
   ],
   [
@@ -1151,15 +1159,7 @@
    2
   ],
   [
-   "adzuna:Clinogenesis Research Institute",
-   2
-  ],
-  [
    "lever:Hevodata",
-   2
-  ],
-  [
-   "greenhouse:Rubrik Job Board",
    2
   ],
   [
@@ -1171,7 +1171,15 @@
    1
   ],
   [
-   "adzuna:Arohana Tech Solutions Private Limited",
+   "adzuna:Cube84",
+   1
+  ],
+  [
+   "adzuna:Tushar Trans Equipment Pvt. Ltd.",
+   1
+  ],
+  [
+   "adzuna:HaystackAnalytics Pvt Ltd",
    1
   ],
   [
@@ -1180,6 +1188,14 @@
   ],
   [
    "adzuna:People First Consultants",
+   1
+  ],
+  [
+   "adzuna:Elanco",
+   1
+  ],
+  [
+   "adzuna:Octa Byte AI Pvt Ltd",
    1
   ],
   [
@@ -1223,6 +1239,10 @@
    1
   ],
   [
+   "adzuna:Toshbro Medicals",
+   1
+  ],
+  [
    "adzuna:Saks",
    1
   ],
@@ -1236,6 +1256,10 @@
   ],
   [
    "adzuna:Armstrong Fluid Technology",
+   1
+  ],
+  [
+   "adzuna:TestHiring",
    1
   ],
   [
@@ -1260,6 +1284,14 @@
   ],
   [
    "adzuna:embIND Embitel Technologies",
+   1
+  ],
+  [
+   "adzuna:Guidehouse",
+   1
+  ],
+  [
+   "adzuna:Actide International",
    1
   ],
   [
@@ -1288,6 +1320,10 @@
   ],
   [
    "adzuna:OneData Software Solutions",
+   1
+  ],
+  [
+   "adzuna:POORNATHA",
    1
   ],
   [
@@ -1327,6 +1363,10 @@
    1
   ],
   [
+   "adzuna:Mouser",
+   1
+  ],
+  [
    "adzuna:TALENT TRIBE CONSULTING INTERNATIONAL",
    1
   ],
@@ -1351,6 +1391,10 @@
    1
   ],
   [
+   "adzuna:Amex",
+   1
+  ],
+  [
    "adzuna:httpswwwicloudemscomvlog",
    1
   ],
@@ -1372,6 +1416,10 @@
   ],
   [
    "adzuna:propkarmaa",
+   1
+  ],
+  [
+   "adzuna:Momentive",
    1
   ],
   [
@@ -1439,6 +1487,10 @@
    1
   ],
   [
+   "adzuna:RECEX",
+   1
+  ],
+  [
    "adzuna:Great Developers Info Tech Pvt Ltd",
    1
   ],
@@ -1484,6 +1536,14 @@
   ],
   [
    "greenhouse:Stripe",
+   1
+  ],
+  [
+   "adzuna:Jaipur Trunks Private Limited",
+   1
+  ],
+  [
+   "adzuna:Cyces Innovation Labs LLP",
    1
   ],
   [
@@ -1567,6 +1627,10 @@
    1
   ],
   [
+   "adzuna:Sisco Jobs",
+   1
+  ],
+  [
    "adzuna:Navrang HR Solutions",
    1
   ],
@@ -1612,6 +1676,10 @@
   ],
   [
    "adzuna:Ingeniworx Business Solutions",
+   1
+  ],
+  [
+   "adzuna:Heads Up For Tails",
    1
   ],
   [
@@ -1692,6 +1760,10 @@
   ],
   [
    "adzuna:Anaxee Digital Runners",
+   1
+  ],
+  [
+   "adzuna:T & M Services Consulting Private Limited",
    1
   ],
   [
@@ -1871,6 +1943,10 @@
    1
   ],
   [
+   "adzuna:2coms",
+   1
+  ],
+  [
    "adzuna:Delveio Consulting",
    1
   ],
@@ -1944,78 +2020,6 @@
   ],
   [
    "adzuna:Prithvi Inner Wears",
-   1
-  ],
-  [
-   "adzuna:Burns & McDonnell",
-   1
-  ],
-  [
-   "adzuna:Chaosology Technologies Private Limited",
-   1
-  ],
-  [
-   "adzuna:ESTÉE LAUDER COMPANIES",
-   1
-  ],
-  [
-   "adzuna:Kumar and raj",
-   1
-  ],
-  [
-   "adzuna:Datavail Infotech",
-   1
-  ],
-  [
-   "adzuna:Team Everest",
-   1
-  ],
-  [
-   "adzuna:HireRight",
-   1
-  ],
-  [
-   "adzuna:Wabtec Corporation",
-   1
-  ],
-  [
-   "adzuna:Kapstag Workforce Solutions Private Limited",
-   1
-  ],
-  [
-   "adzuna:POORNATHA",
-   1
-  ],
-  [
-   "adzuna:Cornerstone OnDemand",
-   1
-  ],
-  [
-   "adzuna:MSD",
-   1
-  ],
-  [
-   "adzuna:Medpace",
-   1
-  ],
-  [
-   "adzuna:CloudThat",
-   1
-  ],
-  [
-   "adzuna:Vizmo",
-   1
-  ],
-  [
-   "adzuna:Freight Tiger",
-   1
-  ],
-  [
-   "adzuna:Adaan",
-   1
-  ],
-  [
-   "smartrecruiters:SWIGGY",
    1
   ],
   [
