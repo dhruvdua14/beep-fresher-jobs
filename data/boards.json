@@ -880,7 +880,7 @@
   "smartrecruiters:Turing": 0,
   "smartrecruiters:BrowserStack": 0,
   "smartrecruiters:Paytm": 0,
-  "smartrecruiters:Swiggy": 120,
+  "smartrecruiters:Swiggy": 121,
   "smartrecruiters:Zomato": 0,
   "smartrecruiters:Myntra": 0,
   "workable:razorpay": 0,
@@ -1008,10 +1008,6 @@
   ],
   [
    "adzuna:Arohana Tech Solutions Private Limited",
-   2
-  ],
-  [
-   "greenhouse:Rubrik Job Board",
    2
   ],
   [
@@ -1160,6 +1156,10 @@
   ],
   [
    "lever:Hevodata",
+   2
+  ],
+  [
+   "greenhouse:Rubrik Job Board",
    2
   ],
   [
