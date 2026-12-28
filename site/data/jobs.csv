@@ -1,5 +1,6 @@
 id,title,company,location,cities,role,level,confidence,url,source,posted_at,first_seen
 12b79859fd52,Customer Experience Intern,Sarvam,Bengaluru,Bengaluru,Customer Success & Support,Internship,1.0,https://jobs.ashbyhq.com/sarvam/9b015b98-4dc8-4e28-9ea8-15152157a87e,ashby,2026-12-28,2026-12-28
+22382f18a440,Collections Analyst 1,Experian,"Hyderabad, , India",Hyderabad,Finance & Accounting,Early career,1.0,https://jobs.smartrecruiters.com/Experian/744000169108599,smartrecruiters,2026-12-28,2026-12-28
 bf303ece07c0,Data Engineers (Fresher),Blumetra,"Hyderabad, Telangana, India",Hyderabad,Data & Analytics,Fresher,1.0,https://www.adzuna.in/details/6023134887?utm_medium=api&utm_source=fe7c6c25,adzuna,2026-12-28,2026-12-28
 36017df95244,Backend Developer (Fresher),MailerMen,"Ahmedabad, Gujarat, India",Ahmedabad,Software Engineering,Fresher,1.0,https://www.adzuna.in/details/6022977538?utm_medium=api&utm_source=fe7c6c25,adzuna,2026-12-28,2026-12-28
 e55bd04d6f34,Digital Marketing Intern,Solvative,"Ahmedabad, Gujarat, India",Remote,Marketing,Internship,1.0,https://www.adzuna.in/details/6021129117?utm_medium=api&utm_source=fe7c6c25,adzuna,2026-12-26,2026-12-28
@@ -17,6 +18,7 @@ b21db94e12d4,Mechanical Engineer Fresher,Tushar Trans Equipment Pvt. Ltd.,"Vadod
 755e89802526,HR Intern,367 agency,"Nsg Camp Manesar, Gurgaon, India",Remote,HR & Recruiting,Internship,1.0,https://www.adzuna.in/details/6019410749?utm_medium=api&utm_source=fe7c6c25,adzuna,2026-12-24,2026-12-25
 1cd1f10a4287,Global Payments - PA Level,People First Consultants,"Chennai, Tamil Nadu, India",Chennai,Finance & Accounting,Fresher,0.9,https://www.adzuna.in/details/6019528794?utm_medium=api&utm_source=fe7c6c25,adzuna,2026-12-24,2026-12-24
 90ecd4cb863d,We Are Hiring Billing Executive,Global Job Placement,"Morbi, Rajkot, India",Other India,Finance & Accounting,Fresher,0.8,https://www.adzuna.in/details/6020018594?utm_medium=api&utm_source=fe7c6c25,adzuna,2026-12-24,2026-11-27
+f92ffb6c77f2,Product Management Intern,Rubrik Job Board,Bangalore,Bengaluru,Product,Internship,0.9,https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024,greenhouse,2026-12-24,2026-11-18
 9638d654bb50,Machine Operators / Helpers / Assistants - (Male/Freshers),Ayush,"Coimbatore, Tamil Nadu, India",Coimbatore,Operations & Supply Chain,Fresher,0.9,https://www.adzuna.in/details/6019309861?utm_medium=api&utm_source=fe7c6c25,adzuna,2026-12-24,2026-11-18
 331832382da3,Apprentice,OSTTRA,"India, India",Other India,Other,Internship,0.7,https://www.adzuna.in/details/6018583397?utm_medium=api&utm_source=fe7c6c25,adzuna,2026-12-23,2026-12-28
 7d12727f46bf,Sales & Business Development Intern,Edzo,"Bangalore, Karnataka, India",Bengaluru,Sales & Business Development,Internship,1.0,https://www.adzuna.in/details/6017790251?utm_medium=api&utm_source=fe7c6c25,adzuna,2026-12-23,2026-12-28
@@ -353,7 +355,6 @@ f1cf1155ee34,Graduate Engineer – Electronics & Communication,Mepa2z Llp,"Delhi
 f3cd91feca33,Associate SDE,Hevodata,"Bangalore, India",Bengaluru,Software Engineering,Fresher,0.9,https://jobs.lever.co/hevodata/4eccaf98-ba19-42ea-b040-e0976d4dadfe,lever,2026-11-18,2026-11-19
 cf13d919a354,IN_Bosch Rexroth India_Engineer / Executive _ Engineering Change Management & Project Co-ordination,Bosch Group,"Sanand, GJ, India",Other India,Core Engineering,Early career,0.9,https://jobs.smartrecruiters.com/BoschGroup/744000162039884,smartrecruiters,2026-11-17,2026-11-18
 940a1fdfe4b9,System integration exhaust treatment,Bosch Group,"Bengaluru, , India",Bengaluru,Core Engineering,Early career,0.9,https://jobs.smartrecruiters.com/BoschGroup/744000161773044,smartrecruiters,2026-11-16,2026-11-18
-f92ffb6c77f2,Product Management Intern,Rubrik Job Board,Bangalore,Bengaluru,Product,Internship,0.9,https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283,greenhouse,2026-11-04,2026-11-18
 bf930b70646a,People Operations Intern,Fampay,Bengaluru,Bengaluru,HR & Recruiting,Internship,1.0,https://jobs.lever.co/fampay/213870db-ddfd-4519-9a57-54691d89cca5,lever,2026-10-27,2026-11-18
 c2b367f0625f,IN_Bosch Rexroth India_Engineer - Testing,Bosch Group,"Sanand Ahmedabad, GUJARAT, India",Ahmedabad,Core Engineering,Early career,0.9,https://jobs.smartrecruiters.com/BoschGroup/744000157722162,smartrecruiters,2026-10-26,2026-11-18
 e71865e4a6c3,Talent Acquisition Intern - IT Recruitment,Paytm,"Noida, Uttar Pradesh",Noida,HR & Recruiting,Internship,1.0,https://jobs.lever.co/paytm/95eadc2b-27bf-40fe-b6e6-93aaeadd08f7,lever,2026-10-20,2026-11-18

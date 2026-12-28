@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T15:11+05:30",
- "count": 378,
+ "updated_at": "2026-12-28T20:16+05:30",
+ "count": 379,
  "jobs": [
   {
    "id": "12b79859fd52",
@@ -15,6 +15,22 @@
    "confidence": 1.0,
    "url": "https://jobs.ashbyhq.com/sarvam/9b015b98-4dc8-4e28-9ea8-15152157a87e",
    "source": "ashby",
+   "posted_at": "2026-12-28",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "22382f18a440",
+   "title": "Collections Analyst 1",
+   "company": "Experian",
+   "location": "Hyderabad, , India",
+   "cities": [
+    "Hyderabad"
+   ],
+   "role": "Finance & Accounting",
+   "level": "Early career",
+   "confidence": 1.0,
+   "url": "https://jobs.smartrecruiters.com/Experian/744000169108599",
+   "source": "smartrecruiters",
    "posted_at": "2026-12-28",
    "first_seen": "2026-12-28"
   },
@@ -289,6 +305,22 @@
    "source": "adzuna",
    "posted_at": "2026-12-24",
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "f92ffb6c77f2",
+   "title": "Product Management Intern",
+   "company": "Rubrik Job Board",
+   "location": "Bangalore",
+   "cities": [
+    "Bengaluru"
+   ],
+   "role": "Product",
+   "level": "Internship",
+   "confidence": 0.9,
+   "url": "https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024",
+   "source": "greenhouse",
+   "posted_at": "2026-12-24",
+   "first_seen": "2026-11-18"
   },
   {
    "id": "9638d654bb50",
@@ -5675,22 +5707,6 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161773044",
    "source": "smartrecruiters",
    "posted_at": "2026-11-16",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "f92ffb6c77f2",
-   "title": "Product Management Intern",
-   "company": "Rubrik Job Board",
-   "location": "Bangalore",
-   "cities": [
-    "Bengaluru"
-   ],
-   "role": "Product",
-   "level": "Internship",
-   "confidence": 0.9,
-   "url": "https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283",
-   "source": "greenhouse",
-   "posted_at": "2026-11-04",
    "first_seen": "2026-11-18"
   },
   {
