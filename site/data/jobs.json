@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T14:55+05:30",
+ "updated_at": "2026-12-29T19:24+05:30",
  "count": 400,
  "jobs": [
   {
@@ -401,6 +401,22 @@
    "source": "adzuna",
    "posted_at": "2026-12-24",
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "f92ffb6c77f2",
+   "title": "Product Management Intern",
+   "company": "Rubrik Job Board",
+   "location": "Bangalore",
+   "cities": [
+    "Bengaluru"
+   ],
+   "role": "Product",
+   "level": "Internship",
+   "confidence": 0.9,
+   "url": "https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024",
+   "source": "greenhouse",
+   "posted_at": "2026-12-24",
+   "first_seen": "2026-11-18"
   },
   {
    "id": "9638d654bb50",
@@ -6028,22 +6044,6 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161773044",
    "source": "smartrecruiters",
    "posted_at": "2026-11-16",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "f92ffb6c77f2",
-   "title": "Product Management Intern",
-   "company": "Rubrik Job Board",
-   "location": "Bangalore",
-   "cities": [
-    "Bengaluru"
-   ],
-   "role": "Product",
-   "level": "Internship",
-   "confidence": 0.9,
-   "url": "https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283",
-   "source": "greenhouse",
-   "posted_at": "2026-11-04",
    "first_seen": "2026-11-18"
   },
   {
