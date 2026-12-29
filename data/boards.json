@@ -1,7 +1,7 @@
 {
  "answered": {
   "greenhouse:acko": 0,
-  "greenhouse:agoda": 297,
+  "greenhouse:agoda": 292,
   "greenhouse:airbnb": 198,
   "greenhouse:airtribe": 0,
   "greenhouse:ajio": 0,
@@ -14,9 +14,9 @@
   "greenhouse:bewakoof": 0,
   "greenhouse:bhanzu": 0,
   "greenhouse:bharatpe": 0,
-  "greenhouse:binance": 241,
+  "greenhouse:binance": 240,
   "greenhouse:blackbuck": 0,
-  "greenhouse:bluestone": 31,
+  "greenhouse:bluestone": 36,
   "greenhouse:boat": 0,
   "greenhouse:boat-lifestyle": 0,
   "greenhouse:browserstack": 0,
@@ -31,9 +31,9 @@
   "greenhouse:cleartax": 0,
   "greenhouse:cleartrip": 0,
   "greenhouse:clevertap": 0,
-  "greenhouse:cloudflare": 540,
+  "greenhouse:cloudflare": 536,
   "greenhouse:cohesity": 0,
-  "greenhouse:coinbase": 214,
+  "greenhouse:coinbase": 211,
   "greenhouse:coindcx": 0,
   "greenhouse:coinswitch": 0,
   "greenhouse:commvault": 52,
@@ -44,8 +44,8 @@
   "greenhouse:cuemath": 0,
   "greenhouse:curefit": 0,
   "greenhouse:darwinbox": 0,
-  "greenhouse:databricks": 715,
-  "greenhouse:datadog": 374,
+  "greenhouse:databricks": 696,
+  "greenhouse:datadog": 375,
   "greenhouse:dealshare": 0,
   "greenhouse:deel": 0,
   "greenhouse:deepintent": 39,
@@ -56,12 +56,12 @@
   "greenhouse:dodo-payments": 0,
   "greenhouse:dream11": 0,
   "greenhouse:droom": 0,
-  "greenhouse:dropbox": 82,
+  "greenhouse:dropbox": 84,
   "greenhouse:druva": 19,
   "greenhouse:dukaan": 0,
   "greenhouse:dunzo": 0,
   "greenhouse:eightfold": 0,
-  "greenhouse:elastic": 315,
+  "greenhouse:elastic": 311,
   "greenhouse:eloelo": 0,
   "greenhouse:even": 0,
   "greenhouse:exotel": 0,
@@ -74,13 +74,13 @@
   "greenhouse:freshworks": 0,
   "greenhouse:frontier": 0,
   "greenhouse:games24x7": 0,
-  "greenhouse:gitlab": 245,
+  "greenhouse:gitlab": 244,
   "greenhouse:glance": 24,
   "greenhouse:glean": 0,
   "greenhouse:gojek": 0,
   "greenhouse:grab": 0,
   "greenhouse:greyorange": 0,
-  "greenhouse:groupon": 21,
+  "greenhouse:groupon": 19,
   "greenhouse:groww": 8,
   "greenhouse:groyyo": 0,
   "greenhouse:gupshup": 0,
@@ -90,7 +90,7 @@
   "greenhouse:headout": 0,
   "greenhouse:healthifyme": 0,
   "greenhouse:hevodata": 0,
-  "greenhouse:highradius": 60,
+  "greenhouse:highradius": 58,
   "greenhouse:housing": 0,
   "greenhouse:hubspot": 0,
   "greenhouse:indmoney": 0,
@@ -98,7 +98,7 @@
   "greenhouse:inmobi": 55,
   "greenhouse:innovaccer": 0,
   "greenhouse:insurancedekho": 0,
-  "greenhouse:intercom": 170,
+  "greenhouse:intercom": 171,
   "greenhouse:ixigo": 0,
   "greenhouse:jar": 0,
   "greenhouse:jar-app": 0,
@@ -136,7 +136,7 @@
   "greenhouse:moglix": 0,
   "greenhouse:mokobara": 0,
   "greenhouse:moneyview": 0,
-  "greenhouse:mongodb": 439,
+  "greenhouse:mongodb": 433,
   "greenhouse:mpl": 0,
   "greenhouse:mu-sigma": 0,
   "greenhouse:multiplier": 0,
@@ -155,7 +155,7 @@
   "greenhouse:observe-ai": 0,
   "greenhouse:observeai": 6,
   "greenhouse:ofbusiness": 0,
-  "greenhouse:okta": 312,
+  "greenhouse:okta": 308,
   "greenhouse:ola": 0,
   "greenhouse:olaelectric": 0,
   "greenhouse:onsurity": 0,
@@ -175,7 +175,7 @@
   "greenhouse:plum": 0,
   "greenhouse:pocketfm": 0,
   "greenhouse:policybazaar": 0,
-  "greenhouse:porter": 10,
+  "greenhouse:porter": 11,
   "greenhouse:postman": 0,
   "greenhouse:practo": 0,
   "greenhouse:purplle": 0,
@@ -184,7 +184,7 @@
   "greenhouse:rage-coffee": 0,
   "greenhouse:ramp": 1,
   "greenhouse:rapido": 0,
-  "greenhouse:razorpaysoftwareprivatelimited": 24,
+  "greenhouse:razorpaysoftwareprivatelimited": 26,
   "greenhouse:rebel-foods": 0,
   "greenhouse:remote": 2,
   "greenhouse:renewbuy": 0,
@@ -194,7 +194,7 @@
   "greenhouse:rooter": 0,
   "greenhouse:rubrik": 233,
   "greenhouse:sahaj": 0,
-  "greenhouse:samsara": 321,
+  "greenhouse:samsara": 317,
   "greenhouse:sarvam": 0,
   "greenhouse:sarvam-ai": 0,
   "greenhouse:scaler": 0,
@@ -222,7 +222,7 @@
   "greenhouse:squareyards": 0,
   "greenhouse:stashfin": 0,
   "greenhouse:stockgro": 0,
-  "greenhouse:stripe": 721,
+  "greenhouse:stripe": 720,
   "greenhouse:sugar": 0,
   "greenhouse:sumologic": 26,
   "greenhouse:superjoin": 0,
@@ -232,9 +232,9 @@
   "greenhouse:tekion": 0,
   "greenhouse:thesouledstore": 0,
   "greenhouse:thoughtworks": 0,
-  "greenhouse:tide": 80,
+  "greenhouse:tide": 81,
   "greenhouse:tigeranalytics": 0,
-  "greenhouse:toast": 305,
+  "greenhouse:toast": 299,
   "greenhouse:toplyne": 0,
   "greenhouse:toptal": 0,
   "greenhouse:transferwise": 0,
@@ -271,7 +271,7 @@
   "greenhouse:zoho": 0,
   "greenhouse:zomato": 0,
   "greenhouse:zoomcar": 0,
-  "greenhouse:zscaler": 315,
+  "greenhouse:zscaler": 310,
   "greenhouse:zupee": 0,
   "lever:acko": 0,
   "lever:agoda": 0,
@@ -313,7 +313,7 @@
   "lever:composio": 0,
   "lever:confluent": 0,
   "lever:coverfox": 0,
-  "lever:cred": 15,
+  "lever:cred": 12,
   "lever:cuemath": 0,
   "lever:curefit": 0,
   "lever:darwinbox": 0,
@@ -339,7 +339,7 @@
   "lever:even": 0,
   "lever:exotel": 0,
   "lever:fampay": 9,
-  "lever:fi": 5,
+  "lever:fi": 4,
   "lever:fimoney": 0,
   "lever:firstcry": 0,
   "lever:fractal": 0,
@@ -401,7 +401,7 @@
   "lever:mamaearth": 0,
   "lever:medianet": 0,
   "lever:medibuddy": 0,
-  "lever:meesho": 63,
+  "lever:meesho": 62,
   "lever:mfine": 0,
   "lever:mindtickle": 16,
   "lever:mobikwik": 0,
@@ -448,7 +448,7 @@
   "lever:plum": 0,
   "lever:pocketfm": 9,
   "lever:policybazaar": 0,
-  "lever:porter": 2,
+  "lever:porter": 3,
   "lever:postman": 0,
   "lever:practo": 0,
   "lever:purplle": 0,
@@ -598,7 +598,7 @@
   "ashby:delhivery": 0,
   "ashby:devrev": 0,
   "ashby:dhan": 0,
-  "ashby:ditto": 8,
+  "ashby:ditto": 6,
   "ashby:dodo-payments": 0,
   "ashby:dream11": 0,
   "ashby:droom": 0,
@@ -666,7 +666,7 @@
   "ashby:lendingkart": 0,
   "ashby:lenskart": 0,
   "ashby:licious": 0,
-  "ashby:linear": 30,
+  "ashby:linear": 31,
   "ashby:loop": 0,
   "ashby:loop-health": 0,
   "ashby:lummo": 0,
@@ -741,7 +741,7 @@
   "ashby:rubrik": 0,
   "ashby:sahaj": 0,
   "ashby:samsara": 0,
-  "ashby:sarvam": 50,
+  "ashby:sarvam": 47,
   "ashby:sarvam-ai": 0,
   "ashby:scaler": 3,
   "ashby:scapia": 0,
@@ -775,9 +775,9 @@
   "ashby:swiggy": 0,
   "ashby:tata1mg": 0,
   "ashby:teachmint": 0,
-  "ashby:tekion": 45,
+  "ashby:tekion": 43,
   "ashby:thesouledstore": 0,
-  "ashby:thoughtworks": 45,
+  "ashby:thoughtworks": 46,
   "ashby:tide": 0,
   "ashby:tigeranalytics": 0,
   "ashby:toast": 0,
@@ -828,12 +828,12 @@
   "smartrecruiters:WesternDigital": 7,
   "smartrecruiters:Sodexo": 0,
   "smartrecruiters:McAfee": 0,
-  "smartrecruiters:Experian": 40,
+  "smartrecruiters:Experian": 39,
   "smartrecruiters:Abbott": 0,
   "smartrecruiters:Canva": 0,
-  "smartrecruiters:NielsenIQ": 67,
+  "smartrecruiters:NielsenIQ": 68,
   "smartrecruiters:PublicisGroupe": 0,
-  "smartrecruiters:Sutherland": 71,
+  "smartrecruiters:Sutherland": 69,
   "smartrecruiters:TaskUs": 0,
   "smartrecruiters:Wipro": 0,
   "smartrecruiters:Capgemini": 0,
@@ -863,7 +863,7 @@
   "smartrecruiters:Deloitte": 0,
   "smartrecruiters:EY": 0,
   "smartrecruiters:PwC": 0,
-  "smartrecruiters:Continental": 15,
+  "smartrecruiters:Continental": 13,
   "smartrecruiters:ZF": 0,
   "smartrecruiters:Valeo": 0,
   "smartrecruiters:SchneiderElectric": 0,
@@ -880,7 +880,7 @@
   "smartrecruiters:Turing": 0,
   "smartrecruiters:BrowserStack": 0,
   "smartrecruiters:Paytm": 0,
-  "smartrecruiters:Swiggy": 121,
+  "smartrecruiters:Swiggy": 118,
   "smartrecruiters:Zomato": 0,
   "smartrecruiters:Myntra": 0,
   "workable:razorpay": 0,
@@ -927,7 +927,15 @@
    11
   ],
   [
+   "adzuna:Marriott",
+   6
+  ],
+  [
    "adzuna:Piramal Pharma",
+   5
+  ],
+  [
+   "adzuna:Revolut",
    5
   ],
   [
@@ -939,15 +947,15 @@
    5
   ],
   [
-   "adzuna:Marriott",
-   4
-  ],
-  [
    "adzuna:Global Job Placement",
    4
   ],
   [
    "smartrecruiters:NielsenIQ",
+   4
+  ],
+  [
+   "adzuna:Agarwal Group Of Publication",
    4
   ],
   [
@@ -991,6 +999,10 @@
    3
   ],
   [
+   "adzuna:HSBC",
+   3
+  ],
+  [
    "adzuna:Bank of America",
    3
   ],
@@ -1003,15 +1015,23 @@
    3
   ],
   [
+   "adzuna:Kimberly-Clark",
+   2
+  ],
+  [
+   "adzuna:Rockwell Automation",
+   2
+  ],
+  [
    "adzuna:Arohana Tech Solutions Private Limited",
    2
   ],
   [
-   "greenhouse:Rubrik Job Board",
+   "adzuna:Ayush",
    2
   ],
   [
-   "adzuna:Ayush",
+   "adzuna:Quantum IT Innovation",
    2
   ],
   [
@@ -1035,19 +1055,15 @@
    2
   ],
   [
-   "adzuna:GE Vernova",
-   2
-  ],
-  [
-   "adzuna:Agarwal Group Of Publication",
-   2
-  ],
-  [
    "adzuna:Nutrabay",
    2
   ],
   [
    "adzuna:Vrinda International",
+   2
+  ],
+  [
+   "adzuna:Nestem Technologies",
    2
   ],
   [
@@ -1087,11 +1103,11 @@
    2
   ],
   [
-   "adzuna:HSBC",
+   "adzuna:Medico Hub",
    2
   ],
   [
-   "adzuna:Medico Hub",
+   "adzuna:GE HealthCare",
    2
   ],
   [
@@ -1135,19 +1151,11 @@
    2
   ],
   [
-   "adzuna:GE HealthCare",
-   2
-  ],
-  [
-   "adzuna:WSP USA",
-   2
-  ],
-  [
-   "adzuna:Mantras2Success",
-   2
-  ],
-  [
    "lever:Hevodata",
+   2
+  ],
+  [
+   "greenhouse:Rubrik Job Board",
    2
   ],
   [
@@ -1171,6 +1179,10 @@
    1
   ],
   [
+   "adzuna:TRU",
+   1
+  ],
+  [
    "adzuna:Solvative",
    1
   ],
@@ -1179,11 +1191,23 @@
    1
   ],
   [
+   "adzuna:Glean",
+   1
+  ],
+  [
    "adzuna:RELQ TECHNOLOGIES LLC",
    1
   ],
   [
    "adzuna:Versatile.club",
+   1
+  ],
+  [
+   "adzuna:the Company",
+   1
+  ],
+  [
+   "adzuna:Essar Global Fund",
    1
   ],
   [
@@ -1215,6 +1239,26 @@
    1
   ],
   [
+   "adzuna:CoreFlex Solutions Pvt Ltd",
+   1
+  ],
+  [
+   "adzuna:Fulcrum Digital",
+   1
+  ],
+  [
+   "adzuna:WalkingTree Technologies",
+   1
+  ],
+  [
+   "adzuna:Fronius",
+   1
+  ],
+  [
+   "adzuna:CSB Bank",
+   1
+  ],
+  [
    "adzuna:OSTTRA",
    1
   ],
@@ -1240,6 +1284,10 @@
   ],
   [
    "adzuna:Vecmocon",
+   1
+  ],
+  [
+   "adzuna:Techify Solutions",
    1
   ],
   [
@@ -1307,6 +1355,10 @@
    1
   ],
   [
+   "adzuna:Amura",
+   1
+  ],
+  [
    "adzuna:Daten Wissen Pvt Ltd",
    1
   ],
@@ -1347,6 +1399,10 @@
    1
   ],
   [
+   "adzuna:Ameriprise",
+   1
+  ],
+  [
    "adzuna:DesignBoxed",
    1
   ],
@@ -1384,6 +1440,10 @@
   ],
   [
    "adzuna:POORNATHA",
+   1
+  ],
+  [
+   "adzuna:GE Vernova",
    1
   ],
   [
@@ -1483,6 +1543,10 @@
    1
   ],
   [
+   "adzuna:Quality HR India",
+   1
+  ],
+  [
    "adzuna:Momentive",
    1
   ],
@@ -1547,6 +1611,10 @@
    1
   ],
   [
+   "adzuna:OmniISM Technologies Pvt. Ltd.",
+   1
+  ],
+  [
    "adzuna:Leadrat",
    1
   ],
@@ -1595,11 +1663,11 @@
    1
   ],
   [
-   "adzuna:Revolut",
+   "greenhouse:Stripe",
    1
   ],
   [
-   "greenhouse:Stripe",
+   "adzuna:TransPerfect",
    1
   ],
   [
@@ -1719,6 +1787,10 @@
    1
   ],
   [
+   "adzuna:Genpact",
+   1
+  ],
+  [
    "adzuna:Sisco Jobs",
    1
   ],
@@ -1731,7 +1803,15 @@
    1
   ],
   [
+   "greenhouse:Razorpay Software Private Limited",
+   1
+  ],
+  [
    "adzuna:Atul Auto",
+   1
+  ],
+  [
+   "adzuna:BookMyShow",
    1
   ],
   [
@@ -1851,10 +1931,6 @@
    1
   ],
   [
-   "adzuna:Kimberly-Clark",
-   1
-  ],
-  [
    "adzuna:Pon Pure Chemicals",
    1
   ],
@@ -1879,14 +1955,6 @@
    1
   ],
   [
-   "adzuna:Quantum IT Innovation",
-   1
-  ],
-  [
-   "adzuna:Nestem Technologies",
-   1
-  ],
-  [
    "adzuna:Fuller Technologies",
    1
   ],
@@ -1908,10 +1976,6 @@
   ],
   [
    "adzuna:Sun360",
-   1
-  ],
-  [
-   "adzuna:Rockwell Automation",
    1
   ],
   [
@@ -1967,6 +2031,10 @@
    1
   ],
   [
+   "adzuna:Harsh Placement Services",
+   1
+  ],
+  [
    "adzuna:The OmniJobs",
    1
   ],
@@ -1992,30 +2060,6 @@
   ],
   [
    "adzuna:Beyond Border Consultants",
-   1
-  ],
-  [
-   "adzuna:Metayb Metayb",
-   1
-  ],
-  [
-   "adzuna:Mepa2z Llp",
-   1
-  ],
-  [
-   "adzuna:Hire & Retain",
-   1
-  ],
-  [
-   "adzuna:Quality HR India",
-   1
-  ],
-  [
-   "adzuna:NTT America, Inc.",
-   1
-  ],
-  [
-   "adzuna:Genpact",
    1
   ],
   [
