@@ -1,7 +1,39 @@
 {
- "updated_at": "2026-12-29T19:24+05:30",
- "count": 400,
+ "updated_at": "2026-12-30T14:44+05:30",
+ "count": 407,
  "jobs": [
+  {
+   "id": "973482d9c3ca",
+   "title": "Fresher- Sales Development Representative",
+   "company": "Ebizon",
+   "location": "Noida, Ghaziabad, India",
+   "cities": [
+    "Noida"
+   ],
+   "role": "Sales & Business Development",
+   "level": "Fresher",
+   "confidence": 1.0,
+   "url": "https://www.adzuna.in/details/6024590867?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-29",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "a2429e8cfa2f",
+   "title": "Full Stack Developer (Fresher)",
+   "company": "MailerMen",
+   "location": "Indore, Madhya Pradesh, India",
+   "cities": [
+    "Indore"
+   ],
+   "role": "Software Engineering",
+   "level": "Fresher",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/6024476774?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-29",
+   "first_seen": "2026-12-30"
+  },
   {
    "id": "2ab52ecdcaf7",
    "title": "Associate Trainee L1",
@@ -145,6 +177,38 @@
    "source": "adzuna",
    "posted_at": "2026-12-26",
    "first_seen": "2026-12-28"
+  },
+  {
+   "id": "60c7efa85732",
+   "title": "Supervisors - (Male - Freshers / Exp)",
+   "company": "Ayush",
+   "location": "Coimbatore, Tamil Nadu, India",
+   "cities": [
+    "Coimbatore"
+   ],
+   "role": "Operations & Supply Chain",
+   "level": "Fresher",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/6021437630?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-26",
+   "first_seen": "2026-11-24"
+  },
+  {
+   "id": "ea2af3b1b29f",
+   "title": "Junior Engineers - (Freshers) - Diploma / BE",
+   "company": "Ayush",
+   "location": "Coimbatore, Tamil Nadu, India",
+   "cities": [
+    "Coimbatore"
+   ],
+   "role": "Core Engineering",
+   "level": "Fresher",
+   "confidence": 1.0,
+   "url": "https://www.adzuna.in/details/6021437623?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-26",
+   "first_seen": "2026-11-18"
   },
   {
    "id": "7b4d86b38aed",
@@ -403,22 +467,6 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "f92ffb6c77f2",
-   "title": "Product Management Intern",
-   "company": "Rubrik Job Board",
-   "location": "Bangalore",
-   "cities": [
-    "Bengaluru"
-   ],
-   "role": "Product",
-   "level": "Internship",
-   "confidence": 0.9,
-   "url": "https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024",
-   "source": "greenhouse",
-   "posted_at": "2026-12-24",
-   "first_seen": "2026-11-18"
-  },
-  {
    "id": "9638d654bb50",
    "title": "Machine Operators / Helpers / Assistants - (Male/Freshers)",
    "company": "Ayush",
@@ -433,6 +481,22 @@
    "source": "adzuna",
    "posted_at": "2026-12-24",
    "first_seen": "2026-11-18"
+  },
+  {
+   "id": "7582a5cee004",
+   "title": "Accountant & Data Entry Operator",
+   "company": "PRYDAN CONSULTANCY SERVICES PRIVATE LIMITED",
+   "location": "Ahmedabad, Gujarat, India",
+   "cities": [
+    "Ahmedabad"
+   ],
+   "role": "Finance & Accounting",
+   "level": "Fresher",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/6017978532?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-23",
+   "first_seen": "2026-12-30"
   },
   {
    "id": "266605593980",
@@ -850,6 +914,38 @@
    "source": "adzuna",
    "posted_at": "2026-12-22",
    "first_seen": "2026-12-22"
+  },
+  {
+   "id": "dd1111b479a5",
+   "title": "Software Developer Fresher Hyderabad",
+   "company": "MAK",
+   "location": "Hyderabad, Telangana, India",
+   "cities": [
+    "Hyderabad"
+   ],
+   "role": "Software Engineering",
+   "level": "Fresher",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/6011818238?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-20",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "16cfe6ffe24c",
+   "title": "Sales Executive - Freshers - Bangalore",
+   "company": "Hello Mentor Private Limited",
+   "location": "Bangalore, Karnataka, India",
+   "cities": [
+    "Bengaluru"
+   ],
+   "role": "Sales & Business Development",
+   "level": "Fresher",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/6012385893?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-20",
+   "first_seen": "2026-12-30"
   },
   {
    "id": "67d29aa56a11",
@@ -1270,6 +1366,22 @@
    "first_seen": "2026-11-18"
   },
   {
+   "id": "5e2febbbc0f6",
+   "title": "MBA Freshers - Project Coordinator",
+   "company": "Venpep Solutions",
+   "location": "Coimbatore, Tamil Nadu, India",
+   "cities": [
+    "Coimbatore"
+   ],
+   "role": "Operations & Supply Chain",
+   "level": "Fresher",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/6007651684?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-17",
+   "first_seen": "2026-12-30"
+  },
+  {
    "id": "24fe3e836f01",
    "title": "Administrative Assistant - Process Trainee",
    "company": "Ameriprise",
@@ -1543,6 +1655,54 @@
    "first_seen": "2026-12-17"
   },
   {
+   "id": "535e8baad83d",
+   "title": "SALES & APPLICATION ENGINEER- Fresher",
+   "company": "2coms",
+   "location": "Garh Nokha, Rohtas, India",
+   "cities": [
+    "Other India"
+   ],
+   "role": "Sales & Business Development",
+   "level": "Fresher",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/6007700295?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-17",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "3ef05a5d5ffd",
+   "title": "SALES & APPLICATION ENGINEER- Fresher",
+   "company": "2coms",
+   "location": "Koriya, Chhattisgarh, India",
+   "cities": [
+    "Other India"
+   ],
+   "role": "Sales & Business Development",
+   "level": "Fresher",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/6007700274?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-17",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "4421e894c313",
+   "title": "SALES & APPLICATION ENGINEER- Fresher",
+   "company": "2coms",
+   "location": "Khengrapatti, Kolkata, India",
+   "cities": [
+    "Kolkata"
+   ],
+   "role": "Sales & Business Development",
+   "level": "Fresher",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/6007700279?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-17",
+   "first_seen": "2026-12-06"
+  },
+  {
    "id": "679223079275",
    "title": "Internship",
    "company": "POORNATHA",
@@ -1557,6 +1717,22 @@
    "source": "adzuna",
    "posted_at": "2026-12-17",
    "first_seen": "2026-12-02"
+  },
+  {
+   "id": "8e7987dd7b1d",
+   "title": "Electrician - Level I",
+   "company": "Cummins Inc.",
+   "location": "Phaltan, Satara, India",
+   "cities": [
+    "Other India"
+   ],
+   "role": "Core Engineering",
+   "level": "Internship",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/6007902765?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-17",
+   "first_seen": "2026-11-18"
   },
   {
    "id": "e82af800b0cd",
@@ -1753,6 +1929,22 @@
    "first_seen": "2026-12-16"
   },
   {
+   "id": "9591ac1c5012",
+   "title": "Walkin Drive For Freshers_Immidiate",
+   "company": "NexaCare Talent Mobility LLP",
+   "location": "Bangalore, Karnataka, India",
+   "cities": [
+    "Bengaluru"
+   ],
+   "role": "Other",
+   "level": "Fresher",
+   "confidence": 0.8,
+   "url": "https://www.adzuna.in/details/6004564255?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-15",
+   "first_seen": "2026-12-30"
+  },
+  {
    "id": "14dc1cabe373",
    "title": "Management Trainee: AFL Business Development",
    "company": "Agarwal Group Of Publication",
@@ -1927,6 +2119,38 @@
    "source": "adzuna",
    "posted_at": "2026-12-15",
    "first_seen": "2026-12-16"
+  },
+  {
+   "id": "8b718dcf95b2",
+   "title": "Assembly Operators - (Male / Freshers)",
+   "company": "Ayush",
+   "location": "Coimbatore, Tamil Nadu, India",
+   "cities": [
+    "Coimbatore"
+   ],
+   "role": "Core Engineering",
+   "level": "Fresher",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/6003118199?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-14",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "b88f7688f655",
+   "title": "Customer Service Representative (Freshers)",
+   "company": "Enormous Enterprise LLC",
+   "location": "Jaipur, Rajasthan, India",
+   "cities": [
+    "Jaipur"
+   ],
+   "role": "Customer Success & Support",
+   "level": "Fresher",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/6003118231?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-14",
+   "first_seen": "2026-12-30"
   },
   {
    "id": "c81e637efa74",
@@ -2329,6 +2553,22 @@
    "first_seen": "2026-11-18"
   },
   {
+   "id": "e47ceffa3009",
+   "title": "eLearning QA Analyst – Fresher",
+   "company": "Maple Learning Solutions",
+   "location": "Kyasaram, Hyderabad, India",
+   "cities": [
+    "Hyderabad"
+   ],
+   "role": "Software Engineering",
+   "level": "Fresher",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/5998843086?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-11",
+   "first_seen": "2026-12-30"
+  },
+  {
    "id": "bcae9464d43a",
    "title": "Field Outreach Intern",
    "company": "Learning in Geography, Humanities, Technology and Science ",
@@ -2535,6 +2775,38 @@
    "source": "adzuna",
    "posted_at": "2026-12-11",
    "first_seen": "2026-11-18"
+  },
+  {
+   "id": "f0046c21e16b",
+   "title": "Technical Product Support (Freshers )",
+   "company": "BIZTALK 360",
+   "location": "Coimbatore North, Coimbatore, India",
+   "cities": [
+    "Coimbatore"
+   ],
+   "role": "Customer Success & Support",
+   "level": "Fresher",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/5997996758?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-10",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "6998802f6ccf",
+   "title": "Programmer Trainee Freshers @ CONTUS.",
+   "company": "CONTUS TECH",
+   "location": "Ekkaduthangal, Chennai, India",
+   "cities": [
+    "Chennai"
+   ],
+   "role": "Software Engineering",
+   "level": "Fresher",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/5997996355?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-10",
+   "first_seen": "2026-12-30"
   },
   {
    "id": "7b2d367bad40",
@@ -4414,6 +4686,22 @@
    "first_seen": "2026-12-11"
   },
   {
+   "id": "407583b6468e",
+   "title": "Trainee Service Engineer",
+   "company": "ideal career zone",
+   "location": "Kolkata, West Bengal, India",
+   "cities": [
+    "Kolkata"
+   ],
+   "role": "Core Engineering",
+   "level": "Fresher",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/5990430503?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-05",
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "1713011d059a",
    "title": "Internship",
    "company": "Pfizer",
@@ -4620,22 +4908,6 @@
    "source": "adzuna",
    "posted_at": "2026-12-04",
    "first_seen": "2026-12-11"
-  },
-  {
-   "id": "acbce7e3645e",
-   "title": "Service Operation - Associate",
-   "company": "Paytm",
-   "location": "Noida, Uttar Pradesh",
-   "cities": [
-    "Noida"
-   ],
-   "role": "Software Engineering",
-   "level": "Fresher",
-   "confidence": 0.9,
-   "url": "https://jobs.lever.co/paytm/21b116ee-3e3b-4abe-a104-31f2a456ca4d",
-   "source": "lever",
-   "posted_at": "2026-12-04",
-   "first_seen": "2026-12-10"
   },
   {
    "id": "850d1ab451fc",
@@ -5004,6 +5276,22 @@
    "source": "adzuna",
    "posted_at": "2026-12-03",
    "first_seen": "2026-12-04"
+  },
+  {
+   "id": "39ef463d5297",
+   "title": "Intern",
+   "company": "Sabre",
+   "location": "India, India",
+   "cities": [
+    "Other India"
+   ],
+   "role": "Software Engineering",
+   "level": "Internship",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/5988261485?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "first_seen": "2026-12-02"
   },
   {
    "id": "be9e039f3e82",
@@ -5743,198 +6031,6 @@
    "first_seen": "2026-12-02"
   },
   {
-   "id": "31ede2ff0397",
-   "title": "Trainee Operator /Male - HPS/2023/606",
-   "company": "Harsh Placement Services",
-   "location": "Dadra and Nagar Haveli, India, India",
-   "cities": [
-    "Other India"
-   ],
-   "role": "Core Engineering",
-   "level": "Early career",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5982735522?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-29",
-   "first_seen": "2026-12-29"
-  },
-  {
-   "id": "d92c5c002fdf",
-   "title": "Junior Business Development Associate",
-   "company": "The OmniJobs",
-   "location": "India, India",
-   "cities": [
-    "Gurugram"
-   ],
-   "role": "Sales & Business Development",
-   "level": "Early career",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5982634573?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-29",
-   "first_seen": "2026-12-20"
-  },
-  {
-   "id": "8d2ad03dccbe",
-   "title": "Junior Software Developer",
-   "company": "SIHAMCO",
-   "location": "India, India",
-   "cities": [
-    "Other India"
-   ],
-   "role": "Software Engineering",
-   "level": "Early career",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5982684303?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-29",
-   "first_seen": "2026-12-14"
-  },
-  {
-   "id": "d63c9c0fa5f1",
-   "title": "HR Intern",
-   "company": "The Muthoot Group",
-   "location": "Hubli, Dharwad, India",
-   "cities": [
-    "Other India"
-   ],
-   "role": "HR & Recruiting",
-   "level": "Internship",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5982606026?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-29",
-   "first_seen": "2026-12-13"
-  },
-  {
-   "id": "b14e62c91f04",
-   "title": "Trainee Admin cum Sales Coordinator",
-   "company": "Empower HR Solutions",
-   "location": "Mumbai, Maharashtra, India",
-   "cities": [
-    "Mumbai"
-   ],
-   "role": "Operations & Supply Chain",
-   "level": "Fresher",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5982295736?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-29",
-   "first_seen": "2026-12-11"
-  },
-  {
-   "id": "407583b6468e",
-   "title": "Trainee Service Engineer",
-   "company": "ideal career zone",
-   "location": "Kolkata, West Bengal, India",
-   "cities": [
-    "Kolkata"
-   ],
-   "role": "Core Engineering",
-   "level": "Fresher",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5982279629?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-29",
-   "first_seen": "2026-12-11"
-  },
-  {
-   "id": "62fef89ff2f0",
-   "title": "PRODUCATION ENGINEER (FRESHER)",
-   "company": "Happiest Resume",
-   "location": "India, India",
-   "cities": [
-    "Other India"
-   ],
-   "role": "Core Engineering",
-   "level": "Fresher",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5982047298?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-29",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "id": "72fdc59e64b3",
-   "title": "Hiring for Telecaller",
-   "company": "Infasta",
-   "location": "India, India",
-   "cities": [
-    "Other India"
-   ],
-   "role": "Sales & Business Development",
-   "level": "Early career",
-   "confidence": 0.8,
-   "url": "https://www.adzuna.in/details/5982059256?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-29",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "id": "39ef463d5297",
-   "title": "Intern",
-   "company": "Sabre",
-   "location": "India, India",
-   "cities": [
-    "Other India"
-   ],
-   "role": "Software Engineering",
-   "level": "Internship",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5982717960?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-29",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "f0cea815601e",
-   "title": "Intern",
-   "company": "Wasatch Property Management",
-   "location": "India, India",
-   "cities": [
-    "Other India"
-   ],
-   "role": "Other",
-   "level": "Internship",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5982737658?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-29",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "3e11b61f5193",
-   "title": "BDE (FRESHER)",
-   "company": "Beyond Border Consultants",
-   "location": "India, India",
-   "cities": [
-    "Other India"
-   ],
-   "role": "Sales & Business Development",
-   "level": "Fresher",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5982295953?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-29",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "id": "dc90c847845b",
-   "title": "Business Development Representative (Fresher)",
-   "company": "Playto Labs",
-   "location": "Bangalore, Karnataka, India",
-   "cities": [
-    "Bengaluru"
-   ],
-   "role": "Sales & Business Development",
-   "level": "Fresher",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5982059243?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-11-29",
-   "first_seen": "2026-11-18"
-  },
-  {
    "id": "50bfd72e6beb",
    "title": "Jr. Customer Support Analyst",
    "company": "NielsenIQ",
@@ -6044,6 +6140,22 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161773044",
    "source": "smartrecruiters",
    "posted_at": "2026-11-16",
+   "first_seen": "2026-11-18"
+  },
+  {
+   "id": "f92ffb6c77f2",
+   "title": "Product Management Intern",
+   "company": "Rubrik Job Board",
+   "location": "Bangalore",
+   "cities": [
+    "Bengaluru"
+   ],
+   "role": "Product",
+   "level": "Internship",
+   "confidence": 0.9,
+   "url": "https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283",
+   "source": "greenhouse",
+   "posted_at": "2026-11-04",
    "first_seen": "2026-11-18"
   },
   {

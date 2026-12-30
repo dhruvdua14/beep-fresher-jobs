@@ -1,8 +1,8 @@
 {
  "answered": {
   "greenhouse:acko": 0,
-  "greenhouse:agoda": 292,
-  "greenhouse:airbnb": 198,
+  "greenhouse:agoda": 286,
+  "greenhouse:airbnb": 197,
   "greenhouse:airtribe": 0,
   "greenhouse:ajio": 0,
   "greenhouse:almabase": 0,
@@ -14,7 +14,7 @@
   "greenhouse:bewakoof": 0,
   "greenhouse:bhanzu": 0,
   "greenhouse:bharatpe": 0,
-  "greenhouse:binance": 243,
+  "greenhouse:binance": 242,
   "greenhouse:blackbuck": 0,
   "greenhouse:bluestone": 36,
   "greenhouse:boat": 0,
@@ -31,12 +31,12 @@
   "greenhouse:cleartax": 0,
   "greenhouse:cleartrip": 0,
   "greenhouse:clevertap": 0,
-  "greenhouse:cloudflare": 535,
+  "greenhouse:cloudflare": 534,
   "greenhouse:cohesity": 0,
   "greenhouse:coinbase": 211,
   "greenhouse:coindcx": 0,
   "greenhouse:coinswitch": 0,
-  "greenhouse:commvault": 54,
+  "greenhouse:commvault": 53,
   "greenhouse:composio": 0,
   "greenhouse:confluent": 0,
   "greenhouse:coverfox": 0,
@@ -44,8 +44,8 @@
   "greenhouse:cuemath": 0,
   "greenhouse:curefit": 0,
   "greenhouse:darwinbox": 0,
-  "greenhouse:databricks": 692,
-  "greenhouse:datadog": 376,
+  "greenhouse:databricks": 686,
+  "greenhouse:datadog": 373,
   "greenhouse:dealshare": 0,
   "greenhouse:deel": 0,
   "greenhouse:deepintent": 39,
@@ -56,12 +56,12 @@
   "greenhouse:dodo-payments": 0,
   "greenhouse:dream11": 0,
   "greenhouse:droom": 0,
-  "greenhouse:dropbox": 84,
+  "greenhouse:dropbox": 87,
   "greenhouse:druva": 19,
   "greenhouse:dukaan": 0,
   "greenhouse:dunzo": 0,
   "greenhouse:eightfold": 0,
-  "greenhouse:elastic": 312,
+  "greenhouse:elastic": 296,
   "greenhouse:eloelo": 0,
   "greenhouse:even": 0,
   "greenhouse:exotel": 0,
@@ -98,7 +98,7 @@
   "greenhouse:inmobi": 55,
   "greenhouse:innovaccer": 0,
   "greenhouse:insurancedekho": 0,
-  "greenhouse:intercom": 173,
+  "greenhouse:intercom": 187,
   "greenhouse:ixigo": 0,
   "greenhouse:jar": 0,
   "greenhouse:jar-app": 0,
@@ -136,7 +136,7 @@
   "greenhouse:moglix": 0,
   "greenhouse:mokobara": 0,
   "greenhouse:moneyview": 0,
-  "greenhouse:mongodb": 433,
+  "greenhouse:mongodb": 431,
   "greenhouse:mpl": 0,
   "greenhouse:mu-sigma": 0,
   "greenhouse:multiplier": 0,
@@ -184,7 +184,7 @@
   "greenhouse:rage-coffee": 0,
   "greenhouse:ramp": 1,
   "greenhouse:rapido": 0,
-  "greenhouse:razorpaysoftwareprivatelimited": 25,
+  "greenhouse:razorpaysoftwareprivatelimited": 24,
   "greenhouse:rebel-foods": 0,
   "greenhouse:remote": 2,
   "greenhouse:renewbuy": 0,
@@ -194,7 +194,7 @@
   "greenhouse:rooter": 0,
   "greenhouse:rubrik": 233,
   "greenhouse:sahaj": 0,
-  "greenhouse:samsara": 316,
+  "greenhouse:samsara": 315,
   "greenhouse:sarvam": 0,
   "greenhouse:sarvam-ai": 0,
   "greenhouse:scaler": 0,
@@ -234,7 +234,7 @@
   "greenhouse:thoughtworks": 0,
   "greenhouse:tide": 80,
   "greenhouse:tigeranalytics": 0,
-  "greenhouse:toast": 299,
+  "greenhouse:toast": 298,
   "greenhouse:toplyne": 0,
   "greenhouse:toptal": 0,
   "greenhouse:transferwise": 0,
@@ -271,7 +271,7 @@
   "greenhouse:zoho": 0,
   "greenhouse:zomato": 0,
   "greenhouse:zoomcar": 0,
-  "greenhouse:zscaler": 308,
+  "greenhouse:zscaler": 315,
   "greenhouse:zupee": 0,
   "lever:acko": 0,
   "lever:agoda": 0,
@@ -401,7 +401,7 @@
   "lever:mamaearth": 0,
   "lever:medianet": 0,
   "lever:medibuddy": 0,
-  "lever:meesho": 62,
+  "lever:meesho": 61,
   "lever:mfine": 0,
   "lever:mindtickle": 16,
   "lever:mobikwik": 0,
@@ -436,7 +436,7 @@
   "lever:ozonetel": 0,
   "lever:palantir": 315,
   "lever:parkplus": 0,
-  "lever:paytm": 188,
+  "lever:paytm": 187,
   "lever:pazcare": 0,
   "lever:pepperfry": 0,
   "lever:perfios": 0,
@@ -509,7 +509,7 @@
   "lever:tigeranalytics": 0,
   "lever:toast": 0,
   "lever:toplyne": 0,
-  "lever:toptal": 11,
+  "lever:toptal": 10,
   "lever:transferwise": 0,
   "lever:tricog": 0,
   "lever:turing": 0,
@@ -728,7 +728,7 @@
   "ashby:quantiphi": 0,
   "ashby:qure-ai": 0,
   "ashby:rage-coffee": 0,
-  "ashby:ramp": 178,
+  "ashby:ramp": 176,
   "ashby:rapido": 0,
   "ashby:razorpaysoftwareprivatelimited": 0,
   "ashby:rebel-foods": 0,
@@ -775,9 +775,9 @@
   "ashby:swiggy": 0,
   "ashby:tata1mg": 0,
   "ashby:teachmint": 0,
-  "ashby:tekion": 43,
+  "ashby:tekion": 42,
   "ashby:thesouledstore": 0,
-  "ashby:thoughtworks": 46,
+  "ashby:thoughtworks": 47,
   "ashby:tide": 0,
   "ashby:tigeranalytics": 0,
   "ashby:toast": 0,
@@ -831,9 +831,9 @@
   "smartrecruiters:Experian": 39,
   "smartrecruiters:Abbott": 0,
   "smartrecruiters:Canva": 0,
-  "smartrecruiters:NielsenIQ": 70,
+  "smartrecruiters:NielsenIQ": 65,
   "smartrecruiters:PublicisGroupe": 0,
-  "smartrecruiters:Sutherland": 69,
+  "smartrecruiters:Sutherland": 70,
   "smartrecruiters:TaskUs": 0,
   "smartrecruiters:Wipro": 0,
   "smartrecruiters:Capgemini": 0,
@@ -880,7 +880,7 @@
   "smartrecruiters:Turing": 0,
   "smartrecruiters:BrowserStack": 0,
   "smartrecruiters:Paytm": 0,
-  "smartrecruiters:Swiggy": 119,
+  "smartrecruiters:Swiggy": 118,
   "smartrecruiters:Zomato": 0,
   "smartrecruiters:Myntra": 0,
   "workable:razorpay": 0,
@@ -924,11 +924,15 @@
  "listed_per_company": [
   [
    "lever:Paytm",
-   11
+   10
   ],
   [
    "adzuna:Marriott",
    6
+  ],
+  [
+   "adzuna:Ayush",
+   5
   ],
   [
    "adzuna:Piramal Pharma",
@@ -959,11 +963,7 @@
    4
   ],
   [
-   "adzuna:The Muthoot Group",
-   4
-  ],
-  [
-   "adzuna:Happiest Resume",
+   "adzuna:Hello Mentor Private Limited",
    4
   ],
   [
@@ -975,11 +975,19 @@
    4
   ],
   [
+   "adzuna:The Muthoot Group",
+   3
+  ],
+  [
+   "adzuna:Happiest Resume",
+   3
+  ],
+  [
    "adzuna:PricewaterhouseCoopers",
    3
   ],
   [
-   "adzuna:Hello Mentor Private Limited",
+   "adzuna:2coms",
    3
   ],
   [
@@ -1015,6 +1023,10 @@
    3
   ],
   [
+   "adzuna:MailerMen",
+   2
+  ],
+  [
    "adzuna:Kimberly-Clark",
    2
   ],
@@ -1024,14 +1036,6 @@
   ],
   [
    "adzuna:Arohana Tech Solutions Private Limited",
-   2
-  ],
-  [
-   "greenhouse:Rubrik Job Board",
-   2
-  ],
-  [
-   "adzuna:Ayush",
    2
   ],
   [
@@ -1115,10 +1119,6 @@
    2
   ],
   [
-   "adzuna:Playto Labs",
-   2
-  ],
-  [
    "adzuna:Magna International, Inc",
    2
   ],
@@ -1159,8 +1159,16 @@
    2
   ],
   [
+   "greenhouse:Rubrik Job Board",
+   2
+  ],
+  [
    "greenhouse:MongoDB",
    2
+  ],
+  [
+   "adzuna:Ebizon",
+   1
   ],
   [
    "ashby:Sarvam",
@@ -1172,10 +1180,6 @@
   ],
   [
    "adzuna:Blumetra",
-   1
-  ],
-  [
-   "adzuna:MailerMen",
    1
   ],
   [
@@ -1236,6 +1240,10 @@
   ],
   [
    "adzuna:People First Consultants",
+   1
+  ],
+  [
+   "adzuna:PRYDAN CONSULTANCY SERVICES PRIVATE LIMITED",
    1
   ],
   [
@@ -1327,6 +1335,10 @@
    1
   ],
   [
+   "adzuna:MAK",
+   1
+  ],
+  [
    "adzuna:Otis Elevator Company",
    1
   ],
@@ -1399,6 +1411,10 @@
    1
   ],
   [
+   "adzuna:Venpep Solutions",
+   1
+  ],
+  [
    "adzuna:Ameriprise",
    1
   ],
@@ -1443,6 +1459,10 @@
    1
   ],
   [
+   "adzuna:Cummins Inc.",
+   1
+  ],
+  [
    "adzuna:GE Vernova",
    1
   ],
@@ -1483,6 +1503,10 @@
    1
   ],
   [
+   "adzuna:NexaCare Talent Mobility LLP",
+   1
+  ],
+  [
    "adzuna:Talisman HR Solutions",
    1
   ],
@@ -1508,6 +1532,10 @@
   ],
   [
    "adzuna:viraaj hr solutions",
+   1
+  ],
+  [
+   "adzuna:Enormous Enterprise LLC",
    1
   ],
   [
@@ -1579,6 +1607,10 @@
    1
   ],
   [
+   "adzuna:Maple Learning Solutions",
+   1
+  ],
+  [
    "adzuna:EnglishBhashi",
    1
   ],
@@ -1608,6 +1640,14 @@
   ],
   [
    "adzuna:ascendion",
+   1
+  ],
+  [
+   "adzuna:BIZTALK 360",
+   1
+  ],
+  [
+   "adzuna:CONTUS TECH",
    1
   ],
   [
@@ -1768,6 +1808,10 @@
   ],
   [
    "adzuna:Honeywell",
+   1
+  ],
+  [
+   "adzuna:Playto Labs",
    1
   ],
   [
@@ -1935,6 +1979,10 @@
    1
   ],
   [
+   "adzuna:Sabre",
+   1
+  ],
+  [
    "adzuna:Anaxee Digital Runners",
    1
   ],
@@ -2028,38 +2076,6 @@
   ],
   [
    "adzuna:S&P Global",
-   1
-  ],
-  [
-   "adzuna:Harsh Placement Services",
-   1
-  ],
-  [
-   "adzuna:The OmniJobs",
-   1
-  ],
-  [
-   "adzuna:SIHAMCO",
-   1
-  ],
-  [
-   "adzuna:Empower HR Solutions",
-   1
-  ],
-  [
-   "adzuna:Infasta",
-   1
-  ],
-  [
-   "adzuna:Sabre",
-   1
-  ],
-  [
-   "adzuna:Wasatch Property Management",
-   1
-  ],
-  [
-   "adzuna:Beyond Border Consultants",
    1
   ],
   [
