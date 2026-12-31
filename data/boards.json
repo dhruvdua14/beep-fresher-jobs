@@ -1,7 +1,7 @@
 {
  "answered": {
   "greenhouse:acko": 0,
-  "greenhouse:agoda": 286,
+  "greenhouse:agoda": 284,
   "greenhouse:airbnb": 197,
   "greenhouse:airtribe": 0,
   "greenhouse:ajio": 0,
@@ -14,7 +14,7 @@
   "greenhouse:bewakoof": 0,
   "greenhouse:bhanzu": 0,
   "greenhouse:bharatpe": 0,
-  "greenhouse:binance": 245,
+  "greenhouse:binance": 243,
   "greenhouse:blackbuck": 0,
   "greenhouse:bluestone": 36,
   "greenhouse:boat": 0,
@@ -31,12 +31,12 @@
   "greenhouse:cleartax": 0,
   "greenhouse:cleartrip": 0,
   "greenhouse:clevertap": 0,
-  "greenhouse:cloudflare": 533,
+  "greenhouse:cloudflare": 531,
   "greenhouse:cohesity": 0,
   "greenhouse:coinbase": 211,
   "greenhouse:coindcx": 0,
   "greenhouse:coinswitch": 0,
-  "greenhouse:commvault": 53,
+  "greenhouse:commvault": 51,
   "greenhouse:composio": 0,
   "greenhouse:confluent": 0,
   "greenhouse:coverfox": 0,
@@ -61,7 +61,7 @@
   "greenhouse:dukaan": 0,
   "greenhouse:dunzo": 0,
   "greenhouse:eightfold": 0,
-  "greenhouse:elastic": 295,
+  "greenhouse:elastic": 294,
   "greenhouse:eloelo": 0,
   "greenhouse:even": 0,
   "greenhouse:exotel": 0,
@@ -192,9 +192,9 @@
   "greenhouse:rivigo": 0,
   "greenhouse:rocketlane": 0,
   "greenhouse:rooter": 0,
-  "greenhouse:rubrik": 235,
+  "greenhouse:rubrik": 236,
   "greenhouse:sahaj": 0,
-  "greenhouse:samsara": 306,
+  "greenhouse:samsara": 307,
   "greenhouse:sarvam": 0,
   "greenhouse:sarvam-ai": 0,
   "greenhouse:scaler": 0,
@@ -232,7 +232,7 @@
   "greenhouse:tekion": 0,
   "greenhouse:thesouledstore": 0,
   "greenhouse:thoughtworks": 0,
-  "greenhouse:tide": 76,
+  "greenhouse:tide": 77,
   "greenhouse:tigeranalytics": 0,
   "greenhouse:toast": 289,
   "greenhouse:toplyne": 0,
@@ -436,7 +436,7 @@
   "lever:ozonetel": 0,
   "lever:palantir": 315,
   "lever:parkplus": 0,
-  "lever:paytm": 188,
+  "lever:paytm": 189,
   "lever:pazcare": 0,
   "lever:pepperfry": 0,
   "lever:perfios": 0,
@@ -831,9 +831,9 @@
   "smartrecruiters:Experian": 39,
   "smartrecruiters:Abbott": 0,
   "smartrecruiters:Canva": 0,
-  "smartrecruiters:NielsenIQ": 64,
+  "smartrecruiters:NielsenIQ": 82,
   "smartrecruiters:PublicisGroupe": 0,
-  "smartrecruiters:Sutherland": 70,
+  "smartrecruiters:Sutherland": 61,
   "smartrecruiters:TaskUs": 0,
   "smartrecruiters:Wipro": 0,
   "smartrecruiters:Capgemini": 0,
@@ -880,7 +880,7 @@
   "smartrecruiters:Turing": 0,
   "smartrecruiters:BrowserStack": 0,
   "smartrecruiters:Paytm": 0,
-  "smartrecruiters:Swiggy": 124,
+  "smartrecruiters:Swiggy": 121,
   "smartrecruiters:Zomato": 0,
   "smartrecruiters:Myntra": 0,
   "workable:razorpay": 0,
@@ -924,7 +924,7 @@
  "listed_per_company": [
   [
    "lever:Paytm",
-   11
+   12
   ],
   [
    "adzuna:Marriott",
@@ -945,6 +945,10 @@
   [
    "smartrecruiters:Bosch Group",
    5
+  ],
+  [
+   "smartrecruiters:NielsenIQ",
+   4
   ],
   [
    "adzuna:Ayush",
@@ -976,10 +980,6 @@
   ],
   [
    "adzuna:Fireblaze AI School",
-   3
-  ],
-  [
-   "smartrecruiters:NielsenIQ",
    3
   ],
   [

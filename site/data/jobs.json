@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-31T14:47+05:30",
- "count": 436,
+ "updated_at": "2026-12-31T18:56+05:30",
+ "count": 438,
  "jobs": [
   {
    "id": "be023e8a4cbe",
@@ -15,6 +15,22 @@
    "confidence": 0.9,
    "url": "https://jobs.lever.co/paytm/6fc868eb-1069-4f68-adba-b02be122cf90",
    "source": "lever",
+   "posted_at": "2026-12-31",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "76da3470c239",
+   "title": "Junior Technology Support Engineer",
+   "company": "NielsenIQ",
+   "location": "Pune, MH, India",
+   "cities": [
+    "Pune"
+   ],
+   "role": "Software Engineering",
+   "level": "Early career",
+   "confidence": 0.9,
+   "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000169517479",
+   "source": "smartrecruiters",
    "posted_at": "2026-12-31",
    "first_seen": "2026-12-31"
   },
@@ -6990,6 +7006,22 @@
    "source": "greenhouse",
    "posted_at": "2026-07-22",
    "first_seen": "2026-11-18"
+  },
+  {
+   "id": "2a03e3526b60",
+   "title": "CST - Executive - Paytm Travel (Flights)",
+   "company": "Paytm",
+   "location": "Noida, Uttar Pradesh",
+   "cities": [
+    "Noida"
+   ],
+   "role": "Customer Success & Support",
+   "level": "Fresher",
+   "confidence": 0.9,
+   "url": "https://jobs.lever.co/paytm/972d12ff-51a3-4196-a96f-62a9e38b7773",
+   "source": "lever",
+   "posted_at": "2026-04-21",
+   "first_seen": "2026-12-31"
   },
   {
    "id": "b5370c792129",

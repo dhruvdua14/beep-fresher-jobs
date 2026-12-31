@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T14:47+05:30",
+ "updated_at": "2026-12-31T18:56+05:30",
  "model": "gemini-3.1-flash-lite",
  "price": {
   "input_per_m": 0.25,
@@ -8,42 +8,41 @@
  },
  "latest": {
   "date": "2026-12-31",
-  "time": "14:47",
-  "fetched": 9712,
-  "india": 2750,
-  "fresher_rules": 943,
-  "exact_dupes": 141,
+  "time": "18:56",
+  "fetched": 9713,
+  "india": 2757,
+  "fresher_rules": 945,
+  "exact_dupes": 142,
   "fuzzy_dupes": 44,
-  "rejected_by_llm": 322,
-  "published": 436,
-  "newly_tagged": 39,
-  "from_cache": 719,
+  "rejected_by_llm": 321,
+  "published": 438,
+  "newly_tagged": 3,
+  "from_cache": 756,
   "llm_calls": 1,
-  "input_tokens": 6162,
-  "output_tokens": 1495,
-  "cost_usd": 0.003783,
+  "input_tokens": 1385,
+  "output_tokens": 161,
+  "cost_usd": 0.000588,
   "model": "gemini-3.1-flash-lite",
   "boards": 82,
   "by_source": {
-   "greenhouse": 6755,
-   "lever": 719,
+   "greenhouse": 6749,
+   "lever": 720,
    "ashby": 597,
-   "smartrecruiters": 849,
-   "adzuna": 50
+   "smartrecruiters": 855
   }
  },
  "cost": {
-  "posts_tagged_all_time": 810,
-  "input_tokens": 158472,
-  "output_tokens": 36705,
-  "usd_all_time": 0.094677,
-  "usd_per_1000": 0.1169,
-  "tokens_per_post": 241
+  "posts_tagged_all_time": 794,
+  "input_tokens": 156314,
+  "output_tokens": 35894,
+  "usd_all_time": 0.092921,
+  "usd_per_1000": 0.117,
+  "tokens_per_post": 242
  },
  "by_role": [
   [
    "Software Engineering",
-   56
+   57
   ],
   [
    "Sales & Business Development",
@@ -75,7 +74,7 @@
   ],
   [
    "Customer Success & Support",
-   17
+   18
   ],
   [
    "Consulting & Strategy",
@@ -125,14 +124,14 @@
   ],
   [
    "Noida",
-   24
-  ],
-  [
-   "Remote",
-   20
+   25
   ],
   [
    "Pune",
+   21
+  ],
+  [
+   "Remote",
    20
   ],
   [
@@ -183,17 +182,17 @@
   ],
   [
    "Fresher",
-   208
+   209
   ],
   [
    "Early career",
-   16
+   17
   ]
  ],
  "by_company": [
   [
    "Paytm",
-   11
+   12
   ],
   [
    "Marriott",
@@ -214,6 +213,10 @@
   [
    "Bosch Group",
    5
+  ],
+  [
+   "NielsenIQ",
+   4
   ],
   [
    "Ayush",
@@ -246,10 +249,6 @@
   [
    "Fireblaze AI School",
    3
-  ],
-  [
-   "NielsenIQ",
-   3
   ]
  ],
  "by_source": [
@@ -259,11 +258,11 @@
   ],
   [
    "smartrecruiters",
-   15
+   16
   ],
   [
    "lever",
-   14
+   15
   ],
   [
    "greenhouse",
@@ -275,31 +274,6 @@
   ]
  ],
  "history": [
-  {
-   "date": "2026-12-16",
-   "time": "21:47",
-   "fetched": 10038,
-   "india": 2843,
-   "fresher_rules": 911,
-   "exact_dupes": 144,
-   "fuzzy_dupes": 41,
-   "rejected_by_llm": 342,
-   "published": 384,
-   "newly_tagged": 0,
-   "from_cache": 726,
-   "llm_calls": 0,
-   "input_tokens": 0,
-   "output_tokens": 0,
-   "cost_usd": 0.0,
-   "model": null,
-   "boards": 82,
-   "by_source": {
-    "greenhouse": 7030,
-    "lever": 730,
-    "ashby": 664,
-    "smartrecruiters": 864
-   }
-  },
   {
    "date": "2026-12-17",
    "time": "13:50",
@@ -1038,6 +1012,31 @@
     "ashby": 597,
     "smartrecruiters": 849,
     "adzuna": 50
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "time": "18:56",
+   "fetched": 9713,
+   "india": 2757,
+   "fresher_rules": 945,
+   "exact_dupes": 142,
+   "fuzzy_dupes": 44,
+   "rejected_by_llm": 321,
+   "published": 438,
+   "newly_tagged": 3,
+   "from_cache": 756,
+   "llm_calls": 1,
+   "input_tokens": 1385,
+   "output_tokens": 161,
+   "cost_usd": 0.000588,
+   "model": "gemini-3.1-flash-lite",
+   "boards": 82,
+   "by_source": {
+    "greenhouse": 6749,
+    "lever": 720,
+    "ashby": 597,
+    "smartrecruiters": 855
    }
   }
  ],
