@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T15:09+05:30",
+ "updated_at": "2027-01-01T19:24+05:30",
  "model": "gemini-3.1-flash-lite",
  "price": {
   "input_per_m": 0.25,
@@ -8,28 +8,27 @@
  },
  "latest": {
   "date": "2027-01-01",
-  "time": "15:09",
-  "fetched": 9671,
-  "india": 2728,
+  "time": "19:24",
+  "fetched": 9669,
+  "india": 2727,
   "fresher_rules": 931,
   "exact_dupes": 140,
   "fuzzy_dupes": 43,
   "rejected_by_llm": 307,
   "published": 441,
-  "newly_tagged": 22,
-  "from_cache": 726,
-  "llm_calls": 1,
-  "input_tokens": 3873,
-  "output_tokens": 1121,
-  "cost_usd": 0.00265,
-  "model": "gemini-3.1-flash-lite",
+  "newly_tagged": 0,
+  "from_cache": 748,
+  "llm_calls": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "cost_usd": 0.0,
+  "model": null,
   "boards": 82,
   "by_source": {
-   "greenhouse": 6735,
+   "greenhouse": 6733,
    "lever": 721,
    "ashby": 597,
-   "smartrecruiters": 856,
-   "adzuna": 50
+   "smartrecruiters": 856
   }
  },
  "cost": {
@@ -275,31 +274,6 @@
   ]
  ],
  "history": [
-  {
-   "date": "2026-12-17",
-   "time": "17:22",
-   "fetched": 10027,
-   "india": 2840,
-   "fresher_rules": 935,
-   "exact_dupes": 143,
-   "fuzzy_dupes": 46,
-   "rejected_by_llm": 339,
-   "published": 407,
-   "newly_tagged": 1,
-   "from_cache": 745,
-   "llm_calls": 1,
-   "input_tokens": 1073,
-   "output_tokens": 60,
-   "cost_usd": 0.000358,
-   "model": "gemini-3.1-flash-lite",
-   "boards": 82,
-   "by_source": {
-    "greenhouse": 7003,
-    "lever": 733,
-    "ashby": 665,
-    "smartrecruiters": 853
-   }
-  },
   {
    "date": "2026-12-18",
    "time": "13:34",
@@ -1038,6 +1012,31 @@
     "ashby": 597,
     "smartrecruiters": 856,
     "adzuna": 50
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "time": "19:24",
+   "fetched": 9669,
+   "india": 2727,
+   "fresher_rules": 931,
+   "exact_dupes": 140,
+   "fuzzy_dupes": 43,
+   "rejected_by_llm": 307,
+   "published": 441,
+   "newly_tagged": 0,
+   "from_cache": 748,
+   "llm_calls": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cost_usd": 0.0,
+   "model": null,
+   "boards": 82,
+   "by_source": {
+    "greenhouse": 6733,
+    "lever": 721,
+    "ashby": 597,
+    "smartrecruiters": 856
    }
   }
  ],
