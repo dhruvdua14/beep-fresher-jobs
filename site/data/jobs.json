@@ -1,7 +1,55 @@
 {
- "updated_at": "2026-12-31T18:56+05:30",
- "count": 438,
+ "updated_at": "2027-01-01T15:09+05:30",
+ "count": 441,
  "jobs": [
+  {
+   "id": "f59bd6935dc8",
+   "title": "HR Executive (Fresher)",
+   "company": "ESGA",
+   "location": "India, India",
+   "cities": [
+    "Other India"
+   ],
+   "role": "HR & Recruiting",
+   "level": "Fresher",
+   "confidence": 1.0,
+   "url": "https://www.adzuna.in/details/6026543808?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-31",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "2e697aef4bb7",
+   "title": "Junior SEO Executive",
+   "company": "WebIndia Inc.",
+   "location": "Naranpura Vistar, Ahmedabad, India",
+   "cities": [
+    "Remote"
+   ],
+   "role": "Marketing",
+   "level": "Early career",
+   "confidence": 1.0,
+   "url": "https://www.adzuna.in/details/6026038058?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-31",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "d5cf427901e1",
+   "title": "Junior interior Designer",
+   "company": "III Studio",
+   "location": "Hyderabad, Telangana, India",
+   "cities": [
+    "Hyderabad"
+   ],
+   "role": "Design",
+   "level": "Fresher",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/6026063332?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-31",
+   "first_seen": "2027-01-01"
+  },
   {
    "id": "be023e8a4cbe",
    "title": "Product Operation - Associate",
@@ -33,6 +81,22 @@
    "source": "smartrecruiters",
    "posted_at": "2026-12-31",
    "first_seen": "2026-12-31"
+  },
+  {
+   "id": "ae2c31128cac",
+   "title": "Associate Data Scientist",
+   "company": "NielsenIQ",
+   "location": "Pune, MH, India",
+   "cities": [
+    "Pune"
+   ],
+   "role": "Data & Analytics",
+   "level": "Fresher",
+   "confidence": 1.0,
+   "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000169542074",
+   "source": "smartrecruiters",
+   "posted_at": "2026-12-31",
+   "first_seen": "2026-11-23"
   },
   {
    "id": "70aa8afd49c5",
@@ -179,6 +243,22 @@
    "first_seen": "2026-12-30"
   },
   {
+   "id": "3ec3e27b59d8",
+   "title": "Junior Urban Planning",
+   "company": "Spatial Flytech Solution Pvt Ltd",
+   "location": "Dharmapuri, Tamil Nadu, India",
+   "cities": [
+    "Other India"
+   ],
+   "role": "Other",
+   "level": "Fresher",
+   "confidence": 0.8,
+   "url": "https://www.adzuna.in/details/6023683085?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-28",
+   "first_seen": "2027-01-01"
+  },
+  {
    "id": "c25f3e3bbc47",
    "title": "Finance Intern",
    "company": "Fireblaze AI School",
@@ -289,6 +369,38 @@
    "source": "adzuna",
    "posted_at": "2026-12-27",
    "first_seen": "2026-12-31"
+  },
+  {
+   "id": "028f85174313",
+   "title": "Junior Executive, Accounts Payable",
+   "company": "Gradiant",
+   "location": "Chennai, Tamil Nadu, India",
+   "cities": [
+    "Chennai"
+   ],
+   "role": "Finance & Accounting",
+   "level": "Fresher",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/6021835970?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-26",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "f6e3117d073f",
+   "title": "Associate",
+   "company": "Varun Beverages",
+   "location": "India, India",
+   "cities": [
+    "Other India"
+   ],
+   "role": "Core Engineering",
+   "level": "Fresher",
+   "confidence": 1.0,
+   "url": "https://www.adzuna.in/details/6021953664?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-26",
+   "first_seen": "2027-01-01"
   },
   {
    "id": "93fd17d37658",
@@ -819,6 +931,38 @@
    "first_seen": "2026-11-18"
   },
   {
+   "id": "b2bc5ce8a346",
+   "title": "Junior Videographer / Photographer",
+   "company": "Represent Media",
+   "location": "Bangalore, Karnataka, India",
+   "cities": [
+    "Bengaluru"
+   ],
+   "role": "Content & Communications",
+   "level": "Early career",
+   "confidence": 1.0,
+   "url": "https://www.adzuna.in/details/6017790329?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-23",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "06d30dbdfb02",
+   "title": "Junior .Net Developer",
+   "company": "nCircle Tech Pvt. Ltd.",
+   "location": "Warje, Pune, India",
+   "cities": [
+    "Pune"
+   ],
+   "role": "Software Engineering",
+   "level": "Early career",
+   "confidence": 1.0,
+   "url": "https://www.adzuna.in/details/6017416118?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-23",
+   "first_seen": "2027-01-01"
+  },
+  {
    "id": "f661022c9949",
    "title": "Intern - Pricing",
    "company": "RGA",
@@ -1124,6 +1268,22 @@
    "first_seen": "2026-11-23"
   },
   {
+   "id": "49d59be5edb4",
+   "title": "Junior QA Engineer",
+   "company": "Techfaya Innovations Pvt Ltd",
+   "location": "Thiruvananthapuram, Kerala, India",
+   "cities": [
+    "Thiruvananthapuram"
+   ],
+   "role": "Software Engineering",
+   "level": "Fresher",
+   "confidence": 1.0,
+   "url": "https://www.adzuna.in/details/6017232649?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-22",
+   "first_seen": "2027-01-01"
+  },
+  {
    "id": "58631abee5e9",
    "title": "Design Intern",
    "company": "Save8",
@@ -1316,6 +1476,22 @@
    "first_seen": "2026-12-22"
   },
   {
+   "id": "a6c0a441f090",
+   "title": "Junior Operations Executive",
+   "company": "Finnovate",
+   "location": "Chunabhatti, Mumbai, India",
+   "cities": [
+    "Mumbai"
+   ],
+   "role": "Operations & Supply Chain",
+   "level": "Fresher",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/6015927473?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-21",
+   "first_seen": "2027-01-01"
+  },
+  {
    "id": "dd1111b479a5",
    "title": "Software Developer Fresher Hyderabad",
    "company": "MAK",
@@ -1493,6 +1669,38 @@
    "first_seen": "2026-11-18"
   },
   {
+   "id": "c18b0b0d1ac8",
+   "title": "Junior Service Engineer",
+   "company": "Wabtec",
+   "location": "Gandhidham, Kutch, India",
+   "cities": [
+    "Other India"
+   ],
+   "role": "Core Engineering",
+   "level": "Fresher",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/6010124312?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-19",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "e306935bbd91",
+   "title": "Junior Accountant – Tiruchirappalli",
+   "company": "Sisco Jobs",
+   "location": "Manachanallur, Tiruchirappalli, India",
+   "cities": [
+    "Other India"
+   ],
+   "role": "Finance & Accounting",
+   "level": "Fresher",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/6011084833?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-19",
+   "first_seen": "2027-01-01"
+  },
+  {
    "id": "42fe7a696988",
    "title": "Trainee - Paid Media",
    "company": "Amura",
@@ -1635,6 +1843,22 @@
    "source": "adzuna",
    "posted_at": "2026-12-19",
    "first_seen": "2026-11-18"
+  },
+  {
+   "id": "04f4793ef1dc",
+   "title": "Junior Project Engineer",
+   "company": "CRA",
+   "location": "Noida, Ghaziabad, India",
+   "cities": [
+    "Noida"
+   ],
+   "role": "Core Engineering",
+   "level": "Fresher",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/6008718937?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-18",
+   "first_seen": "2027-01-01"
   },
   {
    "id": "1da5aeaa5b04",
@@ -1780,6 +2004,38 @@
    "source": "adzuna",
    "posted_at": "2026-12-18",
    "first_seen": "2026-11-18"
+  },
+  {
+   "id": "1abc330f1282",
+   "title": "Certified Freshers Medical Coding- Chennai",
+   "company": "R1",
+   "location": "Chennai, Tamil Nadu, India",
+   "cities": [
+    "Chennai"
+   ],
+   "role": "Other",
+   "level": "Fresher",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/6008601190?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-17",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "ebe0d337c787",
+   "title": "Student admission Counsellor -Junior Tamil Nadu",
+   "company": "LeadIAS Private Limited",
+   "location": "Tamil Nadu, India, India",
+   "cities": [
+    "Other India"
+   ],
+   "role": "Sales & Business Development",
+   "level": "Fresher",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/6007651536?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-17",
+   "first_seen": "2027-01-01"
   },
   {
    "id": "f5d5788c6d23",
@@ -2439,6 +2695,22 @@
    "source": "lever",
    "posted_at": "2026-12-16",
    "first_seen": "2026-12-16"
+  },
+  {
+   "id": "3fdc0b0aa262",
+   "title": "Intern",
+   "company": "Magna International, Inc",
+   "location": "Pune, Maharashtra, India",
+   "cities": [
+    "Pune"
+   ],
+   "role": "Other",
+   "level": "Internship",
+   "confidence": 0.8,
+   "url": "https://www.adzuna.in/details/6005979022?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-16",
+   "first_seen": "2026-11-18"
   },
   {
    "id": "9591ac1c5012",
@@ -5982,6 +6254,54 @@
    "first_seen": "2026-11-19"
   },
   {
+   "id": "ef01f7edc1fd",
+   "title": "Apprentice",
+   "company": "American Express",
+   "location": "India, India",
+   "cities": [
+    "Other India"
+   ],
+   "role": "Software Engineering",
+   "level": "Internship",
+   "confidence": 0.8,
+   "url": "https://www.adzuna.in/details/5987462387?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "first_seen": "2026-11-18"
+  },
+  {
+   "id": "3680fec9ef2f",
+   "title": "Intern",
+   "company": "GE HealthCare",
+   "location": "Bangalore, Karnataka, India",
+   "cities": [
+    "Bengaluru"
+   ],
+   "role": "Software Engineering",
+   "level": "Internship",
+   "confidence": 1.0,
+   "url": "https://www.adzuna.in/details/5985834603?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-02",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "c36fa39d938c",
+   "title": "Trainee",
+   "company": "Rockwell Automation",
+   "location": "India, India",
+   "cities": [
+    "Other India"
+   ],
+   "role": "Core Engineering",
+   "level": "Fresher",
+   "confidence": 0.8,
+   "url": "https://www.adzuna.in/details/5986470988?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-02",
+   "first_seen": "2027-01-01"
+  },
+  {
    "id": "4f99f89883d3",
    "title": "Apprentice-Finance",
    "company": "Eaton Corporation",
@@ -6254,247 +6574,6 @@
    "first_seen": "2026-11-18"
   },
   {
-   "id": "b324bb906875",
-   "title": "Marketing Intern",
-   "company": "Sun360",
-   "location": "Vasco da Gama, South Goa, India",
-   "cities": [
-    "Other India"
-   ],
-   "role": "Marketing",
-   "level": "Internship",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5984730032?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-12-01",
-   "first_seen": "2026-12-25"
-  },
-  {
-   "id": "1db01a222207",
-   "title": "Trainee",
-   "company": "Rockwell Automation",
-   "location": "Chennai, Tamil Nadu, India",
-   "cities": [
-    "Chennai"
-   ],
-   "role": "Other",
-   "level": "Fresher",
-   "confidence": 0.6,
-   "url": "https://www.adzuna.in/details/5984617529?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-12-01",
-   "first_seen": "2026-12-17"
-  },
-  {
-   "id": "bc77e18ecd32",
-   "title": "Graduate Engineering Technician",
-   "company": "Micron",
-   "location": "India, India",
-   "cities": [
-    "Other India"
-   ],
-   "role": "Core Engineering",
-   "level": "Fresher",
-   "confidence": 0.8,
-   "url": "https://www.adzuna.in/details/5984904725?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-12-01",
-   "first_seen": "2026-12-17"
-  },
-  {
-   "id": "e43e62f7dd5d",
-   "title": "SALES TRAINEE",
-   "company": "Vrinda International",
-   "location": "India, India",
-   "cities": [
-    "Other India"
-   ],
-   "role": "Sales & Business Development",
-   "level": "Fresher",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5984736425?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-12-01",
-   "first_seen": "2026-12-17"
-  },
-  {
-   "id": "ebc6be03cf4c",
-   "title": "Process Associate",
-   "company": "Artech Infosystems Private Limited",
-   "location": "Noida, Ghaziabad, India",
-   "cities": [
-    "Noida"
-   ],
-   "role": "Customer Success & Support",
-   "level": "Fresher",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5983879637?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-12-01",
-   "first_seen": "2026-12-14"
-  },
-  {
-   "id": "e953301c7e7f",
-   "title": "Panel Helpdesk Trainee (Voice)",
-   "company": "Sago",
-   "location": "India, India",
-   "cities": [
-    "Other India"
-   ],
-   "role": "Customer Success & Support",
-   "level": "Fresher",
-   "confidence": 0.8,
-   "url": "https://www.adzuna.in/details/5984298407?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-12-01",
-   "first_seen": "2026-12-11"
-  },
-  {
-   "id": "a19d780d7083",
-   "title": "Hiring Telecollections & Telesales",
-   "company": "Wroots Global Private Limited",
-   "location": "Bangalore, Karnataka, India",
-   "cities": [
-    "Bengaluru"
-   ],
-   "role": "Sales & Business Development",
-   "level": "Fresher",
-   "confidence": 1.0,
-   "url": "https://www.adzuna.in/details/5983879636?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-12-01",
-   "first_seen": "2026-12-09"
-  },
-  {
-   "id": "11630515a751",
-   "title": "AI Intern",
-   "company": "Evnek Technologies Pvt Ltd",
-   "location": "Immedihalli, Bangalore, India",
-   "cities": [
-    "Bengaluru",
-    "Remote"
-   ],
-   "role": "AI / ML",
-   "level": "Internship",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5984736428?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-12-01",
-   "first_seen": "2026-12-07"
-  },
-  {
-   "id": "95688257d1d8",
-   "title": "Digital Marketing Intern",
-   "company": "Aarna Systems",
-   "location": "Pune, Maharashtra, India",
-   "cities": [
-    "Pune"
-   ],
-   "role": "Marketing",
-   "level": "Internship",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5984919430?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-12-01",
-   "first_seen": "2026-12-04"
-  },
-  {
-   "id": "3413a5f3e607",
-   "title": "Apprentice - CMD",
-   "company": "Clifford Chance",
-   "location": "Delhi, India, India",
-   "cities": [
-    "Delhi"
-   ],
-   "role": "Other",
-   "level": "Internship",
-   "confidence": 0.7,
-   "url": "https://www.adzuna.in/land/ad/5984345004?se=tCxMfbrt8RGCVKvD_uTuqg&utm_medium=api&utm_source=fe7c6c25&v=5BB42A739DD18D05446E4BA4BB6F55E5641E8AE2",
-   "source": "adzuna",
-   "posted_at": "2026-12-01",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "9005847117d3",
-   "title": "BITs Interns Jan - June 2027",
-   "company": "Deutsche Bank",
-   "location": "Pune, Maharashtra, India",
-   "cities": [
-    "Pune"
-   ],
-   "role": "Software Engineering",
-   "level": "Internship",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/land/ad/5984346054?se=tCxMfbrt8RGCVKvD_uTuqg&utm_medium=api&utm_source=fe7c6c25&v=07CC3FACA53EC7F5C118A2E1DF6E30648B2D3E51",
-   "source": "adzuna",
-   "posted_at": "2026-12-01",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "bcea20626188",
-   "title": "Fixtures- SolidWorks Jr. Engineer",
-   "company": "Jabil",
-   "location": "India, India",
-   "cities": [
-    "Other India"
-   ],
-   "role": "Core Engineering",
-   "level": "Fresher",
-   "confidence": 0.8,
-   "url": "https://www.adzuna.in/land/ad/5984345090?se=tCxMfbrt8RGCVKvD_uTuqg&utm_medium=api&utm_source=fe7c6c25&v=1934BEA41B52D52F572EC4E283FA1C3CCFCDE2E2",
-   "source": "adzuna",
-   "posted_at": "2026-12-01",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "c2d830c27174",
-   "title": "Management Trainee- Talent Aquisition",
-   "company": "Jabil",
-   "location": "India, India",
-   "cities": [
-    "Other India"
-   ],
-   "role": "HR & Recruiting",
-   "level": "Fresher",
-   "confidence": 0.8,
-   "url": "https://www.adzuna.in/land/ad/5984345020?se=tCxMfbrt8RGCVKvD_uTuqg&utm_medium=api&utm_source=fe7c6c25&v=EE341561662DBCE4DB277021D6B6C7C23C232D89",
-   "source": "adzuna",
-   "posted_at": "2026-12-01",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "c478805dd1f5",
-   "title": "Intern",
-   "company": "GE HealthCare",
-   "location": "India, India",
-   "cities": [
-    "Other India"
-   ],
-   "role": "Software Engineering",
-   "level": "Internship",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5984917116?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-12-01",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "224783b41164",
-   "title": "Google Cloud Engineer, Associate",
-   "company": "Deutsche Bank",
-   "location": "Pune, Maharashtra, India",
-   "cities": [
-    "Pune"
-   ],
-   "role": "Software Engineering",
-   "level": "Fresher",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/land/ad/5984345889?se=HCRvk-Xt8RG94orR0PdakQ&utm_medium=api&utm_source=fe7c6c25&v=4A25A520F97587D957564705F92FE15AEEEC56FE",
-   "source": "adzuna",
-   "posted_at": "2026-12-01",
-   "first_seen": "2026-12-02"
-  },
-  {
    "id": "98be9a0f552a",
    "title": "Customer Service Consultant",
    "company": "Sutherland",
@@ -6509,38 +6588,6 @@
    "source": "smartrecruiters",
    "posted_at": "2026-12-01",
    "first_seen": "2026-11-26"
-  },
-  {
-   "id": "ef01f7edc1fd",
-   "title": "Apprentice",
-   "company": "American Express",
-   "location": "India, India",
-   "cities": [
-    "Other India"
-   ],
-   "role": "Software Engineering",
-   "level": "Internship",
-   "confidence": 0.8,
-   "url": "https://www.adzuna.in/details/5984919669?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-12-01",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "3fdc0b0aa262",
-   "title": "Intern",
-   "company": "Magna International, Inc",
-   "location": "Pune, Maharashtra, India",
-   "cities": [
-    "Pune"
-   ],
-   "role": "Other",
-   "level": "Internship",
-   "confidence": 0.8,
-   "url": "https://www.adzuna.in/details/5984058102?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-12-01",
-   "first_seen": "2026-11-18"
   },
   {
    "id": "50bfd72e6beb",

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T18:56+05:30",
+ "updated_at": "2027-01-01T15:09+05:30",
  "model": "gemini-3.1-flash-lite",
  "price": {
   "input_per_m": 0.25,
@@ -7,37 +7,38 @@
   "usd_to_inr": 84.0
  },
  "latest": {
-  "date": "2026-12-31",
-  "time": "18:56",
-  "fetched": 9713,
-  "india": 2757,
-  "fresher_rules": 945,
-  "exact_dupes": 142,
-  "fuzzy_dupes": 44,
-  "rejected_by_llm": 321,
-  "published": 438,
-  "newly_tagged": 3,
-  "from_cache": 756,
+  "date": "2027-01-01",
+  "time": "15:09",
+  "fetched": 9671,
+  "india": 2728,
+  "fresher_rules": 931,
+  "exact_dupes": 140,
+  "fuzzy_dupes": 43,
+  "rejected_by_llm": 307,
+  "published": 441,
+  "newly_tagged": 22,
+  "from_cache": 726,
   "llm_calls": 1,
-  "input_tokens": 1385,
-  "output_tokens": 161,
-  "cost_usd": 0.000588,
+  "input_tokens": 3873,
+  "output_tokens": 1121,
+  "cost_usd": 0.00265,
   "model": "gemini-3.1-flash-lite",
   "boards": 82,
   "by_source": {
-   "greenhouse": 6749,
-   "lever": 720,
+   "greenhouse": 6735,
+   "lever": 721,
    "ashby": 597,
-   "smartrecruiters": 855
+   "smartrecruiters": 856,
+   "adzuna": 50
   }
  },
  "cost": {
-  "posts_tagged_all_time": 794,
-  "input_tokens": 156314,
-  "output_tokens": 35894,
-  "usd_all_time": 0.092921,
-  "usd_per_1000": 0.117,
-  "tokens_per_post": 242
+  "posts_tagged_all_time": 813,
+  "input_tokens": 158989,
+  "output_tokens": 36861,
+  "usd_all_time": 0.09504,
+  "usd_per_1000": 0.1169,
+  "tokens_per_post": 241
  },
  "by_role": [
   [
@@ -45,36 +46,36 @@
    57
   ],
   [
-   "Sales & Business Development",
-   53
+   "Core Engineering",
+   55
   ],
   [
-   "Core Engineering",
-   53
+   "Sales & Business Development",
+   52
+  ],
+  [
+   "Finance & Accounting",
+   45
   ],
   [
    "HR & Recruiting",
    44
   ],
   [
+   "Operations & Supply Chain",
+   43
+  ],
+  [
    "Other",
    43
   ],
   [
-   "Finance & Accounting",
-   43
-  ],
-  [
-   "Operations & Supply Chain",
-   42
-  ],
-  [
    "Marketing",
-   28
+   27
   ],
   [
    "Customer Success & Support",
-   18
+   16
   ],
   [
    "Consulting & Strategy",
@@ -82,15 +83,15 @@
   ],
   [
    "Content & Communications",
-   12
+   13
   ],
   [
    "Design",
-   10
+   11
   ],
   [
    "Data & Analytics",
-   8
+   9
   ],
   [
    "Product",
@@ -98,7 +99,7 @@
   ],
   [
    "AI / ML",
-   6
+   5
   ]
  ],
  "by_city": [
@@ -112,26 +113,26 @@
   ],
   [
    "Mumbai",
-   39
+   40
   ],
   [
    "Hyderabad",
-   28
+   29
   ],
   [
    "Chennai",
-   26
+   27
   ],
   [
    "Noida",
    25
   ],
   [
-   "Pune",
-   21
+   "Remote",
+   20
   ],
   [
-   "Remote",
+   "Pune",
    20
   ],
   [
@@ -148,7 +149,7 @@
   ],
   [
    "Delhi",
-   12
+   11
   ],
   [
    "Coimbatore",
@@ -164,7 +165,7 @@
   ],
   [
    "Thiruvananthapuram",
-   4
+   5
   ],
   [
    "Chandigarh",
@@ -177,16 +178,16 @@
  ],
  "by_level": [
   [
-   "Internship",
-   212
+   "Fresher",
+   214
   ],
   [
-   "Fresher",
-   209
+   "Internship",
+   207
   ],
   [
    "Early career",
-   17
+   20
   ]
  ],
  "by_company": [
@@ -203,6 +204,10 @@
    6
   ],
   [
+   "NielsenIQ",
+   5
+  ],
+  [
    "Revolut",
    5
   ],
@@ -213,10 +218,6 @@
   [
    "Bosch Group",
    5
-  ],
-  [
-   "NielsenIQ",
-   4
   ],
   [
    "Ayush",
@@ -254,11 +255,11 @@
  "by_source": [
   [
    "adzuna",
-   396
+   398
   ],
   [
    "smartrecruiters",
-   16
+   17
   ],
   [
    "lever",
@@ -274,32 +275,6 @@
   ]
  ],
  "history": [
-  {
-   "date": "2026-12-17",
-   "time": "13:50",
-   "fetched": 10028,
-   "india": 2842,
-   "fresher_rules": 934,
-   "exact_dupes": 144,
-   "fuzzy_dupes": 46,
-   "rejected_by_llm": 337,
-   "published": 407,
-   "newly_tagged": 33,
-   "from_cache": 711,
-   "llm_calls": 1,
-   "input_tokens": 5300,
-   "output_tokens": 1256,
-   "cost_usd": 0.003209,
-   "model": "gemini-3.1-flash-lite",
-   "boards": 82,
-   "by_source": {
-    "greenhouse": 7002,
-    "lever": 729,
-    "ashby": 665,
-    "smartrecruiters": 859,
-    "adzuna": 50
-   }
-  },
   {
    "date": "2026-12-17",
    "time": "17:22",
@@ -1037,6 +1012,32 @@
     "lever": 720,
     "ashby": 597,
     "smartrecruiters": 855
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "time": "15:09",
+   "fetched": 9671,
+   "india": 2728,
+   "fresher_rules": 931,
+   "exact_dupes": 140,
+   "fuzzy_dupes": 43,
+   "rejected_by_llm": 307,
+   "published": 441,
+   "newly_tagged": 22,
+   "from_cache": 726,
+   "llm_calls": 1,
+   "input_tokens": 3873,
+   "output_tokens": 1121,
+   "cost_usd": 0.00265,
+   "model": "gemini-3.1-flash-lite",
+   "boards": 82,
+   "by_source": {
+    "greenhouse": 6735,
+    "lever": 721,
+    "ashby": 597,
+    "smartrecruiters": 856,
+    "adzuna": 50
    }
   }
  ],
