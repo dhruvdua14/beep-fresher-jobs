@@ -1,6 +1,6 @@
 {
- "updated_at": "2027-01-01T19:24+05:30",
- "count": 441,
+ "updated_at": "2027-01-02T14:30+05:30",
+ "count": 429,
  "jobs": [
   {
    "id": "f59bd6935dc8",
@@ -369,6 +369,22 @@
    "source": "adzuna",
    "posted_at": "2026-12-27",
    "first_seen": "2026-12-31"
+  },
+  {
+   "id": "de23824ea61b",
+   "title": "Talent Acquisition & Employer Branding Intern",
+   "company": "StraitsX",
+   "location": "India, India",
+   "cities": [
+    "Other India"
+   ],
+   "role": "HR & Recruiting",
+   "level": "Internship",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/6021850538?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-26",
+   "first_seen": "2027-01-02"
   },
   {
    "id": "028f85174313",
@@ -899,22 +915,6 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "f92ffb6c77f2",
-   "title": "Product Management Intern",
-   "company": "Rubrik Job Board",
-   "location": "Bangalore",
-   "cities": [
-    "Bengaluru"
-   ],
-   "role": "Product",
-   "level": "Internship",
-   "confidence": 0.9,
-   "url": "https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024",
-   "source": "greenhouse",
-   "posted_at": "2026-12-24",
-   "first_seen": "2026-11-18"
-  },
-  {
    "id": "9638d654bb50",
    "title": "Machine Operators / Helpers / Assistants - (Male/Freshers)",
    "company": "Ayush",
@@ -929,6 +929,22 @@
    "source": "adzuna",
    "posted_at": "2026-12-24",
    "first_seen": "2026-11-18"
+  },
+  {
+   "id": "a73270dfb5f2",
+   "title": "Hiring || Service Engineer-Medical Equipment-Ludhiana",
+   "company": "2coms",
+   "location": "Tondiarpet Fort St George, Chennai, India",
+   "cities": [
+    "Chennai"
+   ],
+   "role": "Core Engineering",
+   "level": "Early career",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/6017416198?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-23",
+   "first_seen": "2027-01-02"
   },
   {
    "id": "b2bc5ce8a346",
@@ -974,22 +990,6 @@
    "level": "Internship",
    "confidence": 0.8,
    "url": "https://www.adzuna.in/details/6018595478?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-12-23",
-   "first_seen": "2026-12-31"
-  },
-  {
-   "id": "cdfc243b0df5",
-   "title": "EIC- Apprentice",
-   "company": "Cushman & Wakefield",
-   "location": "Chennai, Tamil Nadu, India",
-   "cities": [
-    "Chennai"
-   ],
-   "role": "Core Engineering",
-   "level": "Internship",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/6018579054?utm_medium=api&utm_source=fe7c6c25",
    "source": "adzuna",
    "posted_at": "2026-12-23",
    "first_seen": "2026-12-31"
@@ -1667,6 +1667,22 @@
    "source": "adzuna",
    "posted_at": "2026-12-20",
    "first_seen": "2026-11-18"
+  },
+  {
+   "id": "74a3598f6298",
+   "title": "Hiring Sales Executive for Internal Sale, Goa",
+   "company": "EducoHire",
+   "location": "Panaji, North Goa, India",
+   "cities": [
+    "Other India"
+   ],
+   "role": "Sales & Business Development",
+   "level": "Fresher",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/6011084697?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-19",
+   "first_seen": "2027-01-02"
   },
   {
    "id": "c18b0b0d1ac8",
@@ -3577,6 +3593,22 @@
    "first_seen": "2026-11-18"
   },
   {
+   "id": "821b592d4fb4",
+   "title": "EIC Apprentice",
+   "company": "Cushman & Wakefield",
+   "location": "India, India",
+   "cities": [
+    "Other India"
+   ],
+   "role": "Finance & Accounting",
+   "level": "Internship",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/5998130453?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-10",
+   "first_seen": "2027-01-02"
+  },
+  {
    "id": "94a1fb7cea35",
    "title": "Apprentice- Purchasing",
    "company": "Oceaneering",
@@ -4219,6 +4251,38 @@
    "first_seen": "2026-11-25"
   },
   {
+   "id": "13b6664232fa",
+   "title": "Sewing Trainee",
+   "company": "Prithvi Inner Wears",
+   "location": "India, India",
+   "cities": [
+    "Other India"
+   ],
+   "role": "Operations & Supply Chain",
+   "level": "Fresher",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/5998076204?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-10",
+   "first_seen": "2026-11-18"
+  },
+  {
+   "id": "9f3685b04360",
+   "title": "Apprentice Hiring for 2027- 2028",
+   "company": "Deutsche Bank",
+   "location": "India, India",
+   "cities": [
+    "Mumbai"
+   ],
+   "role": "Other",
+   "level": "Internship",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/5996259945?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-09",
+   "first_seen": "2027-01-02"
+  },
+  {
    "id": "b706e7a5d0f7",
    "title": "Intern (Technician)",
    "company": "CSA Group",
@@ -4682,6 +4746,22 @@
    "source": "adzuna",
    "posted_at": "2026-12-09",
    "first_seen": "2026-11-19"
+  },
+  {
+   "id": "19139db9b85d",
+   "title": "Apprentice",
+   "company": "Piramal Pharma",
+   "location": "India, India",
+   "cities": [
+    "Other India"
+   ],
+   "role": "HR & Recruiting",
+   "level": "Internship",
+   "confidence": 0.9,
+   "url": "https://www.adzuna.in/details/5996267314?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-09",
+   "first_seen": "2026-11-18"
   },
   {
    "id": "f406ffd51bf9",
@@ -5870,6 +5950,22 @@
    "first_seen": "2026-11-18"
   },
   {
+   "id": "6c490cf58533",
+   "title": "WE ARE HIRING | PROCUREMENT & STRATEGIC SOURCING |",
+   "company": "Livec Staffing Services Private Limited",
+   "location": "Pune, Maharashtra, India",
+   "cities": [
+    "Pune"
+   ],
+   "role": "Operations & Supply Chain",
+   "level": "Fresher",
+   "confidence": 1.0,
+   "url": "https://www.adzuna.in/details/5987240025?utm_medium=api&utm_source=fe7c6c25",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "first_seen": "2027-01-02"
+  },
+  {
    "id": "ad784d888cb0",
    "title": "Growth Intern",
    "company": "Atlys",
@@ -6270,310 +6366,6 @@
    "first_seen": "2026-11-18"
   },
   {
-   "id": "3680fec9ef2f",
-   "title": "Intern",
-   "company": "GE HealthCare",
-   "location": "Bangalore, Karnataka, India",
-   "cities": [
-    "Bengaluru"
-   ],
-   "role": "Software Engineering",
-   "level": "Internship",
-   "confidence": 1.0,
-   "url": "https://www.adzuna.in/details/5985834603?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-12-02",
-   "first_seen": "2027-01-01"
-  },
-  {
-   "id": "c36fa39d938c",
-   "title": "Trainee",
-   "company": "Rockwell Automation",
-   "location": "India, India",
-   "cities": [
-    "Other India"
-   ],
-   "role": "Core Engineering",
-   "level": "Fresher",
-   "confidence": 0.8,
-   "url": "https://www.adzuna.in/details/5986470988?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-12-02",
-   "first_seen": "2027-01-01"
-  },
-  {
-   "id": "4f99f89883d3",
-   "title": "Apprentice-Finance",
-   "company": "Eaton Corporation",
-   "location": "Pune, Maharashtra, India",
-   "cities": [
-    "Pune"
-   ],
-   "role": "Finance & Accounting",
-   "level": "Internship",
-   "confidence": 1.0,
-   "url": "https://www.adzuna.in/details/5985834467?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-12-02",
-   "first_seen": "2026-12-31"
-  },
-  {
-   "id": "9ae511c92cea",
-   "title": "EIC Apprentice",
-   "company": "Cushman & Wakefield",
-   "location": "Gurgaon, Haryana, India",
-   "cities": [
-    "Gurugram"
-   ],
-   "role": "Core Engineering",
-   "level": "Internship",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5986476655?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-12-02",
-   "first_seen": "2026-12-31"
-  },
-  {
-   "id": "fb64245ca929",
-   "title": "Data Entry Operator",
-   "company": "T & M Services Consulting Private Limited",
-   "location": "Hyderabad, Telangana, India",
-   "cities": [
-    "Hyderabad"
-   ],
-   "role": "Operations & Supply Chain",
-   "level": "Fresher",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5985708361?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-12-02",
-   "first_seen": "2026-12-26"
-  },
-  {
-   "id": "2febe1a8be86",
-   "title": "Apprentice Hiring for 2026- 2027",
-   "company": "Deutsche Bank",
-   "location": "India, India",
-   "cities": [
-    "Mumbai"
-   ],
-   "role": "Other",
-   "level": "Internship",
-   "confidence": 0.8,
-   "url": "https://www.adzuna.in/details/5986465498?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-12-02",
-   "first_seen": "2026-12-20"
-  },
-  {
-   "id": "5fee5fc3eff9",
-   "title": "Junior Finance Associate",
-   "company": "Foyr",
-   "location": "Hyderabad, Telangana, India",
-   "cities": [
-    "Hyderabad"
-   ],
-   "role": "Finance & Accounting",
-   "level": "Fresher",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5985679683?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-12-02",
-   "first_seen": "2026-12-20"
-  },
-  {
-   "id": "9404b215b199",
-   "title": "Accounting and Settlement - Fresher Role",
-   "company": "WTW",
-   "location": "Thane, Maharashtra, India",
-   "cities": [
-    "Mumbai"
-   ],
-   "role": "Finance & Accounting",
-   "level": "Fresher",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5986177389?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-12-02",
-   "first_seen": "2026-12-18"
-  },
-  {
-   "id": "53f67f0fa83f",
-   "title": "IT Recruitment (Internship)",
-   "company": "Virtual Connect Solutions",
-   "location": "Hyderabad, Telangana, India",
-   "cities": [
-    "Hyderabad"
-   ],
-   "role": "HR & Recruiting",
-   "level": "Internship",
-   "confidence": 1.0,
-   "url": "https://www.adzuna.in/details/5985679435?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-12-02",
-   "first_seen": "2026-12-16"
-  },
-  {
-   "id": "72faccf31197",
-   "title": "HR Apprentice",
-   "company": "Marriott Hotels Resorts",
-   "location": "Mumbai, Maharashtra, India",
-   "cities": [
-    "Mumbai"
-   ],
-   "role": "Operations & Supply Chain",
-   "level": "Internship",
-   "confidence": 0.8,
-   "url": "https://www.adzuna.in/details/5986475153?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-12-02",
-   "first_seen": "2026-12-13"
-  },
-  {
-   "id": "a9b232b0ecb0",
-   "title": "EIC Apprentice",
-   "company": "Cushman & Wakefield",
-   "location": "Mumbai, Maharashtra, India",
-   "cities": [
-    "Mumbai"
-   ],
-   "role": "Consulting & Strategy",
-   "level": "Internship",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5986468763?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-12-02",
-   "first_seen": "2026-12-13"
-  },
-  {
-   "id": "ac987e5bc813",
-   "title": "Business Analyst Trainee",
-   "company": "Quantum IT Innovation",
-   "location": "India, India",
-   "cities": [
-    "Noida"
-   ],
-   "role": "Consulting & Strategy",
-   "level": "Fresher",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5985679587?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-12-02",
-   "first_seen": "2026-12-11"
-  },
-  {
-   "id": "4605eebdaec2",
-   "title": "Medical Coding for Paramedical Graduates with Training",
-   "company": "Nestem Technologies",
-   "location": "Chennai, Tamil Nadu, India",
-   "cities": [
-    "Chennai"
-   ],
-   "role": "Other",
-   "level": "Fresher",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5985646371?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-12-02",
-   "first_seen": "2026-12-11"
-  },
-  {
-   "id": "b32f5439e347",
-   "title": "Junior Tax Operations Associate – GST",
-   "company": "Fuller Technologies",
-   "location": "India, India",
-   "cities": [
-    "Other India"
-   ],
-   "role": "Finance & Accounting",
-   "level": "Fresher",
-   "confidence": 0.8,
-   "url": "https://www.adzuna.in/details/5986467792?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-12-02",
-   "first_seen": "2026-12-08"
-  },
-  {
-   "id": "7e9cdc7e19f6",
-   "title": "Junior US Bookkeeper",
-   "company": "Safebooks Global",
-   "location": "Gujarat, India, India",
-   "cities": [
-    "Ahmedabad"
-   ],
-   "role": "Finance & Accounting",
-   "level": "Fresher",
-   "confidence": 1.0,
-   "url": "https://www.adzuna.in/details/5986277034?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-12-02",
-   "first_seen": "2026-12-08"
-  },
-  {
-   "id": "0d2f67805714",
-   "title": "Junior HRBP",
-   "company": "Deliver",
-   "location": "Bangalore, Karnataka, India",
-   "cities": [
-    "Bengaluru"
-   ],
-   "role": "HR & Recruiting",
-   "level": "Fresher",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5986473897?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-12-02",
-   "first_seen": "2026-12-08"
-  },
-  {
-   "id": "762ec24445ea",
-   "title": "Chemical Engineer Freshers",
-   "company": "Neelam Aqua & Speciality Chems",
-   "location": "Jaipur, Rajasthan, India",
-   "cities": [
-    "Jaipur"
-   ],
-   "role": "Sales & Business Development",
-   "level": "Fresher",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5985679491?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-12-02",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "id": "13b6664232fa",
-   "title": "Sewing Trainee",
-   "company": "Prithvi Inner Wears",
-   "location": "India, India",
-   "cities": [
-    "Other India"
-   ],
-   "role": "Operations & Supply Chain",
-   "level": "Fresher",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5986465432?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-12-02",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "19139db9b85d",
-   "title": "Apprentice",
-   "company": "Piramal Pharma",
-   "location": "India, India",
-   "cities": [
-    "Other India"
-   ],
-   "role": "HR & Recruiting",
-   "level": "Internship",
-   "confidence": 0.9,
-   "url": "https://www.adzuna.in/details/5986479544?utm_medium=api&utm_source=fe7c6c25",
-   "source": "adzuna",
-   "posted_at": "2026-12-02",
-   "first_seen": "2026-11-18"
-  },
-  {
    "id": "98be9a0f552a",
    "title": "Customer Service Consultant",
    "company": "Sutherland",
@@ -6683,6 +6475,22 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161773044",
    "source": "smartrecruiters",
    "posted_at": "2026-11-16",
+   "first_seen": "2026-11-18"
+  },
+  {
+   "id": "f92ffb6c77f2",
+   "title": "Product Management Intern",
+   "company": "Rubrik Job Board",
+   "location": "Bangalore",
+   "cities": [
+    "Bengaluru"
+   ],
+   "role": "Product",
+   "level": "Internship",
+   "confidence": 0.9,
+   "url": "https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283",
+   "source": "greenhouse",
+   "posted_at": "2026-11-04",
    "first_seen": "2026-11-18"
   },
   {
